@@ -33,3 +33,74 @@
   mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 34' preserveAspectRatio='none'%3E%3Cpath d='M0 34V20C150 2 300 34 450 20S750 2 900 18 1100 30 1200 14V34Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
 }
 @media (max-width:640px){.band-surface::before,.model::before,.values::before,.support::before{height:22px}}
+
+/* ---------- 5. Photo treatment: warm tone, soft vignette, rounded frame ---------- */
+.hero-banner{padding-top:26px}
+.photo-frame{position:relative;width:min(1180px,calc(100% - 56px));margin:0 auto;border-radius:22px;overflow:hidden;
+  box-shadow:0 22px 40px -26px rgba(60,30,10,.55)}
+.photo-frame img{display:block;width:100%;filter:saturate(.94) sepia(.10) contrast(1.03);transition:transform 1.4s ease}
+.photo-frame::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(196,98,60,.10),rgba(196,98,60,0) 38%,rgba(36,22,9,.30))}
+.photo-frame:hover img{transform:scale(1.03)}
+@media (max-width:600px){.photo-frame{width:calc(100% - 32px);border-radius:16px}}
+@media (prefers-reduced-motion:reduce){.photo-frame img{transition:none}.photo-frame:hover img{transform:none}}
+
+/* ---------- 3. Interactive hero diagram ---------- */
+.converge a{cursor:pointer;outline:none}
+.converge a .node,.converge a text{transition:scale .25s ease,opacity .25s ease,filter .25s ease}
+.converge a:hover .node,.converge a:focus-visible .node{scale:1.14;filter:drop-shadow(0 6px 10px rgba(60,30,10,.35))}
+.converge:hover a:not(:hover){filter:saturate(.3) brightness(1.08)}
+.converge a:focus-visible .node{stroke:var(--terracotta-text,#8F4A31);stroke-width:3}
+@media (prefers-reduced-motion:reduce){.converge a .node{transition:none}}
+
+/* ---------- 7. Polish: compact header, focus rings, back-to-top ---------- */
+nav[aria-label="Primary"]{transition:box-shadow .25s ease}
+nav[aria-label="Primary"] > .wrap{transition:padding .25s ease}
+nav[aria-label="Primary"].nav-compact{box-shadow:0 8px 22px -16px rgba(40,22,8,.55)}
+nav[aria-label="Primary"].nav-compact > .wrap{padding-top:8px!important;padding-bottom:8px!important}
+:where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--terracotta-text,#8F4A31);outline-offset:3px;border-radius:4px}
+:root[data-theme="dark"] :where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline-color:var(--gold,#D8A63D)}
+.to-top{position:fixed;left:18px;bottom:18px;z-index:60;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:var(--surface);color:var(--terracotta-text,#8F4A31);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;
+  box-shadow:0 10px 24px -12px rgba(40,22,8,.5);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--terracotta);color:#fff}
+.to-top svg{width:20px;height:20px}
+@media print{.to-top{display:none!important}}
+@media (prefers-reduced-motion:reduce){.to-top,nav[aria-label="Primary"],nav[aria-label="Primary"] > .wrap{transition:none}}
+
+/* ---------- 4. Founding-stage timeline ---------- */
+/* Homepage readiness roadmap: connected steps along a line */
+.roadmap .grid-3{counter-reset:step;position:relative;padding-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.roadmap .grid-3::before{content:"";position:absolute;top:19px;left:8%;right:8%;height:3px;border-radius:3px;
+  background:linear-gradient(90deg,var(--terracotta) 0,var(--terracotta) 28%,var(--line) 28%)}
+.roadmap .grid-3>.card{position:relative;counter-increment:step}
+.roadmap .grid-3>.card::before{content:counter(step);position:absolute;top:-40px;left:50%;transform:translateX(-50%);
+  width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:.9rem;background:var(--surface);color:var(--muted);border:3px solid var(--line)}
+.roadmap .grid-3>.card:first-child{border-top:4px solid var(--terracotta)}
+.roadmap .grid-3>.card:first-child::before{background:var(--terracotta);border-color:var(--terracotta);color:#fff;
+  animation:tjf-ring 2.8s ease-out infinite}
+.stage-now{display:table;margin:8px 0 0;padding:2px 9px;border-radius:99px;font-size:.7rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;background:var(--terracotta-text,#983F20);color:#fff}
+@keyframes tjf-ring{0%{box-shadow:0 0 0 0 rgba(196,98,60,.45)}70%,100%{box-shadow:0 0 0 12px rgba(196,98,60,0)}}
+@media (max-width:860px){
+  .roadmap .grid-3{grid-template-columns:1fr;padding-top:0;padding-left:46px;gap:18px}
+  .roadmap .grid-3::before{top:0;bottom:0;left:16px;right:auto;width:3px;height:auto;
+    background:linear-gradient(180deg,var(--terracotta) 0,var(--terracotta) 22%,var(--line) 22%)}
+  .roadmap .grid-3>.card::before{top:18px;left:-46px;transform:none}
+}
+/* Programmes (and About) timeline: line, larger markers, current stage highlighted */
+section .timeline{border-left:3px solid var(--line)!important}
+section .timeline-item::before{width:13px!important;height:13px!important;left:-44px!important;background:var(--surface)!important;
+  border:3px solid var(--line)!important}
+section .timeline-item.current::before{background:var(--terracotta)!important;border-color:var(--terracotta)!important;
+  animation:tjf-ring 2.8s ease-out infinite}
+section .timeline-item.current{border-left:0}
+@media (prefers-reduced-motion:reduce){.roadmap .grid-3>.card:first-child::before,section .timeline-item.current::before{animation:none}}
+/* contrast: white on the deeper terracotta in light theme, dark text on bright terracotta in dark theme */
+.roadmap .grid-3>.card:first-child::before{background:var(--terracotta-text,#983F20);border-color:var(--terracotta-text,#983F20)}
+:root[data-theme="dark"] .stage-now{background:var(--terracotta);color:#180E06}
+:root[data-theme="dark"] .roadmap .grid-3>.card:first-child::before{background:var(--terracotta);border-color:var(--terracotta);color:#180E06}
