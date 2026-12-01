@@ -1,0 +1,35 @@
+/* TJF visual enhancements: (1) scroll-reveal for all pages, (2) pillar colour coding,
+   (6) wave dividers between banded sections. Pure CSS plus assets/js/enhance.js.
+   Remove the <link> and <script> lines to switch everything off. */
+
+/* ---------- 1. Scroll-reveal (applied by enhance.js; homepage .reveal is separate) ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--rv-d,0ms)}
+.rv.rv-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* ---------- 2. Pillar colour coding ---------- */
+:root{--pc-edu:var(--terracotta,#C4623C);--pc-health:var(--terracotta-dim,#8F4A31);--pc-live:var(--gold,#D8A63D);--pc-env:var(--sage,#7C9473)}
+/* Homepage pillar cards (first four in the grid; the fifth, One Health, keeps its blended icon) */
+.programs .card-grid>.card:nth-child(1){--pc:var(--pc-edu)}
+.programs .card-grid>.card:nth-child(2){--pc:var(--pc-health)}
+.programs .card-grid>.card:nth-child(3){--pc:var(--pc-live)}
+.programs .card-grid>.card:nth-child(4){--pc:var(--pc-env)}
+.programs .card-grid>.card:nth-child(-n+4){border-top:4px solid var(--pc);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.programs .card-grid>.card:nth-child(-n+4):hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px var(--pc);border-color:var(--pc)}
+.programs .card-grid>.card:nth-child(5){border-top:4px solid;border-image:linear-gradient(90deg,var(--pc-health) 50%,var(--pc-env) 50%) 1}
+/* Programmes page: one colour per pillar section */
+#education{--pc:var(--pc-edu)}#health{--pc:var(--pc-health)}#livelihoods{--pc:var(--pc-live)}#environment{--pc:var(--pc-env)}
+#education .pillar-header,#health .pillar-header,#livelihoods .pillar-header,#environment .pillar-header{border-left:4px solid var(--pc);padding-left:16px}
+#education .program-card,#health .program-card,#livelihoods .program-card,#environment .program-card{border-top:4px solid var(--pc)}
+
+/* ---------- 6. Wave dividers above banded sections ---------- */
+.band-surface,.model,.values,.support{position:relative;border-top:0}
+.band-surface,.model,.values{--wv:var(--surface)}
+.support{--wv:var(--bg-deep)}
+.band-surface::before,.model::before,.values::before,.support::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:34px;transform:translateY(-99%);pointer-events:none;
+  background:var(--wv);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 34' preserveAspectRatio='none'%3E%3Cpath d='M0 34V20C150 2 300 34 450 20S750 2 900 18 1100 30 1200 14V34Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 34' preserveAspectRatio='none'%3E%3Cpath d='M0 34V20C150 2 300 34 450 20S750 2 900 18 1100 30 1200 14V34Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+}
+@media (max-width:640px){.band-surface::before,.model::before,.values::before,.support::before{height:22px}}
