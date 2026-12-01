@@ -1,12 +1,12 @@
 # Contributing to The Jopetnah Foundation
 
-Thanks for your interest in Jopetnah. This repo is our public working space while we build out the Foundation — we welcome input from future board members, volunteers, donors, and partner organizations.
+Thanks for your interest in Jopetnah. This repo is our public working space while we build out the Foundation — we welcome input from future board members, volunteers, donors, and partner organisations.
 
 ## Ways to Get Involved
 
 | I want to... | How |
 |---|---|
-| Suggest a change to a program, copy, or plan | Open an [issue](../../issues) describing the change and why |
+| Suggest a change to a programme, copy, or plan | Open an [issue](../../issues) describing the change and why |
 | Propose a new funding lead for the grants calendar | Open an issue with the funder name, focus area, and link|
 | Offer skills (design, legal, finance, grant-writing, translation) | Open an issue tagged `offer-of-support`, or email us (see [README](README.md#-get-involved)) |
 | Join as a founding board member or advisor | Reach out directly — see [Get Involved](README.md#-get-involved) in the README |

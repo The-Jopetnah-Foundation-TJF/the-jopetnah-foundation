@@ -2,7 +2,7 @@ Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
 
 Copyright (c) 2026 The Jopetnah Foundation
 
-This repository's written content — including the mission blueprint, program
+This repository's written content — including the mission blueprint, programme
 descriptions, event plans, website copy, and grants calendar — is licensed
 under the Creative Commons Attribution-NonCommercial 4.0 International
 License.

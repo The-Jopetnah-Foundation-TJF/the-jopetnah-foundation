@@ -12,7 +12,7 @@
 [![Stage](https://img.shields.io/badge/stage-seeking%20founding%20partners-blueviolet)](#-get-involved)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey)](https://github.com/The-Jopetnah-Foundation-TJF/the-jopetnah-foundation/blob/main/LICENSE.md)
 
-[At a Glance](#at-a-glance) · [Mission](#-mission) · [The Problem We See Differently](#-the-problem-we-see-differently) · [Organizational Structure](#️-organizational-structure) · [Programs](#️-programs) · [Funding Strategy](#-funding-strategy) · [Grants Calendar](#-grants-calendar) · [Flagship Events](#-flagship-fundraising-events) · [Website Copy](#-website-copy--diaspora-giving-circle) · [Governance](#️-governance--accountability) · [FAQ](#-frequently-asked-questions) · [Roadmap](#️-launch-roadmap) · [Get Involved](#-get-involved)
+[At a Glance](#at-a-glance) · [Mission](#-mission) · [The Problem We See Differently](#-the-problem-we-see-differently) · [Organisational Structure](#️-organisational-structure) · [Programmes](#️-programmes) · [Funding Strategy](#-funding-strategy) · [Grants Calendar](#-grants-calendar) · [Flagship Events](#-flagship-fundraising-events) · [Website Copy](#-website-copy--diaspora-giving-circle) · [Governance](#️-governance--accountability) · [FAQ](#-frequently-asked-questions) · [Roadmap](#️-launch-roadmap) · [Get Involved](#-get-involved)
 
 </div>
 
@@ -41,7 +41,7 @@ Rather than treating interconnected challenges in isolation, TJF brings together
 
 ## Elevator Pitch
 
-The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: **education and youth development, health and wellbeing, livelihoods, and environmental resilience**. Our integrated, family-centred approach is designed to help communities move from vulnerability toward stability, opportunity and lasting resilience. We are currently finalizing registration and building the partnerships, programmes and systems needed to create practical, locally led and sustainable impact.
+The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: **education and youth development, health and wellbeing, livelihoods, and environmental resilience**. Our integrated, family-centred approach is designed to help communities move from vulnerability toward stability, opportunity and lasting resilience. We are currently finalising registration and building the partnerships, programmes and systems needed to create practical, locally led and sustainable impact.
 
 **TJF is building the foundation for lasting community transformation — one life, one family and one community at a time.**
 
@@ -49,7 +49,7 @@ The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communi
 
 ---
 
-> This repository is the working home for The Jopetnah Foundation's mission, programmes, and fundraising plans as we finalize registration with legal counsel. It serves both as an internal operating document and as a transparent briefing for potential founding partners, board members, and early supporters. Details will be updated as that process completes.
+> This repository is the working home for The Jopetnah Foundation's mission, programmes, and fundraising plans as we finalise registration with legal counsel. It serves both as an internal operating document and as a transparent briefing for potential founding partners, board members, and early supporters. Details will be updated as that process completes.
 
 ## 🎯 Mission
 
@@ -59,7 +59,7 @@ To advance **education, health, economic opportunity and environmental resilienc
 
 **Values:** Integrity · Community ownership · Transparency · Sustainability · Inclusion · Learning
 
-**Why one foundation, four pillars?** Funders increasingly favor organisations that show how issues interconnect — a sick child can't stay in school; a family without income can't afford healthcare. Jopetnah's positioning as an *integrated development* foundation, rather than four disconnected charities, is itself a fundraising advantage: it lets us pitch a whole-family, whole-community model to donors who want higher-impact-per-dollar stories.
+**Why one foundation, four pillars?** Funders increasingly favour organisations that show how issues interconnect — a sick child can't stay in school; a family without income can't afford healthcare. Jopetnah's positioning as an *integrated development* foundation, rather than four disconnected charities, is itself a fundraising advantage: it lets us pitch a whole-family, whole-community model to donors who want higher-impact-per-dollar stories.
 
 ## 💡 The Problem We See Differently
 
@@ -90,9 +90,9 @@ It is to provide the **right combination of support** that addresses the barrier
 
 We seek to move households through a clear progression:
 
-**Stabilize → Protect → Empower → Strengthen → Graduate.**
+**Stabilise → Protect → Empower → Strengthen → Graduate.**
 
-- We **stabilize** households when immediate vulnerabilities threaten survival.  
+- We **stabilise** households when immediate vulnerabilities threaten survival.  
 - We **protect** children and families from preventable setbacks.  
 - We **empower** individuals with knowledge, skills, and economic opportunities.  
 - We **strengthen** household resilience through sustainable livelihoods and community support.  
@@ -135,7 +135,7 @@ That is the Jopetnah difference.
 - ➡️ **Outcomes:** Improved family health, increased household income, higher graduation rates
 - ➡️ **Impact:** A generation of communities that are educated, healthy, economically self-reliant, and environmentally sustainable
 
-## 🏛️ Organizational Structure
+## 🏛️ Organisational Structure
 
 | Layer                               | Name                         | Role                                                                               |
 | ----------------------------------- | ---------------------------- | -----------------------------------------------------------------------------------|
@@ -149,7 +149,7 @@ That is the Jopetnah difference.
 
 **Legal recommendation:** Register as a nonprofit/NGO with tax-exempt status where available — often a prerequisite for both corporate CSR partnerships and institutional grants.
 
-## 🏗️ Programs
+## 🏗️ Programmes
 
 ### 🎓 Education & Youth Development
 - **Jopetnah Scholars** — need-based scholarships + mentorship for secondary/tertiary students
@@ -178,7 +178,7 @@ Malaria remains one of the leading causes of death in sub-Saharan Africa: the WH
 
 Strengthening climate resilience through safer water and sanitation access, climate-smart agriculture, and community-based environmental stewardship — helping households adapt to a changing climate while building healthier, more sustainable communities.
 
-- **Green Neighborhoods** — tree planting, clean-up drives, community gardens
+- **Green Neighbourhoods** — tree planting, clean-up drives, community gardens
 - **Water & Sanitation Access** — boreholes, filtration units, hygiene education
 - **Climate-Smart Livelihoods** — links environment back to livelihoods (e.g., eco-friendly agribusiness)
 
@@ -241,7 +241,7 @@ Real, current funding opportunities relevant to our pillars in Uganda/East Afric
 | Mastercard Foundation EdTech Fellowship (via Hive Colab) | Education | Catalytic / equity-free funding | Up to $70,000 | Annual — 2026 cycle closed 5-Feb-2026; watch for 2027 call | Best fit if Jopetnah spins up a dedicated EdTech/digital-learning venture arm |
 | Mastercard Foundation Scholars Programme – Makerere University | Education | Scholarship placement | Full tuition + stipend | Annual — 2026/27 deadline 5-Jun-2026 | Route candidates from Jopetnah Scholars here |
 | Segal Family Foundation | Education / Health / Livelihoods / Environment | Unrestricted, multi-year grant | $5,000–$250,000 | Rolling, referral-based | Apply directly + seek a warm referral through an existing partner |
-| GEF Small Grants Programme (UNDP Uganda) | Environment / Livelihoods | Project grant | Up to $40,000–$50,000 | Rolling calls (recent call closed 2-Jul-2026) | Strong fit for Green Neighborhoods / Water & Sanitation |
+| GEF Small Grants Programme (UNDP Uganda) | Environment / Livelihoods | Project grant | Up to $40,000–$50,000 | Rolling calls (recent call closed 2-Jul-2026) | Strong fit for Green Neighbourhoods / Water & Sanitation |
 | MTN Uganda Foundation — Changemakers Initiative | Education / Health / Environment / Livelihoods | Community grant | Share of ~$130,000 pool / ~25 projects | Phased calls; Phase 3 launched Oct 2025 | Requires co-branding with MTN |
 | MTN Uganda Foundation — General Partnership Proposals | Education / Health / ICT / Youth | Sponsorship / CSI grant | Varies | Rolling, reviewed quarterly | Separate from Changemakers |
 | US Government global health opportunities (State Dept; CDC Uganda) — replaces the former USAID Uganda Mission row | Health | Institutional grant / subaward | Varies; State Department calls can start at $500,000 | Check grants.gov / SAM.gov | USAID was dissolved in 2025 and its remaining programmes moved to the State Department. Best pursued as a subaward via an established prime partner |
@@ -266,7 +266,7 @@ Built for reach, not venue cost — ideal for diaspora and individual donors.
 ### The Jopetnah Gala (Annual Flagship Dinner)
 The primary vehicle for major-donor cultivation and corporate sponsorship renewal.
 - **Goal:** secure/renew 3–5 anchor corporate sponsors, convert mid-level donors into Founder's Circle members
-- **16-week runway:** set date/venue → finalize sponsorship tiers → invite honorees → open ticket sales → send formal invitations → rehearse → hold the event → send personalized thank-yous within 5 business days
+- **16-week runway:** set date/venue → finalise sponsorship tiers → invite honorees → open ticket sales → send formal invitations → rehearse → hold the event → send personalized thank-yous within 5 business days
 - **Typical run of show:** reception → welcome remarks → mission moment (beneficiary story) → dinner → honoree recognition → **the ask** (fund-a-need pledge moment) → live auction → closing remarks
 
 **Sponsorship tiers:** Presenting Sponsor · Gold · Silver · Community Table (discounted, for grassroots partners/beneficiary families)
@@ -286,7 +286,7 @@ The primary vehicle for major-donor cultivation and corporate sponsorship renewa
 ### "Send Home Hope" Diaspora Giving Circle
 **Send Home Hope.** *A giving circle for the Jopetnah diaspora community — because home is never as far as it feels.*
 
-You left, but your community didn't leave your heart. Send Home Hope turns that pull into something concrete: a child staying in school, a mother getting a check-up, a neighbor starting a small business.
+You left, but your community didn't leave your heart. Send Home Hope turns that pull into something concrete: a child staying in school, a mother getting a check-up, a neighbour starting a small business.
 
 | Tier | Monthly Gift | What it funds |
 |---|---|---|
@@ -316,13 +316,13 @@ Trust shouldn't be demanded — it should be earned and demonstrated. That's why
 Because vulnerability rarely has one cause. A child leaves school because a household can't afford basics; a parent can't earn because of poor health; a community stagnates because its environment has degraded. These problems are connected, so our response is too — one gift, working across education, health, livelihoods, and environment for the same family, instead of four separate, disconnected efforts.
 
 **What will our support actually accomplish?**
-We'll tell you specifically, not vaguely — see [Year 1 Pilot Goals](#-programs) under each pillar for concrete, named targets. We won't tell a donor "your gift will change lives"; we'll tell them what it's intended to accomplish and how we'll report back on whether it did.
+We'll tell you specifically, not vaguely — see [Year 1 Pilot Goals](#-programmes) under each pillar for concrete, named targets. We won't tell a donor "your gift will change lives"; we'll tell them what it's intended to accomplish and how we'll report back on whether it did.
 
 **How will we know it worked?**
-Every major programme will track a clear chain: who we reached → what access they gained → what capability they built → what behavior changed → what outcome resulted. Numbers alone can mislead ("10,000 people trained" says nothing about what happened to them afterward) — so our reporting will combine data with real beneficiary outcomes, not activity counts alone.
+Every major programme will track a clear chain: who we reached → what access they gained → what capability they built → what behaviour changed → what outcome resulted. Numbers alone can mislead ("10,000 people trained" says nothing about what happened to them afterward) — so our reporting will combine data with real beneficiary outcomes, not activity counts alone.
 
 **Is TJF currently able to receive donations?**
-Not yet online — see [Support Our Work](#-funding-strategy) for our current, honest status. We're finalizing our bank account and payment processing. In the meantime, we welcome in-kind gifts and early conversations with anyone ready to give once we're live.
+Not yet online — see [Support Our Work](#-funding-strategy) for our current, honest status. We're finalising our bank account and payment processing. In the meantime, we welcome in-kind gifts and early conversations with anyone ready to give once we're live.
 
 **What can a corporate or institutional partner contribute besides money?**
 Technology, equipment, professional expertise, employee volunteering, research capacity, logistics, market access, or mentorship — a partnership with TJF doesn't have to start with "here's a check." It can start with "here's what our organisation is good at."
@@ -362,7 +362,7 @@ Not a claim to be the only organisation doing this work — that would be hard t
 
 ## 🙋 Get Involved
 
-We're currently formalizing Jopetnah's legal structure and looking for:
+We're currently formalising Jopetnah's legal structure and looking for:
 - Founding board members and advisors
 - An initial legal/incorporation partner
 - Early corporate and institutional co-founders

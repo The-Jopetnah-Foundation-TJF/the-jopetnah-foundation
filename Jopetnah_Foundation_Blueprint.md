@@ -20,11 +20,11 @@
 **Core Values:** Integrity · Community ownership · Transparency · Sustainability · Inclusion
 
 **Why one foundation, four pillars?**
-Funders increasingly favor organisations that show how issues interconnect (e.g., a sick child can't stay in school; a family without income can't afford healthcare). Jopetnah's positioning as an *integrated development* foundation — rather than four disconnected charities — is itself a fundraising advantage, since it lets you pitch a "whole-family, whole-community" model to donors who want higher-impact-per-dollar stories.
+Funders increasingly favour organisations that show how issues interconnect (e.g., a sick child can't stay in school; a family without income can't afford healthcare). Jopetnah's positioning as an *integrated development* foundation — rather than four disconnected charities — is itself a fundraising advantage, since it lets you pitch a "whole-family, whole-community" model to donors who want higher-impact-per-dollar stories.
 
 ---
 
-## 2. Organizational Structure
+## 2. Organisational Structure
 
 | Layer | Role |
 |---|---|
@@ -40,7 +40,7 @@ Funders increasingly favor organisations that show how issues interconnect (e.g.
 
 ---
 
-## 3. Four Program Pillars
+## 3. Four Programme Pillars
 
 ### 🎓 Education & Youth Development
 - **Jopetnah Scholars** — need-based scholarships + mentorship for secondary/tertiary students
@@ -60,7 +60,7 @@ Malaria remains one of the leading causes of death in sub-Saharan Africa: the WH
 - **Cooperative Savings Circles** — savings groups paired with financial literacy training
 
 ### 🌱 Environment & Community Development
-- **Green Neighborhoods** — tree planting, clean-up drives, community gardens
+- **Green Neighbourhoods** — tree planting, clean-up drives, community gardens
 - **Water & Sanitation Access** — boreholes, filtration units, hygiene education
 - **Climate-Smart Livelihoods** — links environment pillar back to livelihoods (e.g., eco-friendly agribusiness)
 
