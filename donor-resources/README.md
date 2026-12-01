@@ -4,7 +4,7 @@ document_number: TJF-DR-001
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -19,7 +19,7 @@ related_documents:
 
 Welcome to the **Donor Resources** section of The Jopetnah Foundation (TJF) repository.
 
-This section has been developed to provide current and prospective donors, development partners, corporate organizations, philanthropic institutions, government agencies, and grant-making bodies with a clear understanding of how The Jopetnah Foundation approaches partnerships, resource stewardship, accountability, and sustainable impact.
+This section has been developed to provide current and prospective donors, development partners, corporate organisations, philanthropic institutions, government agencies, and grant-making bodies with a clear understanding of how The Jopetnah Foundation approaches partnerships, resource stewardship, accountability, and sustainable impact.
 
 ---
 
@@ -28,10 +28,10 @@ This section has been developed to provide current and prospective donors, devel
 The purpose of this directory is to:
 
 - Present the Foundation as a transparent and accountable development partner.
-- Explain how financial and non-financial contributions are utilized.
+- Explain how financial and non-financial contributions are utilised.
 - Demonstrate our commitment to measurable social impact.
 - Support due diligence processes for institutional donors.
-- Standardize donor engagement across all Foundation programmes.
+- Standardise donor engagement across all Foundation programmes.
 
 ---
 
@@ -129,7 +129,7 @@ We believe sustainable development is achieved through collaboration.
 
 ## Sustainability
 
-We prioritize interventions that create long-term community resilience.
+We prioritise interventions that create long-term community resilience.
 
 ---
 
@@ -145,7 +145,7 @@ This documentation is intended for:
 - International NGOs
 - Academic institutions
 - Development finance partners
-- Community organizations
+- Community organisations
 
 ---
 
@@ -165,7 +165,7 @@ The Foundation's work aligns with:
 
 This directory will be updated periodically to reflect:
 
-- Organizational growth
+- Organisational growth
 - New funding priorities
 - Governance improvements
 - Programme expansion
@@ -176,7 +176,7 @@ This directory will be updated periodically to reflect:
 
 # Contact
 
-Partnerships and Resource Mobilization
+Partnerships and Resource Mobilisation
 
 The Jopetnah Foundation
 

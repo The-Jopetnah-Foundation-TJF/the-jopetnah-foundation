@@ -33,11 +33,11 @@ The repository provides guidance for programme identification, design, implement
 This framework aims to:
 
 - Strengthen programme quality.
-- Standardize programme management practices.
+- Standardise programme management practices.
 - Improve accountability to communities and partners.
 - Promote evidence-based interventions.
 - Enhance programme sustainability.
-- Support effective resource utilization.
+- Support effective resource utilisation.
 
 ---
 
@@ -199,7 +199,7 @@ Provides strategic oversight of major programmes and impact direction.
 
 ## Executive Director
 
-Provides leadership, approval and organizational alignment.
+Provides leadership, approval and organisational alignment.
 
 ---
 

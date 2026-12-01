@@ -22,7 +22,7 @@ related_documents:
 
 Effective programme design is fundamental to achieving sustainable social impact.
 
-The Jopetnah Foundation (TJF) uses evidence-based programme design approaches to ensure that interventions respond to genuine community needs, address root causes, maximize available resources and create measurable improvements.
+The Jopetnah Foundation (TJF) uses evidence-based programme design approaches to ensure that interventions respond to genuine community needs, address root causes, maximise available resources and create measurable improvements.
 
 These Guidelines provide a structured approach for developing programmes from initial concept through approval and implementation readiness.
 
@@ -484,7 +484,7 @@ Responsible for:
 Responsible for:
 
 - Strategic approval.
-- Resource authorization.
+- Resource authorisation.
 
 ---
 
@@ -494,7 +494,7 @@ These Guidelines shall be reviewed:
 
 - Every three years.
 - Following programme evaluations.
-- When organizational strategies change.
+- When organisational strategies change.
 
 ---
 

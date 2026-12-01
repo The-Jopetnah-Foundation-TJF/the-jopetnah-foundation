@@ -82,7 +82,7 @@ Technology decisions must support TJF's mission, programmes and strategic priori
 
 ## Value Delivery
 
-ICT investments should provide measurable organizational value.
+ICT investments should provide measurable organisational value.
 
 ---
 
@@ -92,7 +92,7 @@ Technology risks must be identified, assessed and managed proactively.
 
 ---
 
-## Resource Optimization
+## Resource Optimisation
 
 Technology resources must be used efficiently and responsibly.
 
@@ -112,7 +112,7 @@ Security considerations must be integrated into technology planning and implemen
 
 ## Continuous Improvement
 
-Technology services should continuously evolve based on organizational needs and emerging opportunities.
+Technology services should continuously evolve based on organisational needs and emerging opportunities.
 
 ---
 
@@ -124,7 +124,7 @@ Responsibilities:
 
 - Provides strategic oversight of major technology investments.
 - Reviews significant ICT risks.
-- Ensures technology supports organizational sustainability.
+- Ensures technology supports organisational sustainability.
 
 ---
 
@@ -134,7 +134,7 @@ Responsibilities:
 
 - Provides executive sponsorship for technology initiatives.
 - Approves major ICT investments.
-- Ensures alignment between technology and organizational strategy.
+- Ensures alignment between technology and organisational strategy.
 
 ---
 
@@ -196,7 +196,7 @@ Responsible for:
 
 # 5. IT Strategic Planning
 
-TJF shall maintain an ICT strategy aligned with organizational priorities.
+TJF shall maintain an ICT strategy aligned with organisational priorities.
 
 The strategy should address:
 
@@ -260,7 +260,7 @@ Key ICT risks include:
 - Cyberattacks.
 - Data loss.
 - System failures.
-- Unauthorized access.
+- Unauthorised access.
 - Vendor dependency.
 - Technology obsolescence.
 
@@ -289,7 +289,7 @@ Security governance includes:
 
 Digital transformation initiatives should:
 
-- Support organizational strategy.
+- Support organisational strategy.
 - Improve efficiency.
 - Enhance stakeholder experience.
 - Increase programme impact.
@@ -354,7 +354,7 @@ IT performance may be measured through:
 | Security incidents | Number |
 | Incident resolution time | Average duration |
 | Technology projects completed | Number |
-| ICT budget utilization | Percentage |
+| ICT budget utilisation | Percentage |
 
 ---
 
@@ -365,7 +365,7 @@ This Framework should be reviewed:
 - Every two years.
 - Following major technology changes.
 - After significant cybersecurity incidents.
-- When organizational strategy changes.
+- When organisational strategy changes.
 
 ---
 
@@ -373,7 +373,7 @@ This Framework should be reviewed:
 
 Effective IT governance enables TJF to use technology strategically, securely and responsibly.
 
-By implementing this Framework, The Jopetnah Foundation strengthens operational efficiency, protects critical information assets and ensures that digital capabilities contribute directly to sustainable organizational impact.
+By implementing this Framework, The Jopetnah Foundation strengthens operational efficiency, protects critical information assets and ensures that digital capabilities contribute directly to sustainable organisational impact.
 
 ---
 

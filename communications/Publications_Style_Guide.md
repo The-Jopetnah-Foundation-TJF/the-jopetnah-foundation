@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) is committed to producing clear, accurate and professional publications that strengthen stakeholder confidence and communicate organizational impact.
+The Jopetnah Foundation (TJF) is committed to producing clear, accurate and professional publications that strengthen stakeholder confidence and communicate organisational impact.
 
 This Guide establishes editorial and design standards for all official TJF publications to ensure consistency in language, branding, formatting and accessibility.
 
@@ -102,7 +102,7 @@ Grammar:
 - Write in active voice where appropriate.
 - Use complete sentences.
 - Keep paragraphs concise.
-- Avoid excessive capitalization.
+- Avoid excessive capitalisation.
 
 ---
 
@@ -281,7 +281,7 @@ This Guide should be reviewed:
 - Every three years.
 - After significant branding updates.
 - When new publication formats are adopted.
-- Following major organizational changes.
+- Following major organisational changes.
 
 ---
 

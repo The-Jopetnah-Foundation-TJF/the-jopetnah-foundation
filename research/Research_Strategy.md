@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes research as a critical driver of evidence-based decision-making, sustainable development and social transformation.
+The Jopetnah Foundation (TJF) recognises research as a critical driver of evidence-based decision-making, sustainable development and social transformation.
 
 This Research Strategy establishes TJF's institutional approach to generating, managing and applying knowledge to improve programmes, influence policies and develop innovative solutions for communities worldwide.
 
@@ -70,7 +70,7 @@ It applies to:
 
 # 3. Research Vision
 
-To become a globally recognized knowledge institution that generates evidence, inspires innovation and influences policies that improve human lives.
+To become a globally recognised knowledge institution that generates evidence, inspires innovation and influences policies that improve human lives.
 
 ---
 
@@ -128,7 +128,7 @@ TJF seeks to:
 - Produce reliable evidence for decision-making.
 - Improve programme effectiveness.
 - Support policy discussions.
-- Strengthen organizational learning.
+- Strengthen organisational learning.
 - Build research partnerships globally.
 
 ---
@@ -241,7 +241,7 @@ Learning and Improvement
 
 # 9. Research Methodologies
 
-TJF may utilize:
+TJF may utilise:
 
 - Quantitative research.
 - Qualitative research.
@@ -275,10 +275,10 @@ TJF shall collaborate with:
 - Universities.
 - Research institutes.
 - Government agencies.
-- International organizations.
+- International organisations.
 - Think tanks.
 - Private sector innovators.
-- Community organizations.
+- Community organisations.
 
 Partnerships shall strengthen research quality and impact.
 
@@ -396,7 +396,7 @@ This Strategy shall be reviewed:
 
 # Conclusion
 
-Research enables organizations to understand challenges, develop solutions and create lasting impact.
+Research enables organisations to understand challenges, develop solutions and create lasting impact.
 
 Through this Research Strategy, The Jopetnah Foundation commits to becoming a leading knowledge institution that bridges evidence, innovation and action to advance sustainable development.
 

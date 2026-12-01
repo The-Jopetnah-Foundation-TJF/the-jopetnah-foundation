@@ -4,7 +4,7 @@ document_number: TJF-DR-003
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## Purpose
 
-This document explains why The Jopetnah Foundation (TJF) is a trusted partner for individuals, corporations, governments, philanthropic organizations, and development institutions seeking to create measurable and sustainable social impact.
+This document explains why The Jopetnah Foundation (TJF) is a trusted partner for individuals, corporations, governments, philanthropic organisations, and development institutions seeking to create measurable and sustainable social impact.
 
 It defines the Foundation's commitment to responsible stewardship, strategic partnerships, and long-term community transformation.
 
@@ -47,7 +47,7 @@ This approach ensures that interventions respond to genuine needs, strengthen lo
 
 ## 2. Integrated Development Model
 
-The Foundation recognizes that education, health, livelihoods, environmental sustainability, and community resilience are interconnected.
+The Foundation recognises that education, health, livelihoods, environmental sustainability, and community resilience are interconnected.
 
 Rather than addressing challenges in isolation, programmes are designed to complement one another and generate broader social impact.
 
@@ -142,7 +142,7 @@ Promoting conservation, climate resilience, environmental awareness, and sustain
 
 ## Institutional Capacity
 
-Investing in governance, technology, monitoring and evaluation, research, and organizational systems that strengthen programme delivery.
+Investing in governance, technology, monitoring and evaluation, research, and organisational systems that strengthen programme delivery.
 
 ---
 
@@ -186,7 +186,7 @@ The Foundation aims to become a trusted regional and international development p
 - Accountability
 - Sustainable impact
 
-We seek to build lasting relationships with organizations and individuals who share our commitment to empowering communities.
+We seek to build lasting relationships with organisations and individuals who share our commitment to empowering communities.
 
 ---
 
@@ -212,7 +212,7 @@ We value every partner and every community we serve.
 
 ### Sustainability
 
-We prioritize long-term solutions over short-term interventions.
+We prioritise long-term solutions over short-term interventions.
 
 ### Learning
 
@@ -229,11 +229,11 @@ The Foundation welcomes collaboration with:
 - Corporate Social Responsibility (CSR) programmes
 - Private foundations
 - Bilateral development agencies
-- Multilateral organizations
+- Multilateral organisations
 - Government institutions
-- Universities and research organizations
-- Civil society organizations
-- Faith-based organizations
+- Universities and research organisations
+- Civil society organisations
+- Faith-based organisations
 
 Partnerships are developed where there is alignment of values, objectives, and commitment to sustainable development.
 

@@ -22,7 +22,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) is committed to creating safe environments where all individuals are treated with dignity, respect and protection from harm.
 
-As an organization working with communities, vulnerable groups, children, families and partners, TJF recognizes its responsibility to prevent abuse, exploitation, neglect, harassment and any form of misconduct.
+As an organisation working with communities, vulnerable groups, children, families and partners, TJF recognises its responsibility to prevent abuse, exploitation, neglect, harassment and any form of misconduct.
 
 This Safeguarding Policy establishes the principles, standards and procedures required to protect beneficiaries, employees, volunteers, partners and stakeholders involved in TJF activities.
 
@@ -76,7 +76,7 @@ TJF commits to:
 - Protecting vulnerable persons.
 - Responding appropriately to concerns.
 - Maintaining confidentiality.
-- Promoting safe organizational culture.
+- Promoting safe organisational culture.
 
 ---
 
@@ -256,7 +256,7 @@ Reports should include:
 Safeguarding information must be:
 
 - Stored securely.
-- Accessed only by authorized persons.
+- Accessed only by authorised persons.
 - Shared only when necessary.
 
 Confidentiality must be balanced with legal and protection responsibilities.

@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes innovation as a key driver of sustainable development, organizational excellence and community transformation.
+The Jopetnah Foundation (TJF) recognises innovation as a key driver of sustainable development, organisational excellence and community transformation.
 
 This Innovation Framework establishes TJF’s approach to discovering, testing and scaling creative solutions that improve lives, strengthen communities and enhance programme effectiveness.
 
@@ -53,7 +53,7 @@ This Framework applies to innovations related to:
 - Financial inclusion.
 - Technology solutions.
 - Community development.
-- Organizational systems and processes.
+- Organisational systems and processes.
 
 It applies to:
 
@@ -69,7 +69,7 @@ It applies to:
 
 # 3. Innovation Vision
 
-To become a globally recognized organization that creates, adopts and scales innovative solutions for sustainable human development.
+To become a globally recognised organisation that creates, adopts and scales innovative solutions for sustainable human development.
 
 ---
 
@@ -83,7 +83,7 @@ To empower people, communities and institutions through creativity, technology, 
 
 TJF innovation shall be guided by:
 
-## Human-Centered Design
+## Human-Centred Design
 
 Solutions shall begin with understanding people's needs, experiences and challenges.
 
@@ -123,7 +123,7 @@ Solutions should be scalable, affordable and environmentally responsible.
 
 TJF seeks to:
 
-- Build an organizational culture of innovation.
+- Build an organisational culture of innovation.
 - Identify emerging challenges and opportunities.
 - Develop practical solutions.
 - Strengthen digital transformation.
@@ -174,8 +174,8 @@ Including:
 
 - Process improvements.
 - Efficiency systems.
-- Organizational transformation.
-- Resource optimization.
+- Organisational transformation.
+- Resource optimisation.
 
 ---
 
@@ -261,7 +261,7 @@ Innovation Labs may operate physically or digitally.
 
 # 12. Community-Driven Innovation
 
-TJF recognizes communities as sources of knowledge and creativity.
+TJF recognises communities as sources of knowledge and creativity.
 
 Community innovation approaches may include:
 
@@ -282,7 +282,7 @@ TJF shall collaborate with:
 - Research institutions.
 - Social enterprises.
 - Governments.
-- International organizations.
+- International organisations.
 - Innovation networks.
 
 Partnerships may provide:
@@ -334,7 +334,7 @@ Responsible for:
 Responsible for:
 
 - Reviewing innovation proposals.
-- Prioritizing innovation investments.
+- Prioritising innovation investments.
 - Monitoring innovation performance.
 
 ---
@@ -369,7 +369,7 @@ Innovation risks may include:
 | Risk | Mitigation |
 |---|---|
 | Failure of pilot projects | Structured testing and learning |
-| Resource limitations | Prioritization and partnerships |
+| Resource limitations | Prioritisation and partnerships |
 | Technology risks | Security and technical assessments |
 | Low adoption | User engagement and training |
 | Scaling challenges | Evidence-based expansion |
@@ -410,14 +410,14 @@ This Framework shall be reviewed:
 
 - Every three years.
 - Following major innovation initiatives.
-- Based on organizational learning.
+- Based on organisational learning.
 - Through stakeholder consultation.
 
 ---
 
 # Conclusion
 
-Innovation enables organizations to move beyond traditional approaches and develop solutions that respond effectively to changing realities.
+Innovation enables organisations to move beyond traditional approaches and develop solutions that respond effectively to changing realities.
 
 Through this Innovation Framework, The Jopetnah Foundation commits to building a culture of creativity, experimentation and collaboration that transforms ideas into measurable social impact.
 

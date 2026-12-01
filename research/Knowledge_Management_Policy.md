@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes knowledge as one of its most valuable institutional assets.
+The Jopetnah Foundation (TJF) recognises knowledge as one of its most valuable institutional assets.
 
-Effective knowledge management enables TJF to capture experience, preserve institutional memory, improve decision-making, strengthen innovation and maximize development impact.
+Effective knowledge management enables TJF to capture experience, preserve institutional memory, improve decision-making, strengthen innovation and maximise development impact.
 
-This Knowledge Management Policy establishes the principles, systems and responsibilities for creating, collecting, organizing, sharing and applying knowledge across TJF operations.
+This Knowledge Management Policy establishes the principles, systems and responsibilities for creating, collecting, organising, sharing and applying knowledge across TJF operations.
 
 ---
 
@@ -34,7 +34,7 @@ This Policy aims to:
 
 - Establish a structured knowledge management system.
 - Preserve institutional knowledge.
-- Improve organizational learning.
+- Improve organisational learning.
 - Promote knowledge sharing.
 - Strengthen evidence-based decisions.
 - Support innovation and continuous improvement.
@@ -68,7 +68,7 @@ It applies to:
 
 # 3. Knowledge Management Vision
 
-To establish TJF as a learning organization where knowledge is continuously created, shared and applied to improve communities and organizational performance.
+To establish TJF as a learning organisation where knowledge is continuously created, shared and applied to improve communities and organisational performance.
 
 ---
 
@@ -114,7 +114,7 @@ TJF shall promote reflection, adaptation and improvement.
 
 ## Continuous Improvement
 
-Knowledge systems shall evolve based on organizational needs.
+Knowledge systems shall evolve based on organisational needs.
 
 ---
 
@@ -131,7 +131,7 @@ TJF seeks to:
 
 ---
 
-# 7. Types of Organizational Knowledge
+# 7. Types of Organisational Knowledge
 
 ## Explicit Knowledge
 
@@ -211,7 +211,7 @@ Knowledge capture should occur throughout the programme lifecycle.
 
 # 11. Knowledge Repository System
 
-TJF shall maintain organized knowledge repositories containing:
+TJF shall maintain organised knowledge repositories containing:
 
 ## Institutional Documents
 
@@ -257,7 +257,7 @@ Including:
 
 # 12. Digital Knowledge Platforms
 
-TJF may utilize:
+TJF may utilise:
 
 - Internal knowledge portals.
 - Document management systems.
@@ -340,7 +340,7 @@ TJF shall protect knowledge assets through:
 - Backup systems.
 - Confidentiality agreements.
 
-Sensitive information shall only be accessed by authorized persons.
+Sensitive information shall only be accessed by authorised persons.
 
 ---
 
@@ -426,17 +426,17 @@ This Policy shall be reviewed:
 
 - Every three years.
 - Following technology changes.
-- After organizational learning assessments.
+- After organisational learning assessments.
 - Based on staff and stakeholder feedback.
 
 ---
 
 # Conclusion
 
-Knowledge is the foundation of organizational growth, innovation and sustainable impact.
+Knowledge is the foundation of organisational growth, innovation and sustainable impact.
 
-Through this Knowledge Management Policy, The Jopetnah Foundation commits to becoming a learning organization that captures experience, shares wisdom and transforms knowledge into meaningful action for communities worldwide.
+Through this Knowledge Management Policy, The Jopetnah Foundation commits to becoming a learning organisation that captures experience, shares wisdom and transforms knowledge into meaningful action for communities worldwide.
 
 ---
 
-> **Organizations grow stronger when knowledge is captured, shared and transformed into collective intelligence.**
+> **Organisations grow stronger when knowledge is captured, shared and transformed into collective intelligence.**

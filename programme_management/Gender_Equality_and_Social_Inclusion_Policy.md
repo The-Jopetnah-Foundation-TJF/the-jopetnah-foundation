@@ -249,7 +249,7 @@ Identifying:
 
 ## Inclusive Indicators
 
-Programs should measure:
+Programmes should measure:
 
 - Participation by different groups.
 - Benefits received.
@@ -345,7 +345,7 @@ Indicators may include:
 
 Responsible for:
 
-- Organizational commitment.
+- Organisational commitment.
 - Strategic leadership.
 
 ---

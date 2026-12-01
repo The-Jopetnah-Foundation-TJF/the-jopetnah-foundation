@@ -81,7 +81,7 @@ Ensuring programmes achieve intended outcomes.
 
 ## Efficiency
 
-Maximizing responsible use of resources.
+Maximising responsible use of resources.
 
 ---
 
@@ -153,7 +153,7 @@ Resources are managed responsibly.
 
 Consider:
 
-- Budget utilization.
+- Budget utilisation.
 - Operational performance.
 - Cost effectiveness.
 
@@ -203,7 +203,7 @@ Before approval, TJF reviews:
 During implementation, TJF monitors:
 
 - Activity progress.
-- Resource utilization.
+- Resource utilisation.
 - Community participation.
 - Compliance.
 
@@ -427,7 +427,7 @@ This Framework shall be reviewed:
 
 - Every three years.
 - After major programme evaluations.
-- Following organizational learning exercises.
+- Following organisational learning exercises.
 
 ---
 

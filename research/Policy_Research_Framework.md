@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development requires not only effective programmes but also informed policies, strong institutions and evidence-based decision-making.
+The Jopetnah Foundation (TJF) recognises that sustainable development requires not only effective programmes but also informed policies, strong institutions and evidence-based decision-making.
 
-This Policy Research Framework establishes TJF’s approach to generating, analyzing and communicating evidence that supports policy development, advocacy and improved public decision-making.
+This Policy Research Framework establishes TJF’s approach to generating, analysing and communicating evidence that supports policy development, advocacy and improved public decision-making.
 
 Through rigorous research, stakeholder engagement and knowledge dissemination, TJF seeks to contribute constructive solutions to complex social, economic, humanitarian and environmental challenges.
 
@@ -307,7 +307,7 @@ TJF may engage with:
 - Parliamentarians.
 - Development agencies.
 - Universities.
-- Civil society organizations.
+- Civil society organisations.
 - Private sector leaders.
 - Community representatives.
 
@@ -342,7 +342,7 @@ TJF shall collaborate with:
 - Universities.
 - Think tanks.
 - Research institutes.
-- International organizations.
+- International organisations.
 - Government institutions.
 
 Partnerships may support:
@@ -445,7 +445,7 @@ This Framework shall be reviewed:
 
 # Conclusion
 
-Policy research enables organizations to move beyond responding to problems and contribute to shaping better solutions.
+Policy research enables organisations to move beyond responding to problems and contribute to shaping better solutions.
 
 Through this Policy Research Framework, The Jopetnah Foundation commits to producing credible evidence, encouraging informed dialogue and supporting policies that advance inclusive and sustainable development.
 

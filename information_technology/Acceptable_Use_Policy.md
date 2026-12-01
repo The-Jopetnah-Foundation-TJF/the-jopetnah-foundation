@@ -19,9 +19,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) provides technology resources to support organizational operations, programme delivery, communication and collaboration.
+The Jopetnah Foundation (TJF) provides technology resources to support organisational operations, programme delivery, communication and collaboration.
 
-This Acceptable Use Policy establishes the rules and responsibilities governing the appropriate use of TJF technology resources. It ensures that digital systems are used securely, ethically and effectively while protecting organizational information and reputation.
+This Acceptable Use Policy establishes the rules and responsibilities governing the appropriate use of TJF technology resources. It ensures that digital systems are used securely, ethically and effectively while protecting organisational information and reputation.
 
 ---
 
@@ -34,7 +34,7 @@ This Policy aims to:
 - Reduce cybersecurity risks.
 - Prevent misuse of digital resources.
 - Define user responsibilities.
-- Support compliance with organizational policies.
+- Support compliance with organisational policies.
 
 ---
 
@@ -48,7 +48,7 @@ This Policy applies to:
 - Interns.
 - Consultants.
 - Contractors.
-- Partner personnel with authorized access.
+- Partner personnel with authorised access.
 
 It applies to:
 
@@ -68,8 +68,8 @@ It applies to:
 
 Users must ensure that technology resources are:
 
-- Used for legitimate organizational purposes.
-- Protected from unauthorized access.
+- Used for legitimate organisational purposes.
+- Protected from unauthorised access.
 - Used in compliance with applicable laws.
 - Managed responsibly.
 - Used in a manner consistent with TJF values.
@@ -107,7 +107,7 @@ Users must:
 Users must:
 
 - Use approved TJF devices appropriately.
-- Install only authorized software.
+- Install only authorised software.
 - Apply required security updates.
 - Protect devices from damage or theft.
 - Report lost or stolen equipment immediately.
@@ -115,8 +115,8 @@ Users must:
 Users must not:
 
 - Disable security controls.
-- Modify system configurations without authorization.
-- Install unauthorized applications.
+- Modify system configurations without authorisation.
+- Install unauthorised applications.
 
 ---
 
@@ -136,13 +136,13 @@ Users must not:
 - Send harmful content.
 - Conduct fraudulent activities.
 - Impersonate others.
-- Distribute unauthorized bulk messages.
+- Distribute unauthorised bulk messages.
 
 ---
 
 # 8. Internet Usage
 
-Internet access is provided for organizational purposes.
+Internet access is provided for organisational purposes.
 
 Users should:
 
@@ -157,7 +157,7 @@ Users must not use TJF systems for:
 - Harassment.
 - Hate speech.
 - Fraud.
-- Unauthorized commercial activities.
+- Unauthorised commercial activities.
 
 ---
 
@@ -166,11 +166,11 @@ Users must not use TJF systems for:
 Users representing TJF online must:
 
 - Follow approved communication guidelines.
-- Protect organizational reputation.
+- Protect organisational reputation.
 - Avoid sharing confidential information.
 - Clearly distinguish personal opinions from official TJF positions.
 
-Only authorized personnel may publish official TJF statements.
+Only authorised personnel may publish official TJF statements.
 
 ---
 
@@ -181,7 +181,7 @@ Users accessing cloud systems must:
 - Use approved platforms.
 - Protect shared files.
 - Follow access permissions.
-- Avoid unauthorized sharing.
+- Avoid unauthorised sharing.
 
 Confidential documents must only be stored in approved locations.
 
@@ -193,7 +193,7 @@ Users must:
 
 - Collect only necessary information.
 - Protect personal data.
-- Avoid unauthorized disclosure.
+- Avoid unauthorised disclosure.
 - Secure sensitive documents.
 
 Users must follow TJF's Data Protection and Privacy Policy.
@@ -218,10 +218,10 @@ Users must not:
 
 ## Security Violations
 
-- Access systems without authorization.
+- Access systems without authorisation.
 - Attempt to bypass security controls.
 - Introduce malware.
-- Conduct unauthorized testing.
+- Conduct unauthorised testing.
 
 ---
 
@@ -229,7 +229,7 @@ Users must not:
 
 - Copy confidential information without approval.
 - Share restricted documents improperly.
-- Remove organizational data without authorization.
+- Remove organisational data without authorisation.
 
 ---
 
@@ -238,7 +238,7 @@ Users must not:
 - Harassment.
 - Discrimination.
 - Threatening communication.
-- Misuse of organizational platforms.
+- Misuse of organisational platforms.
 
 ---
 
@@ -246,7 +246,7 @@ Users must not:
 
 - Fraud.
 - Copyright infringement.
-- Unauthorized financial activities.
+- Unauthorised financial activities.
 - Any activity prohibited by law.
 
 ---
@@ -311,7 +311,7 @@ Serious violations may result in further legal action where appropriate.
 
 External users accessing TJF systems must:
 
-- Receive authorization.
+- Receive authorisation.
 - Follow security requirements.
 - Protect TJF information.
 - Remove access when no longer required.
@@ -336,7 +336,7 @@ This Policy shall be reviewed:
 - Every two years.
 - Following major technology changes.
 - After significant security incidents.
-- When organizational requirements change.
+- When organisational requirements change.
 
 ---
 

@@ -21,7 +21,7 @@ related_documents:
 
 Reliable evidence depends on reliable data.
 
-The Jopetnah Foundation (TJF) adopts standardized data collection tools and procedures to ensure that programme information is accurate, timely, ethical and suitable for decision-making, learning and donor reporting.
+The Jopetnah Foundation (TJF) adopts standardised data collection tools and procedures to ensure that programme information is accurate, timely, ethical and suitable for decision-making, learning and donor reporting.
 
 This Guide establishes the minimum standards for data collection across all TJF programmes and projects.
 
@@ -31,7 +31,7 @@ This Guide establishes the minimum standards for data collection across all TJF 
 
 This Guide aims to:
 
-- Standardize data collection methods.
+- Standardise data collection methods.
 - Improve data quality.
 - Ensure ethical data practices.
 - Promote consistency across programmes.
@@ -98,7 +98,7 @@ Common tools:
 
 Purpose:
 
-Collect standardized information from a defined group of respondents.
+Collect standardised information from a defined group of respondents.
 
 Recommended for:
 
@@ -319,9 +319,9 @@ Collected data should be:
 - Stored securely.
 - Password protected where applicable.
 - Backed up regularly.
-- Accessible only to authorized personnel.
+- Accessible only to authorised personnel.
 
-Sensitive information should never be shared without authorization.
+Sensitive information should never be shared without authorisation.
 
 ---
 
@@ -367,7 +367,7 @@ Sensitive information should never be shared without authorization.
 |---|---|
 | Interviewee | |
 | Position | |
-| Organization | |
+| Organisation | |
 | Interview Date | |
 | Interviewer | |
 | Summary of Key Findings | |
@@ -416,7 +416,7 @@ Lessons learned should inform future revisions.
 
 High-quality programmes depend on high-quality data.
 
-By applying standardized data collection methods, ethical practices and strong quality assurance, The Jopetnah Foundation ensures that its decisions, reporting and learning are based on credible evidence.
+By applying standardised data collection methods, ethical practices and strong quality assurance, The Jopetnah Foundation ensures that its decisions, reporting and learning are based on credible evidence.
 
 ---
 

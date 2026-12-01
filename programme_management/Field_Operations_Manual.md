@@ -33,7 +33,7 @@ This Field Operations Manual establishes the standards and procedures that guide
 
 This Manual aims to:
 
-- Standardize field operations.
+- Standardise field operations.
 - Strengthen programme implementation.
 - Guide field staff responsibilities.
 - Promote safety and accountability.
@@ -83,7 +83,7 @@ Field teams must demonstrate:
 
 ## Community Respect
 
-Field teams must recognize:
+Field teams must recognise:
 
 - Local knowledge.
 - Cultural practices.
@@ -93,7 +93,7 @@ Field teams must recognize:
 
 ## Safety First
 
-All activities must prioritize:
+All activities must prioritise:
 
 - Staff safety.
 - Community safety.
@@ -360,7 +360,7 @@ Field teams must ensure:
 
 Field operations should:
 
-- Minimize waste.
+- Minimise waste.
 - Protect local environments.
 - Use resources responsibly.
 
@@ -427,7 +427,7 @@ This Manual shall be reviewed:
 
 Strong field operations translate TJF’s mission into practical action within communities.
 
-Through professional teams, responsible procedures and community-centered implementation, The Jopetnah Foundation ensures that programmes are delivered effectively, safely and with lasting impact.
+Through professional teams, responsible procedures and community-centred implementation, The Jopetnah Foundation ensures that programmes are delivered effectively, safely and with lasting impact.
 
 ---
 

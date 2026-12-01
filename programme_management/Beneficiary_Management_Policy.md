@@ -211,7 +211,7 @@ Information should be verified where appropriate.
 
 ## Secure
 
-Data must be protected from unauthorized access.
+Data must be protected from unauthorised access.
 
 ---
 
@@ -223,7 +223,7 @@ Only necessary information should be collected.
 
 ## Confidential
 
-Personal information should only be shared for authorized purposes.
+Personal information should only be shared for authorised purposes.
 
 ---
 

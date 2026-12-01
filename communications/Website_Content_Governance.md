@@ -160,7 +160,7 @@ Website content should:
 
 # 8. Accessibility
 
-The website should strive to meet recognized accessibility standards.
+The website should strive to meet recognised accessibility standards.
 
 Content creators should:
 
@@ -173,7 +173,7 @@ Content creators should:
 
 ---
 
-# 9. Search Engine Optimization (SEO)
+# 9. Search Engine Optimisation (SEO)
 
 Content should:
 
@@ -216,7 +216,7 @@ Forms that collect personal information should:
 Website administrators should:
 
 - Apply security updates promptly.
-- Monitor for unauthorized changes.
+- Monitor for unauthorised changes.
 - Use secure authentication methods.
 - Restrict administrative access.
 - Maintain regular backups.

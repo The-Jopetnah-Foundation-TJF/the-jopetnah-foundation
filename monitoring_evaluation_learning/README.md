@@ -50,11 +50,11 @@ The active working set for MEAL documentation is therefore:
 
 The purpose of the MEAL Framework is to:
 
-- Establish a standardized approach to measuring results.
+- Establish a standardised approach to measuring results.
 - Strengthen programme quality.
 - Support evidence-based decision-making.
 - Improve accountability to stakeholders.
-- Promote organizational learning.
+- Promote organisational learning.
 
 ---
 

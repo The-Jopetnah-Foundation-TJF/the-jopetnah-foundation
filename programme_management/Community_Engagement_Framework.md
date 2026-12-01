@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development is achieved when communities actively participate in decisions affecting their lives.
+The Jopetnah Foundation (TJF) recognises that sustainable development is achieved when communities actively participate in decisions affecting their lives.
 
 This Community Engagement Framework establishes TJF’s approach to building respectful, inclusive and accountable relationships with communities.
 
@@ -257,7 +257,7 @@ Role:
 
 ---
 
-## Partner Organizations
+## Partner Organisations
 
 Role:
 
@@ -380,7 +380,7 @@ Indicators may include:
 
 Responsible for:
 
-- Promoting community-centered leadership.
+- Promoting community-centred leadership.
 - Ensuring accountability commitments.
 
 ---

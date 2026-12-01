@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that children require special protection due to their age, vulnerability and dependence on adults.
+The Jopetnah Foundation (TJF) recognises that children require special protection due to their age, vulnerability and dependence on adults.
 
 TJF is committed to creating safe environments where children are protected from abuse, exploitation, neglect, violence and any form of harm.
 
@@ -81,7 +81,7 @@ TJF follows these principles:
 
 ## Best Interests of the Child
 
-All decisions affecting children must prioritize their safety, wellbeing and development.
+All decisions affecting children must prioritise their safety, wellbeing and development.
 
 ---
 
@@ -122,7 +122,7 @@ Every child deserves protection regardless of:
 
 # 5. Types of Child Protection Risks
 
-TJF recognizes risks including:
+TJF recognises risks including:
 
 ---
 
@@ -210,7 +210,7 @@ TJF representatives must never:
 - Engage in inappropriate relationships.
 - Use children for personal benefit.
 - Exchange inappropriate gifts or favours.
-- Take or share child images without authorization.
+- Take or share child images without authorisation.
 - Ignore child protection concerns.
 
 ---
@@ -313,7 +313,7 @@ TJF shall appoint responsible persons to:
 
 # 15. Partner Requirements
 
-Organizations working with TJF children must:
+Organisations working with TJF children must:
 
 - Adopt child protection standards.
 - Train personnel.
@@ -327,7 +327,7 @@ Organizations working with TJF children must:
 TJF shall provide training on:
 
 - Child protection principles.
-- Recognizing risks.
+- Recognising risks.
 - Reporting procedures.
 - Safe communication.
 - Ethical conduct.

@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The **Jopetnah Foundation (TJF)** is an independent, non-profit and non-partisan charitable organization committed to empowering communities through sustainable development initiatives.
+The **Jopetnah Foundation (TJF)** is an independent, non-profit and non-partisan charitable organisation committed to empowering communities through sustainable development initiatives.
 
 The Foundation works with communities, governments, civil society, development partners, academic institutions and the private sector to design and implement programmes that improve lives and strengthen resilience.
 
@@ -27,11 +27,11 @@ Our work is guided by principles of integrity, accountability, inclusion, innova
 
 ---
 
-# Organizational Identity
+# Organisational Identity
 
 | Item | Description |
 |------|-------------|
-| Organization | The Jopetnah Foundation |
+| Organisation | The Jopetnah Foundation |
 | Type | Non-profit Foundation |
 | Headquarters | Kampala, Uganda *(update if required)* |
 | Geographic Focus | Uganda with potential regional expansion |
@@ -116,7 +116,7 @@ Promoting climate resilience, environmental stewardship and sustainable natural 
 
 ## Institutional Capacity
 
-Strengthening governance, leadership, technology, research, monitoring and organizational effectiveness.
+Strengthening governance, leadership, technology, research, monitoring and organisational effectiveness.
 
 ---
 
@@ -145,7 +145,7 @@ The Foundation is governed by a Board of Trustees responsible for:
 - Policy approval
 - Financial stewardship
 - Risk management
-- Organizational accountability
+- Organisational accountability
 
 The Executive Director is responsible for day-to-day leadership and implementation of Board-approved strategies.
 
@@ -161,11 +161,11 @@ We actively seek partnerships with:
 
 - Governments
 - Development agencies
-- Private sector organizations
+- Private sector organisations
 - Academic institutions
-- Civil society organizations
+- Civil society organisations
 - Philanthropic foundations
-- Community-based organizations
+- Community-based organisations
 
 Partnerships are built on trust, transparency and shared impact.
 
@@ -222,7 +222,7 @@ No single funding source should compromise the Foundation's independence or miss
 
 # Risk Management
 
-The Foundation recognizes that responsible risk management is essential for sustainable development.
+The Foundation recognises that responsible risk management is essential for sustainable development.
 
 Key areas of focus include:
 
@@ -248,7 +248,7 @@ The Foundation is committed to:
 - Accurate reporting
 - Open communication
 - Compliance with applicable laws
-- Continuous organizational improvement
+- Continuous organisational improvement
 
 Transparency strengthens public confidence and supports long-term partnerships.
 
@@ -256,12 +256,12 @@ Transparency strengthens public confidence and supports long-term partnerships.
 
 # Strategic Priorities (2026–2030)
 
-During the current strategic period, the Foundation will prioritize:
+During the current strategic period, the Foundation will prioritise:
 
 - Expansion of community impact programmes
 - Institutional strengthening
 - Partnership development
-- Resource mobilization
+- Resource mobilisation
 - Digital transformation
 - Research and innovation
 - Environmental sustainability

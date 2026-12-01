@@ -4,7 +4,7 @@ document_number: TJF-DR-002
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -33,7 +33,7 @@ This Framework applies to all fundraising and partnership activities undertaken 
 - Corporate partnerships
 - Institutional grants
 - Foundations
-- Faith-based organizations
+- Faith-based organisations
 - Government partnerships
 - International development agencies
 - Universities and research institutions
@@ -199,7 +199,7 @@ All proposals shall be evidence-based and aligned with the Foundation's Strategi
 
 ## Stage 6 — Due Diligence
 
-Before formalizing a partnership, both parties should complete appropriate due diligence processes.
+Before formalising a partnership, both parties should complete appropriate due diligence processes.
 
 This may include:
 
@@ -231,10 +231,10 @@ Where collaboration proceeds, a formal agreement should define:
 
 The Foundation implements activities in accordance with approved work plans, budgets and partnership agreements.
 
-Implementation shall emphasize:
+Implementation shall emphasise:
 
 - Community participation
-- Efficient resource utilization
+- Efficient resource utilisation
 - Continuous monitoring
 - Adaptive management
 
@@ -286,7 +286,7 @@ Approves strategic partnerships and represents the Foundation in high-level enga
 
 ---
 
-## Partnerships & Resource Mobilization
+## Partnerships & Resource Mobilisation
 
 Responsible for:
 
@@ -387,7 +387,7 @@ Implementation of this Framework should contribute to:
 
 # 12. Document Review
 
-This Framework shall be reviewed at least once every two years or earlier where significant organizational, legal or strategic changes occur.
+This Framework shall be reviewed at least once every two years or earlier where significant organisational, legal or strategic changes occur.
 
 ---
 

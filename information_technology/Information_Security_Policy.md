@@ -22,7 +22,7 @@ related_documents:
 
 Information is one of The Jopetnah Foundation's (TJF) most valuable assets. Protecting information is essential to maintaining trust with communities, donors, partners, employees, regulators and stakeholders.
 
-This Information Security Policy establishes the principles, controls and responsibilities required to protect TJF's information assets from unauthorized access, disclosure, alteration, destruction or disruption.
+This Information Security Policy establishes the principles, controls and responsibilities required to protect TJF's information assets from unauthorised access, disclosure, alteration, destruction or disruption.
 
 The Policy supports TJF's commitment to confidentiality, integrity, availability and responsible information management.
 
@@ -33,12 +33,12 @@ The Policy supports TJF's commitment to confidentiality, integrity, availability
 This Policy aims to:
 
 - Protect TJF information assets.
-- Prevent unauthorized access and misuse.
+- Prevent unauthorised access and misuse.
 - Reduce cybersecurity risks.
 - Promote secure technology practices.
 - Establish user responsibilities.
 - Support compliance with applicable data protection requirements.
-- Strengthen organizational resilience.
+- Strengthen organisational resilience.
 
 ---
 
@@ -75,13 +75,13 @@ TJF follows three fundamental information security principles:
 
 ## Confidentiality
 
-Information must only be accessed by authorized individuals.
+Information must only be accessed by authorised individuals.
 
 ---
 
 ## Integrity
 
-Information must remain accurate, complete and protected from unauthorized modification.
+Information must remain accurate, complete and protected from unauthorised modification.
 
 ---
 
@@ -239,7 +239,7 @@ Users must:
 - Protect TJF devices from theft.
 - Install approved security updates.
 - Use security software where provided.
-- Avoid unauthorized software installations.
+- Avoid unauthorised software installations.
 - Report lost or stolen devices immediately.
 
 ---
@@ -264,7 +264,7 @@ TJF shall protect personal and sensitive information through:
 - Appropriate access controls.
 - Secure storage.
 - Responsible sharing.
-- Data minimization.
+- Data minimisation.
 - Secure disposal.
 
 Personal information must only be processed for legitimate purposes.
@@ -298,7 +298,7 @@ Users working remotely must:
 
 Users must:
 
-- Use authorized software only.
+- Use authorised software only.
 - Avoid pirated applications.
 - Apply updates promptly.
 - Report software vulnerabilities.
@@ -345,7 +345,7 @@ All users share responsibility for information security.
 
 Users must immediately report:
 
-- Unauthorized access.
+- Unauthorised access.
 - Lost devices.
 - Malware infections.
 - Data breaches.

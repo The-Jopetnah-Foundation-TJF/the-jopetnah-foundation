@@ -98,7 +98,7 @@ Additional members may be appointed depending on the nature of the incident.
 
 Examples:
 
-- Localized operational disruption.
+- Localised operational disruption.
 - Minor service interruption.
 - Isolated stakeholder complaint.
 
@@ -209,7 +209,7 @@ Avoid speculation or assigning blame before facts are confirmed.
 
 During a crisis:
 
-- Only authorized spokespersons may speak on behalf of TJF.
+- Only authorised spokespersons may speak on behalf of TJF.
 - Media enquiries should be coordinated through the Communications Department.
 - Press statements should be approved before release.
 - Interviews should be carefully prepared.
@@ -302,14 +302,14 @@ Recommendations should be documented and tracked to completion.
 
 ## Board of Trustees
 
-- Provides strategic oversight during major organizational crises.
+- Provides strategic oversight during major organisational crises.
 - Reviews significant post-incident findings where appropriate.
 
 ---
 
 ## Executive Director
 
-- Authorizes major public statements.
+- Authorises major public statements.
 - Leads executive decision-making.
 - Activates the Crisis Communication Team when required.
 
@@ -331,8 +331,8 @@ Responsible for:
 All personnel should:
 
 - Report incidents promptly through established channels.
-- Avoid unauthorized public statements.
-- Refer media enquiries to authorized spokespersons.
+- Avoid unauthorised public statements.
+- Refer media enquiries to authorised spokespersons.
 - Follow approved communication guidance.
 
 ---
@@ -344,16 +344,16 @@ This Plan should be reviewed:
 - Annually.
 - Following every major incident.
 - After crisis simulation exercises.
-- When organizational risks or communication technologies change.
+- When organisational risks or communication technologies change.
 
 ---
 
 # Conclusion
 
-Effective crisis communication is essential to protecting people, maintaining trust and supporting organizational resilience.
+Effective crisis communication is essential to protecting people, maintaining trust and supporting organisational resilience.
 
 By following this Plan, The Jopetnah Foundation is better prepared to respond to challenging situations with clarity, compassion and accountability while safeguarding its mission, stakeholders and reputation.
 
 ---
 
-> **In times of uncertainty, clear, honest and timely communication is one of an organization's strongest assets.**
+> **In times of uncertainty, clear, honest and timely communication is one of an organisation's strongest assets.**

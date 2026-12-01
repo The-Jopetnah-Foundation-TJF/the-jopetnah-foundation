@@ -36,7 +36,7 @@ This Mechanism aims to:
 - Improve programme quality through stakeholder feedback.
 - Provide safe channels for raising concerns.
 - Ensure timely and fair responses.
-- Promote continuous organizational learning.
+- Promote continuous organisational learning.
 
 ---
 
@@ -219,7 +219,7 @@ Serious matters may require different timelines depending on the nature of the i
 
 Information should be:
 
-- Shared only with authorized personnel.
+- Shared only with authorised personnel.
 - Stored securely.
 - Managed in accordance with TJF's data protection and confidentiality requirements.
 
@@ -259,13 +259,13 @@ Feedback trends should be reviewed regularly to identify:
 - Opportunities for improvement.
 - Good practices to replicate.
 
-Lessons learned should inform programme planning and organizational development.
+Lessons learned should inform programme planning and organisational development.
 
 ---
 
 # 13. Reporting
 
-Periodic reports should summarize:
+Periodic reports should summarise:
 
 - Number of feedback cases received.
 - Types of feedback.
@@ -282,7 +282,7 @@ Personal information should not be disclosed in public reports.
 
 ## Board of Trustees
 
-- Provides oversight of organizational accountability.
+- Provides oversight of organisational accountability.
 
 ---
 
@@ -296,7 +296,7 @@ Personal information should not be disclosed in public reports.
 ## MEAL Department
 
 - Maintains the feedback system.
-- Analyzes trends.
+- Analyses trends.
 - Produces periodic reports.
 
 ---

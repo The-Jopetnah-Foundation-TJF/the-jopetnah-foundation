@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the media as an important partner in informing the public, promoting accountability and increasing awareness of sustainable development initiatives.
+The Jopetnah Foundation (TJF) recognises the media as an important partner in informing the public, promoting accountability and increasing awareness of sustainable development initiatives.
 
 This Policy establishes principles and procedures for engaging with the media in a professional, transparent and consistent manner while protecting the Foundation's reputation, beneficiaries and confidential information.
 
@@ -31,9 +31,9 @@ This Policy establishes principles and procedures for engaging with the media in
 This Policy aims to:
 
 - Promote accurate and timely public communication.
-- Strengthen positive relationships with media organizations.
+- Strengthen positive relationships with media organisations.
 - Protect the Foundation's reputation.
-- Ensure consistent organizational messaging.
+- Ensure consistent organisational messaging.
 - Support transparency and accountability.
 - Safeguard confidential and sensitive information.
 
@@ -49,7 +49,7 @@ This Policy applies to:
 - Volunteers.
 - Consultants.
 - Contractors.
-- Individuals authorized to speak on behalf of TJF.
+- Individuals authorised to speak on behalf of TJF.
 
 It covers interactions with:
 
@@ -86,7 +86,7 @@ The following may act as official spokespersons unless authority is delegated:
 - Executive Director.
 - Chairperson of the Board (for governance matters, where appropriate).
 - Communications & Public Relations Manager.
-- Other staff expressly authorized by the Executive Director.
+- Other staff expressly authorised by the Executive Director.
 
 Staff should not present personal opinions as official TJF positions.
 
@@ -143,7 +143,7 @@ Press releases may be issued for:
 - Research findings.
 - Public events.
 - Awards and recognition.
-- Official organizational statements.
+- Official organisational statements.
 
 All press releases should be reviewed and approved before publication.
 
@@ -151,7 +151,7 @@ All press releases should be reviewed and approved before publication.
 
 # 8. Press Conferences
 
-Press conferences may be organized when:
+Press conferences may be organised when:
 
 - Announcing major initiatives.
 - Responding to significant public interest.
@@ -177,7 +177,7 @@ TJF should:
 
 # 10. Confidential Information
 
-The following should not be disclosed without authorization:
+The following should not be disclosed without authorisation:
 
 - Personal information.
 - Confidential donor information.
@@ -204,8 +204,8 @@ Where inaccurate information is published, the Communications Department should:
 
 During a crisis:
 
-- Communications should be centralized.
-- Only authorized spokespersons may issue public statements.
+- Communications should be centralised.
+- Only authorised spokespersons may issue public statements.
 - Information should be verified before release.
 - Updates should be provided as appropriate.
 
@@ -245,7 +245,7 @@ Records should be retained in accordance with TJF's Records Management Policy.
 
 ## Board of Trustees
 
-- Oversees matters affecting organizational reputation.
+- Oversees matters affecting organisational reputation.
 
 ---
 
@@ -274,7 +274,7 @@ Responsible for:
 Staff should:
 
 - Refer media enquiries appropriately.
-- Avoid unauthorized public statements.
+- Avoid unauthorised public statements.
 - Protect confidential information.
 - Support approved communication activities.
 
@@ -286,7 +286,7 @@ This Policy should be reviewed:
 
 - Every three years.
 - Following significant media incidents.
-- After major organizational changes.
+- After major organisational changes.
 - When communication practices or legal requirements change.
 
 ---
@@ -295,8 +295,8 @@ This Policy should be reviewed:
 
 Constructive engagement with the media helps strengthen public understanding, accountability and confidence in The Jopetnah Foundation.
 
-By following this Policy, TJF ensures that media interactions are professional, coordinated and aligned with its mission, while protecting the interests of beneficiaries, partners and the organization.
+By following this Policy, TJF ensures that media interactions are professional, coordinated and aligned with its mission, while protecting the interests of beneficiaries, partners and the organisation.
 
 ---
 
-> **Credible organizations build strong reputations through truthful, timely and responsible communication.**
+> **Credible organisations build strong reputations through truthful, timely and responsible communication.**

@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes data as a strategic asset that enables evidence-based decision-making, improved programme delivery, operational efficiency and measurable social impact.
+The Jopetnah Foundation (TJF) recognises data as a strategic asset that enables evidence-based decision-making, improved programme delivery, operational efficiency and measurable social impact.
 
-This Data Intelligence Framework establishes TJF’s approach to collecting, managing, analyzing, protecting and applying data to generate meaningful insights that support communities, programmes and institutional growth.
+This Data Intelligence Framework establishes TJF’s approach to collecting, managing, analysing, protecting and applying data to generate meaningful insights that support communities, programmes and institutional growth.
 
 Through responsible use of technology, analytics and emerging intelligence systems, TJF aims to become a data-driven development institution capable of anticipating challenges, measuring impact and designing better solutions.
 
@@ -70,13 +70,13 @@ It applies to:
 
 # 3. Data Intelligence Vision
 
-To establish TJF as a globally recognized data-driven foundation that transforms information into intelligence, insights and impactful decisions.
+To establish TJF as a globally recognised data-driven foundation that transforms information into intelligence, insights and impactful decisions.
 
 ---
 
 # 4. Data Intelligence Mission
 
-To collect, protect, analyze and apply quality data to improve programmes, strengthen accountability and accelerate sustainable development outcomes.
+To collect, protect, analyse and apply quality data to improve programmes, strengthen accountability and accelerate sustainable development outcomes.
 
 ---
 
@@ -92,13 +92,13 @@ Data must be reliable, complete and verified.
 
 ## Accessibility
 
-Authorized users should have timely access to relevant information.
+Authorised users should have timely access to relevant information.
 
 ---
 
 ## Security
 
-Data shall be protected against unauthorized access, loss or misuse.
+Data shall be protected against unauthorised access, loss or misuse.
 
 ---
 
@@ -224,7 +224,7 @@ Collection methods may include:
 
 # 11. Data Management Systems
 
-TJF may utilize:
+TJF may utilise:
 
 - Management information systems.
 - Customer relationship systems.
@@ -296,7 +296,7 @@ AI applications shall follow ethical standards and human oversight requirements.
 
 ---
 
-# 14. Data Visualization and Dashboards
+# 14. Data Visualisation and Dashboards
 
 TJF shall develop dashboards supporting:
 
@@ -346,7 +346,7 @@ Sensitive personal information shall receive enhanced protection.
 Data sharing shall be based on:
 
 - Legitimate purpose.
-- Appropriate authorization.
+- Appropriate authorisation.
 - Privacy protection.
 - Partnership agreements.
 - Ethical considerations.
@@ -389,7 +389,7 @@ Using evidence to improve interventions.
 
 ---
 
-## Resource Optimization
+## Resource Optimisation
 
 Directing resources where they create maximum impact.
 
@@ -489,7 +489,7 @@ This Framework shall be reviewed:
 - Every three years.
 - Following major technology changes.
 - After data governance assessments.
-- Based on organizational learning.
+- Based on organisational learning.
 
 ---
 
@@ -497,7 +497,7 @@ This Framework shall be reviewed:
 
 Data is a foundation for effective decision-making, accountability and innovation.
 
-Through this Data Intelligence Framework, The Jopetnah Foundation commits to becoming a responsible, intelligent and technology-enabled organization that transforms information into insights and insights into sustainable impact.
+Through this Data Intelligence Framework, The Jopetnah Foundation commits to becoming a responsible, intelligent and technology-enabled organisation that transforms information into insights and insights into sustainable impact.
 
 ---
 

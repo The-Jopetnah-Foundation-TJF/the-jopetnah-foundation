@@ -4,7 +4,7 @@ document_number: TJF-DR-008
 version: 1.0
 status: Approved
 classification: Internal
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -105,7 +105,7 @@ Before investing time in proposal development, confirm:
 - Mission alignment
 - Geographic eligibility
 - Programme eligibility
-- Organization eligibility
+- Organisation eligibility
 - Funding amount
 - Timeline
 - Compliance requirements
@@ -119,7 +119,7 @@ Before investing time in proposal development, confirm:
 The Executive Director (or delegated authority) should decide whether to proceed based on:
 
 - Strategic fit
-- Organizational capacity
+- Organisational capacity
 - Available resources
 - Competitive positioning
 - Partnership opportunities
@@ -204,7 +204,7 @@ The Executive Director (or delegated authority) should confirm that:
 - The Foundation has capacity to deliver.
 - Risks are understood.
 - Financial commitments are acceptable.
-- Submission is authorized.
+- Submission is authorised.
 
 No proposal should be submitted without formal approval.
 
@@ -276,7 +276,7 @@ Proposal development shall be conducted with integrity.
 
 The Foundation will not:
 
-- Misrepresent organizational capacity
+- Misrepresent organisational capacity
 - Exaggerate impact
 - Fabricate data
 - Duplicate funding requests without disclosure
@@ -303,7 +303,7 @@ Version control should be applied throughout the proposal development process.
 
 # Review
 
-This guide shall be reviewed annually and updated to reflect changes in donor expectations, organizational processes, and lessons learned.
+This guide shall be reviewed annually and updated to reflect changes in donor expectations, organisational processes, and lessons learned.
 
 ---
 

@@ -25,9 +25,9 @@ related_documents:
 
 ## Executive Summary
 
-Technology is a strategic enabler of The Jopetnah Foundation's mission. Reliable digital systems improve programme delivery, organizational efficiency, accountability, collaboration and evidence-based decision-making.
+Technology is a strategic enabler of The Jopetnah Foundation's mission. Reliable digital systems improve programme delivery, organisational efficiency, accountability, collaboration and evidence-based decision-making.
 
-This repository establishes the governance framework for managing information technology, cybersecurity, digital transformation and organizational knowledge in a secure, responsible and sustainable manner.
+This repository establishes the governance framework for managing information technology, cybersecurity, digital transformation and organisational knowledge in a secure, responsible and sustainable manner.
 
 ---
 
@@ -85,7 +85,7 @@ Technology within TJF should be:
 - Innovative.
 - Cost-effective.
 - User-centred.
-- Compliant with applicable laws and organizational policies.
+- Compliant with applicable laws and organisational policies.
 
 ---
 
@@ -113,7 +113,7 @@ information_technology/
 
 The Board of Trustees provides strategic oversight for technology governance.
 
-The Executive Director is accountable for organizational implementation.
+The Executive Director is accountable for organisational implementation.
 
 The Information Technology Department is responsible for day-to-day management of digital infrastructure, cybersecurity, technology projects and user support.
 
@@ -129,7 +129,7 @@ The technology governance framework should be reviewed regularly to address:
 - Changes in technology.
 - Regulatory developments.
 - Lessons learned from incidents.
-- Organizational growth and changing operational needs.
+- Organisational growth and changing operational needs.
 
 ---
 
@@ -137,8 +137,8 @@ The technology governance framework should be reviewed regularly to address:
 
 Modern, secure and well-governed technology is essential to achieving TJF's mission.
 
-By implementing this framework, The Jopetnah Foundation strengthens operational resilience, safeguards information, enables innovation and ensures that technology continues to support sustainable development and organizational excellence.
+By implementing this framework, The Jopetnah Foundation strengthens operational resilience, safeguards information, enables innovation and ensures that technology continues to support sustainable development and organisational excellence.
 
 ---
 
-> **Technology delivers its greatest value when it is secure, trusted and used to empower people, strengthen organizations and improve lives.**
+> **Technology delivers its greatest value when it is secure, trusted and used to empower people, strengthen organisations and improve lives.**

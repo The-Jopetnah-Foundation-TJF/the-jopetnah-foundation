@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development requires continuous learning, experimentation and innovation.
+The Jopetnah Foundation (TJF) recognises that sustainable development requires continuous learning, experimentation and innovation.
 
 This Learning and Innovation Labs Framework establishes institutional platforms where researchers, communities, innovators, entrepreneurs, staff and partners can collaborate to develop, test and scale solutions to complex social, economic, humanitarian and environmental challenges.
 
@@ -107,7 +107,7 @@ Ensuring participation of communities and underrepresented groups.
 
 ## Impact
 
-Prioritizing solutions that create measurable benefits.
+Prioritising solutions that create measurable benefits.
 
 ---
 
@@ -125,7 +125,7 @@ TJF seeks to:
 - Strengthen research application.
 - Support emerging innovators.
 - Develop practical solutions.
-- Improve organizational learning.
+- Improve organisational learning.
 - Build innovation partnerships.
 
 ---
@@ -311,7 +311,7 @@ Communities shall participate through:
 - Feedback.
 - Evaluation.
 
-Community members shall be recognized as partners and innovators.
+Community members shall be recognised as partners and innovators.
 
 ---
 
@@ -323,7 +323,7 @@ TJF Labs may collaborate with:
 - Technology companies.
 - Research institutions.
 - Governments.
-- Private sector organizations.
+- Private sector organisations.
 - Social enterprises.
 - Innovation networks.
 

@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective humanitarian action requires strong collaboration among governments, humanitarian organizations, communities, donors, private sector actors and development partners.
+The Jopetnah Foundation (TJF) recognises that effective humanitarian action requires strong collaboration among governments, humanitarian organisations, communities, donors, private sector actors and development partners.
 
 This Humanitarian Partnership Framework establishes the principles, processes and governance arrangements that guide TJF’s humanitarian partnerships to ensure coordinated, ethical, accountable and impactful emergency response.
 
@@ -36,7 +36,7 @@ This Framework aims to:
 - Strengthen coordination during emergencies.
 - Improve collective humanitarian impact.
 - Promote accountability among partners.
-- Support effective resource mobilization.
+- Support effective resource mobilisation.
 - Build long-term humanitarian networks.
 
 ---
@@ -49,11 +49,11 @@ This Framework applies to partnerships with:
 - United Nations agencies.
 - International NGOs.
 - Local NGOs.
-- Community-based organizations.
-- Faith-based organizations.
+- Community-based organisations.
+- Faith-based organisations.
 - Academic institutions.
 - Private sector partners.
-- Philanthropic organizations.
+- Philanthropic organisations.
 - Humanitarian networks.
 
 ---
@@ -94,7 +94,7 @@ Partners shall comply with TJF values, policies and safeguarding standards.
 
 ## Mutual Benefit
 
-Partnerships shall create meaningful value for all stakeholders while prioritizing affected communities.
+Partnerships shall create meaningful value for all stakeholders while prioritising affected communities.
 
 ---
 
@@ -105,7 +105,7 @@ TJF seeks to:
 - Improve humanitarian coordination.
 - Expand emergency response capacity.
 - Access technical expertise.
-- Mobilize additional resources.
+- Mobilise additional resources.
 - Strengthen local humanitarian leadership.
 - Improve programme quality and sustainability.
 
@@ -118,7 +118,7 @@ TJF seeks to:
 Collaboration may include:
 
 - Emergency coordination.
-- Programme authorization.
+- Programme authorisation.
 - Technical cooperation.
 - Public service support.
 - Disaster response planning.
@@ -149,9 +149,9 @@ Collaboration may involve:
 
 ## Community-Based Partnerships
 
-TJF shall prioritize partnerships with:
+TJF shall prioritise partnerships with:
 
-- Local organizations.
+- Local organisations.
 - Community groups.
 - Traditional leadership structures.
 - Volunteer networks.
@@ -190,7 +190,7 @@ Potential partners shall be assessed based on:
 
 Before establishing partnerships, TJF shall review:
 
-## Organizational Profile
+## Organisational Profile
 
 Including:
 
@@ -223,7 +223,7 @@ Including:
 
 # 8. Partnership Agreements
 
-Humanitarian partnerships shall be formalized through appropriate agreements, including:
+Humanitarian partnerships shall be formalised through appropriate agreements, including:
 
 - Memoranda of Understanding (MOUs).
 - Partnership agreements.
@@ -278,7 +278,7 @@ Where appropriate, TJF shall collaborate with partners on:
 - Emergency preparedness planning.
 - Joint assessments.
 - Response strategies.
-- Resource mobilization.
+- Resource mobilisation.
 - Recovery planning.
 
 ---
@@ -365,7 +365,7 @@ Responsible for:
 
 Responsible for:
 
-- Partnership authorization.
+- Partnership authorisation.
 - High-level representation.
 - Strategic relationship management.
 
@@ -410,7 +410,7 @@ Responsible for:
 | Joint emergency programmes implemented | Number |
 | Partner satisfaction | Percentage |
 | Partnership agreements reviewed | Percentage |
-| Joint funding mobilized | Value |
+| Joint funding mobilised | Value |
 | Response coordination effectiveness | Rating |
 
 ---
@@ -428,7 +428,7 @@ This Framework shall be reviewed:
 
 # Conclusion
 
-Strong humanitarian partnerships enable organizations to achieve greater impact than working alone.
+Strong humanitarian partnerships enable organisations to achieve greater impact than working alone.
 
 Through ethical collaboration, shared responsibility and coordinated action, The Jopetnah Foundation strengthens its ability to respond effectively to crises while supporting communities with dignity, compassion and sustainable solutions.
 

@@ -21,11 +21,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that crises can arise unexpectedly and significantly affect its people, programmes, operations, reputation and strategic objectives.
+The Jopetnah Foundation (TJF) recognises that crises can arise unexpectedly and significantly affect its people, programmes, operations, reputation and strategic objectives.
 
 This Crisis Management System establishes a structured approach for identifying, assessing, responding to and recovering from crises through coordinated leadership, effective communication and timely decision-making.
 
-The System ensures that TJF remains resilient, minimizes disruption and continues serving communities during periods of uncertainty.
+The System ensures that TJF remains resilient, minimises disruption and continues serving communities during periods of uncertainty.
 
 ---
 
@@ -34,11 +34,11 @@ The System ensures that TJF remains resilient, minimizes disruption and continue
 This System aims to:
 
 - Establish a coordinated crisis management structure.
-- Protect life, assets and organizational reputation.
+- Protect life, assets and organisational reputation.
 - Ensure timely and informed decision-making.
 - Maintain operational continuity.
 - Strengthen stakeholder confidence.
-- Promote organizational learning after crises.
+- Promote organisational learning after crises.
 
 ---
 
@@ -52,7 +52,7 @@ This System applies to crises affecting:
 - Programmes.
 - Information systems.
 - Financial resources.
-- Organizational reputation.
+- Organisational reputation.
 - Partnerships.
 
 It applies to:
@@ -63,7 +63,7 @@ It applies to:
 - Volunteers.
 - Consultants.
 - Country and regional offices.
-- Partner organizations where applicable.
+- Partner organisations where applicable.
 
 ---
 
@@ -103,7 +103,7 @@ Information shall be accurate, timely and appropriate.
 
 ## Continuous Improvement
 
-Every crisis shall contribute to organizational learning.
+Every crisis shall contribute to organisational learning.
 
 ---
 
@@ -113,7 +113,7 @@ Every crisis shall contribute to organizational learning.
 
 Characteristics:
 
-- Localized impact.
+- Localised impact.
 - Minimal operational disruption.
 - Managed by departmental leadership.
 
@@ -121,7 +121,7 @@ Examples:
 
 - Minor office fire.
 - Short-term IT outage.
-- Localized equipment failure.
+- Localised equipment failure.
 
 ---
 
@@ -141,11 +141,11 @@ Examples:
 
 ---
 
-## Level 3 – Organizational Crisis
+## Level 3 – Organisational Crisis
 
 Characteristics:
 
-- Severe organizational impact.
+- Severe organisational impact.
 - National or international implications.
 - Executive and Board oversight required.
 
@@ -254,9 +254,9 @@ Responsible for:
 
 Responsible for:
 
-- Declaring organizational crises.
+- Declaring organisational crises.
 - Activating the Crisis Management Team.
-- Approving emergency resource mobilization.
+- Approving emergency resource mobilisation.
 - Representing TJF externally.
 
 ---
@@ -291,7 +291,7 @@ Communication audiences include:
 - Media.
 - The public.
 
-Only authorized spokespersons may communicate officially on behalf of TJF.
+Only authorised spokespersons may communicate officially on behalf of TJF.
 
 ---
 
@@ -308,7 +308,7 @@ During crises, TJF shall maintain:
 
 ---
 
-# 12. Resource Mobilization
+# 12. Resource Mobilisation
 
 Emergency resources may include:
 
@@ -325,7 +325,7 @@ Resource allocation shall follow emergency procurement and financial procedures.
 
 # 13. Staff Welfare
 
-TJF shall prioritize:
+TJF shall prioritise:
 
 - Physical safety.
 - Mental health and psychosocial support.
@@ -440,7 +440,7 @@ Responsible for:
 | Indicator | Measurement |
 |-----------|-------------|
 | Crisis response activation time | Time |
-| Crisis Management Team mobilization | Percentage |
+| Crisis Management Team mobilisation | Percentage |
 | Situation reports issued on schedule | Percentage |
 | Recovery plans implemented | Percentage |
 | Staff participation in crisis exercises | Percentage |
@@ -455,13 +455,13 @@ This System shall be reviewed:
 - Every two years.
 - Following major crises.
 - After simulation exercises.
-- Following significant organizational changes.
+- Following significant organisational changes.
 
 ---
 
 # Conclusion
 
-Effective crisis management protects people, preserves organizational integrity and enables TJF to continue serving communities during times of uncertainty.
+Effective crisis management protects people, preserves organisational integrity and enables TJF to continue serving communities during times of uncertainty.
 
 Through strong leadership, coordinated action and continuous improvement, The Jopetnah Foundation remains resilient, responsive and accountable in managing crises of all types.
 

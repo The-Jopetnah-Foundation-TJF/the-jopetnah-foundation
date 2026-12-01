@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that environmental sustainability is essential to achieving long-term social and economic development.
+The Jopetnah Foundation (TJF) recognises that environmental sustainability is essential to achieving long-term social and economic development.
 
 Climate change, environmental degradation and unsustainable resource use disproportionately affect vulnerable communities and threaten sustainable progress.
 
@@ -98,7 +98,7 @@ TJF promotes responsible use of:
 
 ## Climate Responsibility
 
-TJF recognizes the need to address:
+TJF recognises the need to address:
 
 - Climate risks.
 - Environmental vulnerability.
@@ -232,7 +232,7 @@ TJF may support:
 
 Field teams should:
 
-- Minimize environmental disruption.
+- Minimise environmental disruption.
 - Respect local ecosystems.
 - Follow environmental regulations.
 - Promote community awareness.

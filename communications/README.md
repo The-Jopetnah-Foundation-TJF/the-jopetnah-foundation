@@ -32,7 +32,7 @@ The Framework ensures that all communications are accurate, consistent, professi
 This Framework aims to:
 
 - Protect and strengthen the TJF brand.
-- Promote consistent organizational messaging.
+- Promote consistent organisational messaging.
 - Enhance stakeholder engagement.
 - Support fundraising and partnership development.
 - Improve public awareness of TJF programmes.
@@ -110,7 +110,7 @@ Promote evidence-informed dialogue on issues relevant to TJF's mission.
 
 ---
 
-## Resource Mobilization
+## Resource Mobilisation
 
 Support fundraising through clear communication of needs, opportunities and programme impact.
 
@@ -161,7 +161,7 @@ To keep TJF's voice consistent everywhere it appears, staff should use the copy 
 
 **Elevator Pitch (full — for LinkedIn "About," grant applications, verbal introductions):**
 
-> The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: education and youth development, health and wellbeing, livelihoods, and environmental resilience. Our integrated, family-centred approach helps communities move from vulnerability toward stability, opportunity, and lasting resilience. We are currently finalizing registration and building the partnerships, programmes, and systems needed to create practical, locally led, and sustainable impact.
+> The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: education and youth development, health and wellbeing, livelihoods, and environmental resilience. Our integrated, family-centred approach helps communities move from vulnerability toward stability, opportunity, and lasting resilience. We are currently finalising registration and building the partnerships, programmes, and systems needed to create practical, locally led, and sustainable impact.
 >
 > **TJF is building the foundation for lasting community transformation — one life, one family, and one community at a time.**
 
@@ -192,7 +192,7 @@ TJF values constructive engagement with the media.
 
 Media interactions should:
 
-- Be coordinated through authorized spokespersons.
+- Be coordinated through authorised spokespersons.
 - Be factual and evidence-based.
 - Respect confidentiality.
 - Protect beneficiaries and partners.
@@ -208,7 +208,7 @@ Digital platforms should:
 - Provide accurate and current information.
 - Promote accessibility.
 - Encourage respectful engagement.
-- Protect organizational reputation.
+- Protect organisational reputation.
 
 Digital communication includes:
 
@@ -259,14 +259,14 @@ Detailed guidance is provided in the **Crisis Communication Plan**.
 
 ## Board of Trustees
 
-- Oversees organizational reputation.
+- Oversees organisational reputation.
 - Approves major public positions where required.
 
 ---
 
 ## Executive Director
 
-- Serves as the principal organizational spokesperson or delegates authority as appropriate.
+- Serves as the principal organisational spokesperson or delegates authority as appropriate.
 - Approves strategic communications.
 
 ---

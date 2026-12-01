@@ -24,7 +24,7 @@ Reliable access to information systems and digital records is essential to the o
 
 This Data Backup and Disaster Recovery Plan establishes the procedures, responsibilities and controls required to protect TJF information assets and restore critical systems following technology failures, cybersecurity incidents or other disruptive events.
 
-The Plan supports organizational resilience by ensuring that critical data can be recovered within acceptable timeframes while minimizing operational impact.
+The Plan supports organisational resilience by ensuring that critical data can be recovered within acceptable timeframes while minimising operational impact.
 
 ---
 
@@ -32,7 +32,7 @@ The Plan supports organizational resilience by ensuring that critical data can b
 
 This Plan aims to:
 
-- Protect critical organizational data.
+- Protect critical organisational data.
 - Ensure availability of essential systems.
 - Reduce the impact of technology disruptions.
 - Establish backup standards.
@@ -53,7 +53,7 @@ This Plan applies to:
 - Email systems.
 - File storage systems.
 - Network infrastructure.
-- User devices containing organizational information.
+- User devices containing organisational information.
 
 It applies to:
 
@@ -89,7 +89,7 @@ TJF recovery activities shall follow these principles:
 - Protect critical information first.
 - Restore essential operations quickly.
 - Maintain data integrity.
-- Prioritize stakeholder impact.
+- Prioritise stakeholder impact.
 - Document all recovery actions.
 - Learn from incidents.
 
@@ -99,7 +99,7 @@ TJF recovery activities shall follow these principles:
 
 Critical assets may include:
 
-## Organizational Records
+## Organisational Records
 
 - Policies and procedures.
 - Governance documents.
@@ -188,7 +188,7 @@ Backups must be protected through:
 - Regular testing.
 - Monitoring.
 
-Backup credentials must be protected from unauthorized access.
+Backup credentials must be protected from unauthorised access.
 
 ---
 
@@ -221,7 +221,7 @@ Responsible for:
 Responsible for:
 
 - Saving information in approved locations.
-- Avoiding unauthorized storage methods.
+- Avoiding unauthorised storage methods.
 - Reporting data loss incidents.
 
 ---
@@ -336,7 +336,7 @@ Confirm:
 ## Executive Director
 
 - Approves major recovery decisions.
-- Coordinates organizational response.
+- Coordinates organisational response.
 
 ---
 
@@ -417,4 +417,4 @@ Through effective planning, secure backups and tested recovery procedures, The J
 
 ---
 
-> **Prepared organizations recover faster. Resilient systems protect missions, people and impact.**
+> **Prepared organisations recover faster. Resilient systems protect missions, people and impact.**

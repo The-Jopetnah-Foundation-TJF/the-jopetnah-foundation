@@ -22,7 +22,7 @@ related_documents:
 
 Artificial Intelligence (AI) presents significant opportunities for The Jopetnah Foundation (TJF) to improve efficiency, strengthen decision-making, enhance research, expand communication and increase programme impact.
 
-However, AI must be adopted responsibly to protect human rights, privacy, organizational integrity and stakeholder trust.
+However, AI must be adopted responsibly to protect human rights, privacy, organisational integrity and stakeholder trust.
 
 This Artificial Intelligence Governance Policy establishes the principles, safeguards and responsibilities required for the ethical, secure and effective use of AI technologies across TJF.
 
@@ -71,7 +71,7 @@ Artificial Intelligence refers to technologies that enable computer systems to p
 
 - Learning from data.
 - Generating content.
-- Recognizing patterns.
+- Recognising patterns.
 - Making predictions.
 - Supporting decisions.
 
@@ -117,7 +117,7 @@ AI systems should avoid discrimination, bias or unfair outcomes.
 
 ## Security
 
-AI tools must be used securely to protect organizational information.
+AI tools must be used securely to protect organisational information.
 
 ---
 
@@ -136,7 +136,7 @@ AI may support activities such as:
 Examples:
 
 - Drafting documents.
-- Summarizing information.
+- Summarising information.
 - Improving workflows.
 - Supporting scheduling.
 
@@ -178,7 +178,7 @@ Examples:
 
 - Educational materials.
 - Staff development resources.
-- Knowledge organization.
+- Knowledge organisation.
 
 ---
 
@@ -187,11 +187,11 @@ Examples:
 AI must not be used to:
 
 - Make fully automated decisions affecting individuals without human review.
-- Process sensitive information without authorization.
+- Process sensitive information without authorisation.
 - Replace professional judgement in critical matters.
 - Generate misleading information intentionally.
-- Conduct unauthorized surveillance.
-- Circumvent organizational controls.
+- Conduct unauthorised surveillance.
+- Circumvent organisational controls.
 
 ---
 
@@ -354,7 +354,7 @@ AI adoption may be measured through:
 
 AI-related incidents may include:
 
-- Unauthorized disclosure.
+- Unauthorised disclosure.
 - Incorrect outputs.
 - Bias concerns.
 - Security failures.

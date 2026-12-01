@@ -4,7 +4,7 @@ document_number: TJF-DR-009
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -21,7 +21,7 @@ related_documents:
 
 Thank you for your interest in partnering with **The Jopetnah Foundation (TJF)**.
 
-This document provides answers to common questions from prospective donors, corporate partners, philanthropic organizations, development agencies, governments, and other stakeholders.
+This document provides answers to common questions from prospective donors, corporate partners, philanthropic organisations, development agencies, governments, and other stakeholders.
 
 If your question is not addressed here, please contact the Foundation using the details provided at the end of this document.
 
@@ -31,15 +31,15 @@ If your question is not addressed here, please contact the Foundation using the 
 
 ## What is The Jopetnah Foundation?
 
-The Jopetnah Foundation is an independent, non-profit organization dedicated to improving lives through sustainable, inclusive and community-driven development initiatives.
+The Jopetnah Foundation is an independent, non-profit organisation dedicated to improving lives through sustainable, inclusive and community-driven development initiatives.
 
-The Foundation works collaboratively with communities, governments, development partners, businesses and civil society organizations to create measurable social impact.
+The Foundation works collaboratively with communities, governments, development partners, businesses and civil society organisations to create measurable social impact.
 
 ---
 
 ## Where does the Foundation operate?
 
-The Foundation's primary area of operation is Uganda, with opportunities for regional collaboration where they align with our mission, partnerships and organizational capacity.
+The Foundation's primary area of operation is Uganda, with opportunities for regional collaboration where they align with our mission, partnerships and organisational capacity.
 
 ---
 
@@ -64,15 +64,15 @@ Our strategic focus includes:
 We welcome collaboration with:
 
 - Individual philanthropists
-- Corporate organizations
+- Corporate organisations
 - Corporate Social Responsibility (CSR) programmes
 - Philanthropic foundations
 - Governments
 - International development agencies
-- Civil society organizations
+- Civil society organisations
 - Academic institutions
-- Faith-based organizations
-- Community-based organizations
+- Faith-based organisations
+- Community-based organisations
 
 Partnerships are established where there is alignment of mission, values and strategic objectives.
 
@@ -82,7 +82,7 @@ Partnerships are established where there is alignment of mission, values and str
 
 Yes, where appropriate.
 
-Flexible funding enables the Foundation to strengthen organizational systems, improve programme quality and respond to emerging community needs.
+Flexible funding enables the Foundation to strengthen organisational systems, improve programme quality and respond to emerging community needs.
 
 Any unrestricted funding will be managed in accordance with the Foundation's governance and financial management policies.
 
@@ -92,14 +92,14 @@ Any unrestricted funding will be managed in accordance with the Foundation's gov
 
 Yes.
 
-Subject to organizational priorities and available opportunities, donors may support:
+Subject to organisational priorities and available opportunities, donors may support:
 
 - A specific project
 - A thematic programme
 - A geographic area
 - Institutional strengthening
 - Research and innovation
-- Core organizational capacity
+- Core organisational capacity
 
 ---
 
@@ -129,7 +129,7 @@ Reporting frequency depends on the partnership agreement but may include:
 
 ## Are funds independently audited?
 
-Where required by law, donor agreements or organizational policy, the Foundation will commission independent financial audits.
+Where required by law, donor agreements or organisational policy, the Foundation will commission independent financial audits.
 
 Audit findings are reviewed to strengthen governance and financial management.
 
@@ -201,13 +201,13 @@ Policies are reviewed periodically to ensure continued relevance and effectivene
 
 Yes.
 
-The Foundation welcomes volunteers whose skills and experience align with our programmes and organizational needs.
+The Foundation welcomes volunteers whose skills and experience align with our programmes and organisational needs.
 
 Volunteer engagement is guided by the Foundation's volunteer management procedures.
 
 ---
 
-## Can organizations provide technical assistance instead of funding?
+## Can organisations provide technical assistance instead of funding?
 
 Yes.
 

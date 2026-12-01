@@ -157,7 +157,7 @@ Examples:
 
 - Conduct training sessions.
 - Procure equipment.
-- Mobilize communities.
+- Mobilise communities.
 - Develop learning materials.
 - Construct infrastructure.
 - Monitor implementation.

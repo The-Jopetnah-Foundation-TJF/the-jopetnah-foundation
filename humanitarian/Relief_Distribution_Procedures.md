@@ -22,7 +22,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) is committed to delivering humanitarian assistance efficiently, transparently and with respect for the dignity of affected communities.
 
-These Relief Distribution Procedures establish standardized processes for planning, receiving, storing, transporting and distributing relief supplies while ensuring accountability, fairness and protection of beneficiaries.
+These Relief Distribution Procedures establish standardised processes for planning, receiving, storing, transporting and distributing relief supplies while ensuring accountability, fairness and protection of beneficiaries.
 
 ---
 
@@ -33,7 +33,7 @@ These Procedures aim to:
 - Ensure fair and transparent distribution of relief assistance.
 - Protect beneficiaries during distributions.
 - Promote accountability for humanitarian resources.
-- Standardize operational procedures.
+- Standardise operational procedures.
 - Reduce fraud, diversion and duplication.
 - Improve monitoring and reporting.
 
@@ -56,7 +56,7 @@ Applicable personnel include:
 - Volunteers.
 - Logistics teams.
 - Programme personnel.
-- Partner organizations.
+- Partner organisations.
 
 ---
 
@@ -214,13 +214,13 @@ Special arrangements should be made for persons with reduced mobility.
 
 Distribution teams shall:
 
-- Organize orderly queues.
+- Organise orderly queues.
 - Prevent overcrowding.
-- Prioritize vulnerable individuals.
+- Prioritise vulnerable individuals.
 - Coordinate with community leaders.
 - Maintain safety throughout the distribution process.
 
-Use of force shall only occur where legally authorized and strictly necessary for safety.
+Use of force shall only occur where legally authorised and strictly necessary for safety.
 
 ---
 
@@ -352,7 +352,7 @@ Responsible for:
 Responsible for:
 
 - Financial accountability.
-- Payment authorization.
+- Payment authorisation.
 - Expenditure monitoring.
 
 ---
@@ -407,7 +407,7 @@ These Procedures shall be reviewed:
 
 Well-managed relief distribution ensures that humanitarian assistance reaches those most in need while preserving dignity, promoting accountability and strengthening community trust.
 
-Through standardized procedures, transparent systems and continuous improvement, The Jopetnah Foundation is committed to delivering humanitarian assistance responsibly, efficiently and ethically.
+Through standardised procedures, transparent systems and continuous improvement, The Jopetnah Foundation is committed to delivering humanitarian assistance responsibly, efficiently and ethically.
 
 ---
 

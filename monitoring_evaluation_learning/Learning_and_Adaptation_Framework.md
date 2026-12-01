@@ -19,9 +19,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable impact depends on continuous learning and informed adaptation.
+The Jopetnah Foundation (TJF) recognises that sustainable impact depends on continuous learning and informed adaptation.
 
-This Framework establishes a structured process for capturing knowledge, reflecting on programme performance, sharing lessons learned and applying evidence to improve future programmes, policies and organizational systems.
+This Framework establishes a structured process for capturing knowledge, reflecting on programme performance, sharing lessons learned and applying evidence to improve future programmes, policies and organisational systems.
 
 ---
 
@@ -33,7 +33,7 @@ The Framework aims to:
 - Improve programme effectiveness.
 - Strengthen innovation.
 - Support evidence-based decision-making.
-- Increase organizational resilience.
+- Increase organisational resilience.
 - Improve accountability to stakeholders.
 
 ---
@@ -68,7 +68,7 @@ TJF draws learning from:
 
 ---
 
-# 4. Organizational Learning Cycle
+# 4. Organisational Learning Cycle
 
 ```
 Plan
@@ -112,7 +112,7 @@ Recommended frequency:
 
 - Monthly (programme teams)
 - Quarterly (management)
-- Annually (organization-wide)
+- Annually (organisation-wide)
 
 ---
 
@@ -160,7 +160,7 @@ TJF should maintain a knowledge repository containing:
 - Technical guidance.
 - Training materials.
 
-Documents should be organized, searchable and accessible to authorized staff.
+Documents should be organised, searchable and accessible to authorised staff.
 
 ---
 
@@ -218,7 +218,7 @@ Examples include:
 
 ## Executive Director
 
-- Champion organizational learning.
+- Champion organisational learning.
 - Allocate resources for learning activities.
 - Ensure recommendations are implemented.
 
@@ -266,7 +266,7 @@ Key indicators may include:
 
 # 12. Annual Learning Review
 
-Each year, TJF should prepare an Organizational Learning Review summarizing:
+Each year, TJF should prepare an Organisational Learning Review summarising:
 
 - Major achievements.
 - Common implementation challenges.
@@ -287,15 +287,15 @@ Programme teams should:
 - Monitor implementation of recommendations.
 - Assess whether changes improve performance.
 - Document results of adaptations.
-- Share successful practices across the organization.
+- Share successful practices across the organisation.
 
 ---
 
 # Conclusion
 
-A learning organization is one that continually improves its ability to create meaningful change.
+A learning organisation is one that continually improves its ability to create meaningful change.
 
-By embedding structured reflection, knowledge sharing and adaptive management into its operations, The Jopetnah Foundation strengthens its capacity to deliver sustainable, evidence-informed and community-centered programmes.
+By embedding structured reflection, knowledge sharing and adaptive management into its operations, The Jopetnah Foundation strengthens its capacity to deliver sustainable, evidence-informed and community-centred programmes.
 
 ---
 

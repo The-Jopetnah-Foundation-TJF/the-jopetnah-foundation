@@ -202,7 +202,7 @@ Potential interviewees:
 - Community leaders.
 - Teachers.
 - Health workers.
-- Partner organizations.
+- Partner organisations.
 
 Suggested topics:
 
@@ -250,7 +250,7 @@ All assessments should:
 - Obtain informed consent.
 - Respect confidentiality.
 - Protect vulnerable participants.
-- Minimize harm.
+- Minimise harm.
 - Comply with applicable data protection requirements.
 
 ---
@@ -285,13 +285,13 @@ All assessments should:
 ## Programme Team
 
 - Support field logistics.
-- Mobilize participants.
+- Mobilise participants.
 
 ## MEAL Team
 
 - Design tools.
 - Manage data collection.
-- Analyze results.
+- Analyse results.
 - Prepare reports.
 
 ## Executive Director
@@ -309,7 +309,7 @@ Assessment findings should be used to:
 - Update indicators.
 - Inform strategic planning.
 - Strengthen future proposals.
-- Enhance organizational learning.
+- Enhance organisational learning.
 
 ---
 

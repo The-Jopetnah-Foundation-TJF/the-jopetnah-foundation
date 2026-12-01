@@ -43,8 +43,8 @@ The final structure was intentionally chosen to avoid content loss:
 - Canonical directory: Active
 - Legacy directory: Archived for review
 - Data loss risk: Prevented
-- Repository standardization: In progress
+- Repository standardisation: In progress
 
 ---
 
-> This repository has been stabilized to preserve content while establishing a single working location for MEAL documentation.
+> This repository has been stabilised to preserve content while establishing a single working location for MEAL documentation.

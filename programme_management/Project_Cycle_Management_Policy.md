@@ -21,9 +21,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that successful development interventions require structured planning, effective implementation, continuous monitoring and evidence-based learning.
+The Jopetnah Foundation (TJF) recognises that successful development interventions require structured planning, effective implementation, continuous monitoring and evidence-based learning.
 
-This Project Cycle Management Policy establishes a standardized approach for managing all TJF projects throughout their lifecycle.
+This Project Cycle Management Policy establishes a standardised approach for managing all TJF projects throughout their lifecycle.
 
 The Policy ensures that projects are strategically aligned, technically sound, financially responsible, community-driven and focused on measurable results.
 
@@ -36,7 +36,7 @@ This Policy aims to:
 - Establish a consistent project management approach.
 - Improve project quality and effectiveness.
 - Strengthen planning and accountability.
-- Ensure efficient resource utilization.
+- Ensure efficient resource utilisation.
 - Promote learning and sustainability.
 - Support successful project outcomes.
 
@@ -221,7 +221,7 @@ TJF may use:
 
 ---
 
-# PHASE 3: Approval and Mobilization
+# PHASE 3: Approval and Mobilisation
 
 ## Approval Review Areas
 
@@ -235,7 +235,7 @@ Projects shall be reviewed for:
 
 ---
 
-## Mobilization Activities
+## Mobilisation Activities
 
 After approval:
 
@@ -283,7 +283,7 @@ Tracking:
 
 Monitoring:
 
-- Budget utilization.
+- Budget utilisation.
 - Expenditure.
 - Financial controls.
 
@@ -367,7 +367,7 @@ Projects should capture:
 Usually:
 
 - Executive Director.
-- Authorized senior leader.
+- Authorised senior leader.
 
 Responsibilities:
 

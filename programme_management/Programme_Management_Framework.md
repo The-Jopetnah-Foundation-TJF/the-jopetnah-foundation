@@ -157,7 +157,7 @@ Responsibilities:
 
 - Provides strategic oversight.
 - Approves major programmes.
-- Reviews organizational impact.
+- Reviews organisational impact.
 
 ---
 
@@ -399,7 +399,7 @@ Reports should include:
 
 ## Financial Reports
 
-- Budget utilization.
+- Budget utilisation.
 - Expenditure tracking.
 - Variance analysis.
 
@@ -443,7 +443,7 @@ TJF programmes should demonstrate:
 Where appropriate, TJF may implement programmes through:
 
 - Government partnerships.
-- Community organizations.
+- Community organisations.
 - NGOs.
 - Private sector partners.
 - Academic institutions.
@@ -485,7 +485,7 @@ This Framework shall be reviewed:
 
 - Every three years.
 - Following major programme evaluations.
-- After significant organizational changes.
+- After significant organisational changes.
 
 ---
 

@@ -72,7 +72,7 @@ Include activities such as:
 
 # 4. Media Relations
 
-Summarize media engagement.
+Summarise media engagement.
 
 | Activity | Quantity |
 |----------|---------:|
@@ -113,7 +113,7 @@ Highlight notable campaigns, audience growth and top-performing content.
 | Donation Page Visits | |
 | Volunteer Applications | |
 
-Summarize key trends and user behaviour.
+Summarise key trends and user behaviour.
 
 ---
 
@@ -152,14 +152,14 @@ Include:
 
 # 9. Stakeholder Engagement
 
-Summarize engagement with:
+Summarise engagement with:
 
 - Communities.
 - Donors.
 - Development partners.
 - Government agencies.
 - Corporate partners.
-- Civil society organizations.
+- Civil society organisations.
 - Academic institutions.
 
 Highlight significant meetings, agreements or collaborative outcomes.
@@ -267,7 +267,7 @@ Attach, where applicable:
 
 This template provides a structured approach to monitoring and reporting communication performance across The Jopetnah Foundation.
 
-Consistent reporting strengthens accountability, supports continuous improvement and demonstrates how strategic communication contributes to organizational impact, stakeholder engagement and sustainable development.
+Consistent reporting strengthens accountability, supports continuous improvement and demonstrates how strategic communication contributes to organisational impact, stakeholder engagement and sustainable development.
 
 ---
 

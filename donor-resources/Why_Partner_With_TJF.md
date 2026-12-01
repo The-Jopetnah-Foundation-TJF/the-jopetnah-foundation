@@ -4,7 +4,7 @@ document_number: TJF-DR-005
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,9 +19,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) welcomes partnerships with organizations and individuals who share our commitment to creating sustainable social impact.
+The Jopetnah Foundation (TJF) welcomes partnerships with organisations and individuals who share our commitment to creating sustainable social impact.
 
-We believe that lasting change is achieved when communities, governments, businesses, philanthropists and development organizations work together toward common goals.
+We believe that lasting change is achieved when communities, governments, businesses, philanthropists and development organisations work together toward common goals.
 
 This document explains the principles, capabilities and values that make TJF a trusted development partner.
 
@@ -45,7 +45,7 @@ Every partner contributes knowledge, experience, networks or resources that stre
 
 ---
 
-# Why Organizations Choose TJF
+# Why Organisations Choose TJF
 
 ## 1. Community-Centred Development
 
@@ -73,7 +73,7 @@ Health affects livelihoods.
 
 Economic resilience supports environmental sustainability.
 
-For this reason, TJF adopts an integrated programme approach that connects multiple sectors to maximize long-term impact.
+For this reason, TJF adopts an integrated programme approach that connects multiple sectors to maximise long-term impact.
 
 ---
 
@@ -113,7 +113,7 @@ We believe transparency strengthens trust and long-term collaboration.
 
 ## 5. Sustainable Development
 
-The Foundation prioritizes initiatives that create lasting value rather than short-term assistance.
+The Foundation prioritises initiatives that create lasting value rather than short-term assistance.
 
 Our programmes seek to:
 
@@ -148,7 +148,7 @@ We welcome collaboration through:
 
 ## 7. Commitment to Learning
 
-Effective organizations continuously improve.
+Effective organisations continuously improve.
 
 The Foundation values:
 
@@ -213,7 +213,7 @@ The Foundation welcomes collaboration in the following areas:
 - Digital transformation
 - Monitoring and evaluation
 - Research
-- Organizational capacity
+- Organisational capacity
 - Innovation
 
 ---
@@ -242,7 +242,7 @@ The Foundation is committed to providing:
 
 # What We Look For in Partners
 
-Successful partnerships are characterized by:
+Successful partnerships are characterised by:
 
 - Shared values
 - Mutual trust
@@ -265,9 +265,9 @@ The Foundation welcomes partnerships with:
 - Philanthropic foundations
 - Universities
 - Research institutions
-- Civil society organizations
-- Community-based organizations
-- Faith-based organizations
+- Civil society organisations
+- Community-based organisations
+- Faith-based organisations
 - Technology companies
 - Individual philanthropists
 

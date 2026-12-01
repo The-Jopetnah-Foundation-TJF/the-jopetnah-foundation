@@ -4,7 +4,7 @@ document_number: TJF-DR-010
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## 1. Purpose
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development depends upon strong, transparent and mutually beneficial partnerships.
+The Jopetnah Foundation (TJF) recognises that sustainable development depends upon strong, transparent and mutually beneficial partnerships.
 
 This Framework establishes the principles and practices through which the Foundation acknowledges contributions, maintains meaningful engagement with supporters and demonstrates accountability throughout the partnership lifecycle.
 
@@ -189,7 +189,7 @@ The Foundation respects the privacy of all supporters.
 
 Donor information will be handled in accordance with applicable data protection requirements and the Foundation's Data Privacy Policy.
 
-No donor will be publicly recognized without prior consent where such consent is required.
+No donor will be publicly recognised without prior consent where such consent is required.
 
 ---
 
@@ -203,7 +203,7 @@ The Foundation encourages feedback from donors and partners regarding:
 - Partnership experience
 - Opportunities for improvement
 
-Feedback will be reviewed to strengthen stewardship practices and organizational learning.
+Feedback will be reviewed to strengthen stewardship practices and organisational learning.
 
 ---
 
@@ -220,11 +220,11 @@ Feedback will be reviewed to strengthen stewardship practices and organizational
 
 - Champions strategic partnerships.
 - Approves high-level recognition initiatives.
-- Ensures organizational compliance with this Framework.
+- Ensures organisational compliance with this Framework.
 
 ---
 
-## Partnerships & Resource Mobilization
+## Partnerships & Resource Mobilisation
 
 Responsible for:
 
@@ -274,7 +274,7 @@ These indicators should inform continuous improvement.
 
 # 13. Review
 
-This Framework shall be reviewed at least every two years or sooner if significant organizational, legal or strategic changes occur.
+This Framework shall be reviewed at least every two years or sooner if significant organisational, legal or strategic changes occur.
 
 ---
 

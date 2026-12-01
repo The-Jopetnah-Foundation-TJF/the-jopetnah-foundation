@@ -21,7 +21,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) is committed to supporting displaced and vulnerable populations through inclusive, rights-based and community-centered humanitarian and development interventions.
+The Jopetnah Foundation (TJF) is committed to supporting displaced and vulnerable populations through inclusive, rights-based and community-centred humanitarian and development interventions.
 
 This Framework establishes the principles, governance arrangements and operational standards for assisting refugees, internally displaced persons (IDPs), asylum seekers, returnees, stateless persons and other vulnerable groups while promoting dignity, protection, resilience and long-term self-reliance.
 
@@ -92,7 +92,7 @@ Programmes shall remain accountable to beneficiaries, donors and partners.
 
 ## Do No Harm
 
-Activities shall minimize unintended negative consequences and strengthen community cohesion.
+Activities shall minimise unintended negative consequences and strengthen community cohesion.
 
 ---
 
@@ -214,7 +214,7 @@ Including reasonable accommodation, accessible facilities and inclusive communic
 
 ### Survivors of Violence
 
-Including confidential referrals and survivor-centered support.
+Including confidential referrals and survivor-centred support.
 
 ---
 
@@ -251,10 +251,10 @@ TJF shall coordinate with:
 - National governments.
 - Local authorities.
 - United Nations agencies.
-- International organizations.
+- International organisations.
 - NGOs.
-- Community-based organizations.
-- Faith-based organizations.
+- Community-based organisations.
+- Faith-based organisations.
 - Donors.
 
 ---
@@ -269,7 +269,7 @@ Measures include:
 - Child safeguarding.
 - Confidential complaint mechanisms.
 - Staff vetting and training.
-- Survivor-centered response procedures.
+- Survivor-centred response procedures.
 
 ---
 
@@ -359,7 +359,7 @@ Responsible for:
 |-----------|-------------|
 | Individuals reached with protection services | Number |
 | Households receiving humanitarian assistance | Number |
-| Vulnerable persons referred for specialized services | Number |
+| Vulnerable persons referred for specialised services | Number |
 | Livelihood beneficiaries supported | Number |
 | Community satisfaction | Percentage |
 | Complaints resolved within target timeframe | Percentage |

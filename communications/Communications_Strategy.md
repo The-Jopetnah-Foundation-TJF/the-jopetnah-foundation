@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) believes that effective communication is fundamental to achieving sustainable development, building stakeholder trust and expanding organizational impact.
+The Jopetnah Foundation (TJF) believes that effective communication is fundamental to achieving sustainable development, building stakeholder trust and expanding organisational impact.
 
 This Communications Strategy establishes the Foundation's long-term approach to internal and external communication, ensuring that every message supports TJF's mission, vision, values and strategic objectives.
 
@@ -48,7 +48,7 @@ TJF communications shall pursue the following objectives:
 
 ## Objective 1 — Build Brand Awareness
 
-Increase recognition of TJF as a trusted development organization.
+Increase recognition of TJF as a trusted development organisation.
 
 Success indicators include:
 
@@ -85,22 +85,22 @@ Maintain regular communication with:
 - Civil society.
 - Private sector partners.
 - Volunteers.
-- Media organizations.
+- Media organisations.
 
 ---
 
-## Objective 4 — Support Resource Mobilization
+## Objective 4 — Support Resource Mobilisation
 
 Communications should reinforce fundraising efforts by:
 
-- Demonstrating organizational credibility.
+- Demonstrating organisational credibility.
 - Showcasing measurable impact.
 - Highlighting funding opportunities.
-- Recognizing donor contributions.
+- Recognising donor contributions.
 
 ---
 
-## Objective 5 — Promote Organizational Learning
+## Objective 5 — Promote Organisational Learning
 
 Share knowledge through:
 
@@ -162,7 +162,7 @@ Communities empowered to achieve lasting prosperity, resilience and opportunity.
 
 ---
 
-## Organizational Values
+## Organisational Values
 
 - Integrity.
 - Accountability.
@@ -234,7 +234,7 @@ Evidence of positive change.
 
 ### Beneficiary Stories
 
-Human-centered stories demonstrating transformation.
+Human-centred stories demonstrating transformation.
 
 ---
 
@@ -250,7 +250,7 @@ New approaches and solutions.
 
 ---
 
-### Organizational Updates
+### Organisational Updates
 
 Institutional news and milestones.
 
@@ -280,7 +280,7 @@ Each year, the Communications Department should prepare a communications plan th
 
 TJF positions itself as:
 
-- Community-centered.
+- Community-centred.
 - Professionally governed.
 - Evidence-driven.
 - Accountable.
@@ -298,7 +298,7 @@ In periods of crisis, communications should be:
 - Timely.
 - Coordinated.
 - Transparent.
-- Approved through authorized leadership.
+- Approved through authorised leadership.
 
 Refer to the **Crisis Communication Plan** for detailed procedures.
 
@@ -326,7 +326,7 @@ Quarterly reviews should assess performance and identify opportunities for impro
 ## Board of Trustees
 
 - Provides strategic oversight.
-- Safeguards organizational reputation.
+- Safeguards organisational reputation.
 
 ---
 
@@ -375,7 +375,7 @@ All personnel should:
 This Strategy should be reviewed:
 
 - Every three years.
-- Following major organizational changes.
+- Following major organisational changes.
 - After significant communication challenges.
 - When new strategic priorities are adopted.
 

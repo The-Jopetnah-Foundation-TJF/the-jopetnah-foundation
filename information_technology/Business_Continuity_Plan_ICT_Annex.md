@@ -24,7 +24,7 @@ Information technology systems are essential to The Jopetnah Foundation's (TJF) 
 
 This ICT Business Continuity Annex establishes the arrangements required to maintain, restore and protect technology services during emergencies or disruptive events.
 
-The Annex ensures that TJF can continue critical operations while minimizing downtime, protecting information assets and supporting organizational resilience.
+The Annex ensures that TJF can continue critical operations while minimising downtime, protecting information assets and supporting organisational resilience.
 
 ---
 
@@ -35,7 +35,7 @@ This Annex aims to:
 - Ensure continuity of critical ICT services.
 - Define technology recovery priorities.
 - Establish emergency ICT procedures.
-- Protect organizational information.
+- Protect organisational information.
 - Support rapid restoration of systems.
 - Coordinate ICT recovery activities.
 
@@ -79,7 +79,7 @@ Information assets must remain secure during emergencies.
 
 ---
 
-## Prioritization
+## Prioritisation
 
 Essential services must be restored first.
 
@@ -87,7 +87,7 @@ Essential services must be restored first.
 
 ## Coordination
 
-ICT recovery must align with overall organizational response.
+ICT recovery must align with overall organisational response.
 
 ---
 
@@ -198,7 +198,7 @@ Responsibilities:
 Responsibilities:
 
 - Identify critical operational requirements.
-- Support recovery prioritization.
+- Support recovery prioritisation.
 
 ---
 

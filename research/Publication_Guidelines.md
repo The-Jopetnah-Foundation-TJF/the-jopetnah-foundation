@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes publications as powerful tools for sharing knowledge, influencing policy, demonstrating impact and contributing to global development conversations.
+The Jopetnah Foundation (TJF) recognises publications as powerful tools for sharing knowledge, influencing policy, demonstrating impact and contributing to global development conversations.
 
 These Publication Guidelines establish standards for producing credible, ethical, consistent and professionally presented knowledge products that represent TJF’s commitment to research excellence, transparency and public value.
 
@@ -142,7 +142,7 @@ Including:
 - Annual reports.
 - Strategic documents.
 - Corporate profiles.
-- Organizational updates.
+- Organisational updates.
 
 ---
 
@@ -398,7 +398,7 @@ Digital versions should consider:
 
 ---
 
-# 16. Translation and Localization
+# 16. Translation and Localisation
 
 Where appropriate, TJF may translate publications to:
 
@@ -417,7 +417,7 @@ TJF prohibits:
 - Plagiarism.
 - Data manipulation.
 - False representation.
-- Unauthorized publication.
+- Unauthorised publication.
 - Misuse of confidential information.
 
 ---

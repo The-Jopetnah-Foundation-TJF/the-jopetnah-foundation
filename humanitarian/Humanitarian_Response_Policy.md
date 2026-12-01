@@ -22,7 +22,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) is committed to protecting lives, reducing suffering and supporting the recovery of individuals and communities affected by disasters, emergencies and humanitarian crises.
 
-This Humanitarian Response Policy establishes the principles, governance arrangements and operational standards that guide TJF’s humanitarian actions. It ensures that emergency interventions are timely, impartial, accountable and aligned with internationally recognized humanitarian standards.
+This Humanitarian Response Policy establishes the principles, governance arrangements and operational standards that guide TJF’s humanitarian actions. It ensures that emergency interventions are timely, impartial, accountable and aligned with internationally recognised humanitarian standards.
 
 ---
 
@@ -60,7 +60,7 @@ It applies to:
 - Staff.
 - Volunteers.
 - Consultants.
-- Partner organizations.
+- Partner organisations.
 - Emergency response personnel.
 
 ---
@@ -206,7 +206,7 @@ Humanitarian response may be activated when:
 - A disaster significantly affects communities.
 - Government authorities request support.
 - TJF identifies urgent unmet humanitarian needs.
-- The Executive Director authorizes activation.
+- The Executive Director authorises activation.
 - The Board approves large-scale emergency operations where required.
 
 ---
@@ -226,7 +226,7 @@ Coordination aims to:
 
 - Avoid duplication.
 - Improve efficiency.
-- Maximize collective impact.
+- Maximise collective impact.
 
 ---
 
@@ -277,13 +277,13 @@ Emergency communications should be:
 - Coordinated.
 - Accessible.
 
-Only authorized spokespersons may issue official statements on behalf of TJF.
+Only authorised spokespersons may issue official statements on behalf of TJF.
 
 ---
 
 # 13. Safety and Security
 
-TJF shall prioritize:
+TJF shall prioritise:
 
 - Staff safety.
 - Volunteer safety.
@@ -322,7 +322,7 @@ Responsible for:
 Responsible for:
 
 - Activating emergency responses.
-- Mobilizing organizational resources.
+- Mobilising organisational resources.
 - Representing TJF with national and international partners.
 
 ---

@@ -1,10 +1,10 @@
 ---
-title: Emergency Funding Mobilization Strategy
+title: Emergency Funding Mobilisation Strategy
 document_number: TJF-HUM-009
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization and Finance Department
+document_owner: Resource Mobilisation and Finance Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Every Three Years
@@ -16,13 +16,13 @@ related_documents:
   - Risk_Management_Framework.md
 ---
 
-# Emergency Funding Mobilization Strategy
+# Emergency Funding Mobilisation Strategy
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that timely access to financial resources is essential for effective humanitarian response. Delays in funding can significantly affect the organization's ability to save lives, reduce suffering and support early recovery.
+The Jopetnah Foundation (TJF) recognises that timely access to financial resources is essential for effective humanitarian response. Delays in funding can significantly affect the organisation's ability to save lives, reduce suffering and support early recovery.
 
-This Emergency Funding Mobilization Strategy establishes the governance, financing mechanisms and partnership approaches required to mobilize emergency resources rapidly while ensuring responsible stewardship, transparency and compliance with donor requirements.
+This Emergency Funding Mobilisation Strategy establishes the governance, financing mechanisms and partnership approaches required to mobilise emergency resources rapidly while ensuring responsible stewardship, transparency and compliance with donor requirements.
 
 ---
 
@@ -30,7 +30,7 @@ This Emergency Funding Mobilization Strategy establishes the governance, financi
 
 This Strategy aims to:
 
-- Mobilize emergency funding rapidly.
+- Mobilise emergency funding rapidly.
 - Diversify humanitarian funding sources.
 - Strengthen donor confidence.
 - Improve financial preparedness.
@@ -55,7 +55,7 @@ It applies to:
 - Board of Directors.
 - Executive Management.
 - Finance Department.
-- Resource Mobilization Team.
+- Resource Mobilisation Team.
 - Programme Teams.
 - Country and Regional Offices.
 
@@ -67,7 +67,7 @@ Emergency funding shall be guided by:
 
 ## Timeliness
 
-Funding shall be mobilized and deployed as quickly as possible.
+Funding shall be mobilised and deployed as quickly as possible.
 
 ---
 
@@ -101,7 +101,7 @@ TJF seeks to:
 
 - Establish reliable emergency funding mechanisms.
 - Strengthen relationships with humanitarian donors.
-- Build organizational financial resilience.
+- Build organisational financial resilience.
 - Improve emergency financial governance.
 - Increase flexibility in humanitarian financing.
 
@@ -115,7 +115,7 @@ Potential funding sources include:
 
 - Government agencies.
 - Bilateral development partners.
-- Multilateral organizations.
+- Multilateral organisations.
 - International humanitarian funds.
 
 ---
@@ -147,17 +147,17 @@ Potential funding sources include:
 
 ---
 
-## Faith-Based and Community Organizations
+## Faith-Based and Community Organisations
 
 - Religious institutions.
 - Community associations.
-- Local charitable organizations.
+- Local charitable organisations.
 
 ---
 
 # 6. Emergency Financing Mechanisms
 
-TJF may utilize:
+TJF may utilise:
 
 - Emergency response appeals.
 - Rapid response grants.
@@ -285,9 +285,9 @@ TJF shall promote accountability through:
 
 Emergency funding effectiveness shall be assessed through:
 
-- Funds mobilized.
+- Funds mobilised.
 - Response speed.
-- Budget utilization.
+- Budget utilisation.
 - Programme outcomes.
 - Donor satisfaction.
 - Audit findings.
@@ -303,7 +303,7 @@ Responsible for:
 
 - Oversight of emergency financing.
 - Approval of reserve fund policies.
-- Strategic resource mobilization guidance.
+- Strategic resource mobilisation guidance.
 
 ---
 
@@ -311,13 +311,13 @@ Responsible for:
 
 Responsible for:
 
-- Authorizing emergency funding appeals.
+- Authorising emergency funding appeals.
 - High-level donor engagement.
 - Strategic financial decisions.
 
 ---
 
-## Resource Mobilization Department
+## Resource Mobilisation Department
 
 Responsible for:
 
@@ -354,11 +354,11 @@ Responsible for:
 
 | Indicator | Measurement |
 |-----------|-------------|
-| Emergency funding mobilized | Value |
+| Emergency funding mobilised | Value |
 | Funding secured within target timeframe | Percentage |
 | Number of emergency donors engaged | Number |
 | Proposal success rate | Percentage |
-| Budget utilization | Percentage |
+| Budget utilisation | Percentage |
 | Donor reports submitted on time | Percentage |
 
 ---
@@ -378,7 +378,7 @@ This Strategy shall be reviewed:
 
 Timely and accountable financing enables effective humanitarian action.
 
-Through diversified funding sources, strong financial governance and trusted donor partnerships, The Jopetnah Foundation strengthens its capacity to respond rapidly to emergencies while ensuring every resource entrusted to the organization creates meaningful humanitarian impact.
+Through diversified funding sources, strong financial governance and trusted donor partnerships, The Jopetnah Foundation strengthens its capacity to respond rapidly to emergencies while ensuring every resource entrusted to the organisation creates meaningful humanitarian impact.
 
 ---
 

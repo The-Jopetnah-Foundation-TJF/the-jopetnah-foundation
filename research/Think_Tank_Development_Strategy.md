@@ -22,7 +22,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) seeks to establish a globally respected Think Tank and Policy Institute dedicated to generating knowledge, advancing research, influencing policy and developing innovative solutions to complex development challenges.
 
-The TJF Think Tank will serve as an intellectual platform connecting researchers, policymakers, communities, businesses, civil society organizations and development partners to promote evidence-based solutions for sustainable transformation.
+The TJF Think Tank will serve as an intellectual platform connecting researchers, policymakers, communities, businesses, civil society organisations and development partners to promote evidence-based solutions for sustainable transformation.
 
 This Strategy outlines the vision, governance structure, research priorities, partnership model and growth pathway for establishing TJF as a leading knowledge institution.
 
@@ -232,7 +232,7 @@ Membership may include:
 
 # 10. Research Units
 
-The Think Tank may establish specialized centres including:
+The Think Tank may establish specialised centres including:
 
 ## Centre for Economic Transformation
 
@@ -337,7 +337,7 @@ The Think Tank shall engage:
 
 - Governments.
 - Regional institutions.
-- International organizations.
+- International organisations.
 - Universities.
 - Civil society.
 - Private sector leaders.
@@ -462,7 +462,7 @@ Activities:
 
 - Establish international presence.
 - Develop global partnerships.
-- Become a recognized knowledge institution.
+- Become a recognised knowledge institution.
 
 ---
 
@@ -479,7 +479,7 @@ This Strategy shall be reviewed:
 
 # Conclusion
 
-A strong Think Tank enables organizations to shape conversations, influence decisions and contribute lasting solutions beyond direct programme implementation.
+A strong Think Tank enables organisations to shape conversations, influence decisions and contribute lasting solutions beyond direct programme implementation.
 
 Through this Think Tank Development Strategy, The Jopetnah Foundation commits to building an institution that combines research excellence, innovation and policy engagement to advance sustainable development globally.
 

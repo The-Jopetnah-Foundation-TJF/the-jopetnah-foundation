@@ -51,7 +51,7 @@ This Policy applies to:
 - Contractors.
 - Board members.
 - Media representatives working on behalf of TJF.
-- Partner organizations producing content for TJF.
+- Partner organisations producing content for TJF.
 
 It covers:
 
@@ -81,7 +81,7 @@ Visual content should always be:
 
 # 4. Informed Consent
 
-Consent should be obtained before capturing or publishing identifiable images or recordings where required by law or organizational policy.
+Consent should be obtained before capturing or publishing identifiable images or recordings where required by law or organisational policy.
 
 Consent should:
 
@@ -90,7 +90,7 @@ Consent should:
 - Clearly explain the intended use.
 - Be documented where appropriate.
 
-For children or individuals who cannot legally provide consent, permission should be obtained from a parent, legal guardian or other authorized representative in accordance with applicable laws and safeguarding procedures.
+For children or individuals who cannot legally provide consent, permission should be obtained from a parent, legal guardian or other authorised representative in accordance with applicable laws and safeguarding procedures.
 
 Participants should be informed that declining to be photographed or recorded will not affect their access to TJF services.
 
@@ -100,7 +100,7 @@ Participants should be informed that declining to be photographed or recorded wi
 
 When photographing or filming children and vulnerable individuals:
 
-- Prioritize safety and dignity.
+- Prioritise safety and dignity.
 - Avoid exploitative or sensational imagery.
 - Never reveal information that could place individuals at risk.
 - Follow the TJF Safeguarding Policy at all times.
@@ -157,9 +157,9 @@ Visual media should be stored securely using approved systems.
 Files should be:
 
 - Properly named.
-- Organized by programme or event.
-- Protected from unauthorized access.
-- Backed up according to organizational procedures.
+- Organised by programme or event.
+- Protected from unauthorised access.
+- Backed up according to organisational procedures.
 
 Sensitive media should receive additional access controls.
 
@@ -278,7 +278,7 @@ Individuals should:
 - Respect this Policy.
 - Protect confidential information.
 - Report inappropriate use of visual media.
-- Avoid unauthorized publication of programme imagery.
+- Avoid unauthorised publication of programme imagery.
 
 ---
 

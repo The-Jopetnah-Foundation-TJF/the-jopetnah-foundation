@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that communities may face emergencies caused by natural disasters, conflicts, disease outbreaks, displacement, climate-related events and other humanitarian crises.
+The Jopetnah Foundation (TJF) recognises that communities may face emergencies caused by natural disasters, conflicts, disease outbreaks, displacement, climate-related events and other humanitarian crises.
 
 This Emergency Response Programme Framework establishes TJF’s approach to preparing for, responding to and recovering from emergencies while ensuring that affected populations receive timely, dignified and accountable support.
 
-The Framework enables TJF to coordinate emergency interventions, mobilize resources, protect vulnerable groups and strengthen community resilience.
+The Framework enables TJF to coordinate emergency interventions, mobilise resources, protect vulnerable groups and strengthen community resilience.
 
 ---
 
@@ -36,7 +36,7 @@ This Framework aims to:
 - Enable rapid humanitarian action.
 - Protect affected communities.
 - Coordinate emergency operations.
-- Ensure accountable resource utilization.
+- Ensure accountable resource utilisation.
 - Support recovery and resilience.
 
 ---
@@ -81,7 +81,7 @@ Supporting affected populations without discrimination.
 
 ## Impartiality
 
-Prioritizing assistance based on vulnerability and need.
+Prioritising assistance based on vulnerability and need.
 
 ---
 
@@ -345,7 +345,7 @@ All emergency activities must follow safeguarding standards.
 
 ---
 
-# 12. Resource Mobilization
+# 12. Resource Mobilisation
 
 Emergency resources may come from:
 
@@ -456,7 +456,7 @@ Emergency activities must comply with:
 
 Emergencies require compassion, coordination and decisive action.
 
-Through preparedness, responsible response and community-centered recovery, The Jopetnah Foundation strengthens its ability to protect lives, support vulnerable communities and build resilience.
+Through preparedness, responsible response and community-centred recovery, The Jopetnah Foundation strengthens its ability to protect lives, support vulnerable communities and build resilience.
 
 ---
 

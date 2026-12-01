@@ -4,7 +4,7 @@ document_number: TJF-DR-007
 version: 1.0
 status: Approved
 classification: Internal
-document_owner: Partnerships & Resource Mobilization
+document_owner: Partnerships & Resource Mobilisation
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -19,7 +19,7 @@ related_documents:
 
 ## Purpose
 
-This checklist enables The Jopetnah Foundation (TJF) to assess its readiness to pursue, secure and manage grants from governments, development agencies, philanthropic foundations, corporate partners and multilateral organizations.
+This checklist enables The Jopetnah Foundation (TJF) to assess its readiness to pursue, secure and manage grants from governments, development agencies, philanthropic foundations, corporate partners and multilateral organisations.
 
 It is intended to support consistent preparation, reduce proposal risks and strengthen institutional credibility during donor due diligence.
 
@@ -37,7 +37,7 @@ Use the following scale:
 
 ---
 
-# Section 1 – Legal and Organizational Status
+# Section 1 – Legal and Organisational Status
 
 | Requirement | Status | Notes |
 |-------------|:------:|-------|
@@ -45,7 +45,7 @@ Use the following scale:
 | Governing documents (Constitution/Articles) | ☐ | |
 | Board of Trustees established | ☐ | |
 | Tax registration (where applicable) | ☐ | |
-| Organizational profile current | ☐ | |
+| Organisational profile current | ☐ | |
 | Strategic Plan approved | ☐ | |
 
 ---
@@ -74,7 +74,7 @@ Use the following scale:
 | Internal controls documented | ☐ | |
 | Procurement procedures | ☐ | |
 | Asset register maintained | ☐ | |
-| Bank account in organization name | ☐ | |
+| Bank account in organisation name | ☐ | |
 
 ---
 
@@ -107,7 +107,7 @@ Use the following scale:
 
 | Requirement | Status | Notes |
 |-------------|:------:|-------|
-| Organizational structure documented | ☐ | |
+| Organisational structure documented | ☐ | |
 | Job descriptions available | ☐ | |
 | Staff Code of Conduct | ☐ | |
 | Volunteer policy | ☐ | |
@@ -121,7 +121,7 @@ Use the following scale:
 | Requirement | Status | Notes |
 |-------------|:------:|-------|
 | Official website maintained | ☐ | |
-| Organizational email addresses | ☐ | |
+| Organisational email addresses | ☐ | |
 | Communication policy | ☐ | |
 | Branding guidelines | ☐ | |
 | Social media presence | ☐ | |
@@ -150,7 +150,7 @@ Typical donor requests include:
 - Certificate of Registration
 - Governing Documents
 - Board List
-- Organizational Profile
+- Organisational Profile
 - Strategic Plan
 - Audited Financial Statements (if available)
 - Annual Report
@@ -160,7 +160,7 @@ Typical donor requests include:
 - Bank Details
 - References or Partnership Letters
 
-Maintain current versions of these documents in a secure organizational repository.
+Maintain current versions of these documents in a secure organisational repository.
 
 ---
 
@@ -180,8 +180,8 @@ These insights should inform future proposal development.
 
 # Review
 
-This checklist should be reviewed annually and whenever significant organizational, legal or strategic changes occur.
+This checklist should be reviewed annually and whenever significant organisational, legal or strategic changes occur.
 
 ---
 
-> **Grant readiness is not a one-time milestone—it is an ongoing organizational commitment to strong governance, accountability and continuous improvement.**
+> **Grant readiness is not a one-time milestone—it is an ongoing organisational commitment to strong governance, accountability and continuous improvement.**

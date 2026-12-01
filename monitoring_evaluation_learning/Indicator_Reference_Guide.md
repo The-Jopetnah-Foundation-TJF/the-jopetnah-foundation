@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) uses standardized indicators to measure programme performance, outcomes and long-term impact across all areas of intervention.
+The Jopetnah Foundation (TJF) uses standardised indicators to measure programme performance, outcomes and long-term impact across all areas of intervention.
 
 This Guide provides a reference library of indicators that support project planning, implementation, monitoring, evaluation and reporting. Programme teams should adapt indicators to the specific context while maintaining consistency in definitions and measurement methods.
 
@@ -29,7 +29,7 @@ This Guide provides a reference library of indicators that support project plann
 
 This Guide aims to:
 
-- Standardize programme indicators.
+- Standardise programme indicators.
 - Improve data quality.
 - Promote consistency across projects.
 - Support donor reporting.
@@ -69,16 +69,16 @@ Each indicator should include:
 
 ---
 
-# 4. Cross-Cutting Organizational Indicators
+# 4. Cross-Cutting Organisational Indicators
 
-## Organizational Capacity
+## Organisational Capacity
 
 | Indicator | Unit |
 |---|---|
 | Number of active staff | Number |
 | Number of trained volunteers | Number |
 | Number of strategic partnerships | Number |
-| Annual funds mobilized | Currency |
+| Annual funds mobilised | Currency |
 | Projects implemented | Number |
 
 ---
@@ -121,7 +121,7 @@ Each indicator should include:
 
 - Percentage of participants adopting healthy practices.
 - Immunization coverage rate.
-- Maternal health service utilization.
+- Maternal health service utilisation.
 
 ### Impact Indicators
 
@@ -308,7 +308,7 @@ Changes to indicator definitions should be documented, including:
 
 # Conclusion
 
-Standardized indicators enable TJF to measure progress consistently, compare results across programmes and communicate impact with confidence.
+Standardised indicators enable TJF to measure progress consistently, compare results across programmes and communicate impact with confidence.
 
 By using this Guide, programme teams strengthen accountability, improve learning and enhance the Foundation's ability to demonstrate measurable results to communities, partners and donors.
 

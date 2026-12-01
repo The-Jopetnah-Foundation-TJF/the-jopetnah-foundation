@@ -84,7 +84,7 @@ Maintain accurate records throughout the supply chain.
 
 ## Efficiency
 
-Optimize resources while minimizing waste.
+Optimise resources while minimising waste.
 
 ---
 
@@ -139,7 +139,7 @@ Final Accountability
 Emergency procurement shall:
 
 - Follow approved emergency procedures.
-- Prioritize speed without compromising integrity.
+- Prioritise speed without compromising integrity.
 - Use pre-qualified suppliers where possible.
 - Ensure value for money.
 - Document all procurement decisions.
@@ -259,7 +259,7 @@ Emergency assets shall be tracked using:
 - Maintenance logs.
 - Disposal records.
 
-Assets shall be used only for authorized humanitarian purposes.
+Assets shall be used only for authorised humanitarian purposes.
 
 ---
 
@@ -315,7 +315,7 @@ TJF shall maintain logistics information systems capable of supporting:
 - Reporting.
 - Data analysis.
 
-Systems should be backed up regularly and protected against unauthorized access.
+Systems should be backed up regularly and protected against unauthorised access.
 
 ---
 
@@ -338,7 +338,7 @@ Logistics performance shall be monitored through:
 
 - Delivery times.
 - Inventory accuracy.
-- Fleet utilization.
+- Fleet utilisation.
 - Supplier performance.
 - Transport costs.
 - Distribution efficiency.
@@ -363,7 +363,7 @@ Responsible for:
 Responsible for:
 
 - Strategic leadership.
-- Approval of major logistics mobilization.
+- Approval of major logistics mobilisation.
 
 ---
 

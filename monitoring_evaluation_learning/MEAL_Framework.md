@@ -22,7 +22,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) implements a comprehensive Monitoring, Evaluation, Accountability & Learning (MEAL) system to ensure that programmes achieve measurable, sustainable and meaningful impact.
 
-The MEAL Framework provides the institutional approach for planning, collecting, analyzing and using information to improve programme effectiveness.
+The MEAL Framework provides the institutional approach for planning, collecting, analysing and using information to improve programme effectiveness.
 
 The Framework ensures that TJF:
 
@@ -30,7 +30,7 @@ The Framework ensures that TJF:
 - Demonstrates impact.
 - Learns from experience.
 - Responds to stakeholder needs.
-- Strengthens organizational performance.
+- Strengthens organisational performance.
 
 ---
 
@@ -187,7 +187,7 @@ Tracks:
 
 Tracks:
 
-- Budget utilization.
+- Budget utilisation.
 - Spending progress.
 - Variances.
 
@@ -297,8 +297,8 @@ Methods include:
 Data should be:
 
 - Secure.
-- Organized.
-- Accessible to authorized users.
+- Organised.
+- Accessible to authorised users.
 
 ---
 
@@ -389,7 +389,7 @@ Feedback should be:
 
 # 11. Learning Framework
 
-TJF promotes organizational learning through:
+TJF promotes organisational learning through:
 
 ## Reflection Meetings
 
@@ -534,7 +534,7 @@ TJF will strengthen MEAL capacity through:
 
 # Conclusion
 
-The MEAL Framework ensures that TJF remains an accountable, learning-focused and impact-driven organization.
+The MEAL Framework ensures that TJF remains an accountable, learning-focused and impact-driven organisation.
 
 By measuring results, listening to stakeholders and continuously improving, The Jopetnah Foundation strengthens its ability to create sustainable change.
 

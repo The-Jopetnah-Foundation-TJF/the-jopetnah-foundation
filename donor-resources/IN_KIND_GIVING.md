@@ -21,7 +21,7 @@ Your in-kind gift becomes part of a larger, connected response — because we do
 - Books, learning materials, and school supplies
 - Laptops, tablets, or digital devices for skills labs
 - Mentorship time or curriculum support
-- Library resources or reading programs
+- Library resources or reading programmes
 
 **Health & Wellbeing**
 - Medical supplies, basic medicines, or first-aid kits
@@ -41,7 +41,7 @@ Your in-kind gift becomes part of a larger, connected response — because we do
 - Support for tree-planting or clean-up initiatives
 - Technical knowledge in sustainable practices
 
-**Foundational & Organizational Support**
+**Foundational & Organisational Support**
 - Legal, accounting, or governance expertise
 - Design, branding, or website help
 - Technology tools and software access
@@ -51,7 +51,7 @@ Even quiet, practical gifts matter deeply when they are given with intention.
 
 ## Why This Matters Right Now
 
-We are not yet a large organization with warehouses and complex systems. We are a small team with a clear conviction: families deserve to be helped as whole human beings, not as separate problems.
+We are not yet a large organisation with warehouses and complex systems. We are a small team with a clear conviction: families deserve to be helped as whole human beings, not as separate problems.
 
 That is why early in-kind partners are so valuable. Your contribution helps us begin well — with integrity, care, and the real resources families need — before we scale.
 

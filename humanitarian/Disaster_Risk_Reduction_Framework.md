@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that disasters can reverse development gains, threaten lives and livelihoods, and increase vulnerability among already at-risk populations.
+The Jopetnah Foundation (TJF) recognises that disasters can reverse development gains, threaten lives and livelihoods, and increase vulnerability among already at-risk populations.
 
 This Disaster Risk Reduction (DRR) Framework establishes TJF's systematic approach to identifying, assessing and reducing disaster risks through prevention, mitigation, preparedness and resilience-building. The Framework aligns humanitarian action with sustainable development by integrating disaster risk reduction into programmes, partnerships and community engagement.
 
@@ -56,7 +56,7 @@ It applies to:
 - Country and regional offices.
 - Programme teams.
 - Volunteers.
-- Partner organizations.
+- Partner organisations.
 - Community stakeholders.
 
 ---
@@ -106,7 +106,7 @@ Use reliable data, scientific knowledge and local experience to inform planning 
 TJF seeks to:
 
 - Reduce disaster-related losses.
-- Improve preparedness at community and organizational levels.
+- Improve preparedness at community and organisational levels.
 - Strengthen local disaster management capacity.
 - Promote resilient infrastructure and livelihoods.
 - Encourage climate-smart development.
@@ -217,7 +217,7 @@ TJF shall promote:
 
 # 9. Climate Change Integration
 
-Recognizing the increasing impact of climate change, TJF shall integrate climate adaptation into disaster risk reduction by:
+Recognising the increasing impact of climate change, TJF shall integrate climate adaptation into disaster risk reduction by:
 
 - Supporting climate-resilient livelihoods.
 - Promoting sustainable agriculture.
@@ -263,7 +263,7 @@ TJF shall collaborate with:
 - Academic institutions.
 - NGOs.
 - United Nations agencies.
-- Community organizations.
+- Community organisations.
 - Private sector partners.
 
 ---
@@ -288,7 +288,7 @@ Responsible for:
 
 - Strategic oversight.
 - Policy approval.
-- Resource mobilization oversight.
+- Resource mobilisation oversight.
 
 ---
 

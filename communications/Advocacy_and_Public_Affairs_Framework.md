@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes advocacy as an essential component of sustainable development. While direct programme implementation improves lives, advocacy helps create the policies, institutions and systems that enable long-term change.
+The Jopetnah Foundation (TJF) recognises advocacy as an essential component of sustainable development. While direct programme implementation improves lives, advocacy helps create the policies, institutions and systems that enable long-term change.
 
 This Framework provides guidance for ethical, evidence-based and non-partisan advocacy that advances TJF's mission while strengthening relationships with government, development partners, civil society, communities and the private sector.
 
@@ -49,7 +49,7 @@ This Framework applies to:
 - Volunteers.
 - Consultants.
 - Contractors.
-- Authorized representatives acting on behalf of TJF.
+- Authorised representatives acting on behalf of TJF.
 
 It covers:
 
@@ -73,7 +73,7 @@ Advocacy should be:
 - Inclusive.
 - Transparent.
 - Lawful.
-- Community-centered.
+- Community-centred.
 - Collaborative.
 
 ---
@@ -119,7 +119,7 @@ Public affairs activities may include engagement with:
 - Regulatory authorities.
 - Academic institutions.
 - Professional associations.
-- Civil society organizations.
+- Civil society organisations.
 - Corporate partners.
 
 Relationships should be based on mutual respect, transparency and shared development objectives.
@@ -138,7 +138,7 @@ The Foundation may:
 - Share research findings.
 - Advocate for issues consistent with its mission.
 
-All engagements should maintain organizational neutrality and independence.
+All engagements should maintain organisational neutrality and independence.
 
 ---
 
@@ -176,7 +176,7 @@ TJF may join networks or coalitions where they:
 
 - Align with TJF's mission.
 - Operate lawfully.
-- Respect organizational independence.
+- Respect organisational independence.
 - Promote constructive dialogue.
 
 Partnerships should be documented through appropriate agreements where required.
@@ -189,7 +189,7 @@ Public advocacy messages should:
 
 - Be factually accurate.
 - Use respectful language.
-- Reflect approved organizational positions.
+- Reflect approved organisational positions.
 - Be coordinated through the Communications Department where appropriate.
 
 Media engagement should follow the Media Relations Policy.
@@ -268,7 +268,7 @@ Responsible for:
 All personnel should:
 
 - Follow this Framework.
-- Avoid unauthorized public positions.
+- Avoid unauthorised public positions.
 - Respect TJF's non-partisan stance.
 - Support evidence-based advocacy.
 
@@ -281,7 +281,7 @@ This Framework should be reviewed:
 - Every three years.
 - Following significant legislative or policy changes.
 - After major advocacy campaigns.
-- When organizational priorities evolve.
+- When organisational priorities evolve.
 
 ---
 

@@ -24,7 +24,7 @@ Information and Communication Technology (ICT) assets are essential resources th
 
 This ICT Asset Management Policy establishes the procedures and responsibilities for acquiring, recording, using, maintaining, protecting, transferring and disposing of ICT assets throughout their lifecycle.
 
-The Policy promotes accountability, cost efficiency, security and responsible stewardship of organizational resources.
+The Policy promotes accountability, cost efficiency, security and responsible stewardship of organisational resources.
 
 ---
 
@@ -37,7 +37,7 @@ This Policy aims to:
 - Protect technology investments.
 - Improve accountability.
 - Support cybersecurity controls.
-- Optimize asset utilization.
+- Optimise asset utilisation.
 - Ensure responsible disposal of obsolete equipment.
 
 ---
@@ -92,7 +92,7 @@ Every ICT asset must have a responsible custodian.
 
 ## Security
 
-Assets must be protected from unauthorized access, damage or misuse.
+Assets must be protected from unauthorised access, damage or misuse.
 
 ---
 
@@ -104,7 +104,7 @@ Assets must be managed from acquisition through disposal.
 
 ## Cost Effectiveness
 
-Technology investments should provide organizational value.
+Technology investments should provide organisational value.
 
 ---
 
@@ -218,7 +218,7 @@ Users must:
 - Protect devices from theft.
 - Use passwords.
 - Apply security updates.
-- Avoid unauthorized modifications.
+- Avoid unauthorised modifications.
 - Store equipment securely.
 
 ---
@@ -231,7 +231,7 @@ Software management shall include:
 - Approved software lists.
 - Renewal monitoring.
 - Security updates.
-- Removal of unauthorized software.
+- Removal of unauthorised software.
 
 TJF shall not use illegal or unlicensed software.
 
@@ -295,7 +295,7 @@ Users must immediately report:
 - Lost devices.
 - Theft.
 - Accidental damage.
-- Unauthorized access.
+- Unauthorised access.
 
 The IT Department shall assess risks and required actions.
 
@@ -306,7 +306,7 @@ The IT Department shall assess risks and required actions.
 Before disposal:
 
 - Data must be securely erased.
-- Storage devices must be sanitized.
+- Storage devices must be sanitised.
 - Disposal must follow environmental requirements.
 
 Disposal methods may include:

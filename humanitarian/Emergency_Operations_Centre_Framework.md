@@ -47,7 +47,7 @@ This Framework applies to:
 - Natural disasters.
 - Disease outbreaks.
 - Security incidents.
-- Large-scale organizational crises.
+- Large-scale organisational crises.
 - Multi-location emergency responses.
 
 It applies to:
@@ -396,7 +396,7 @@ The EOC shall promote:
 
 The EOC shall coordinate the transition from emergency response to recovery through:
 
-- Demobilization planning.
+- Demobilisation planning.
 - Handover to recovery teams.
 - Resource reconciliation.
 - Final situation reporting.
@@ -406,10 +406,10 @@ The EOC shall coordinate the transition from emergency response to recovery thro
 
 # 18. Deactivation
 
-The Executive Director may authorize EOC deactivation when:
+The Executive Director may authorise EOC deactivation when:
 
 - Immediate threats have been addressed.
-- Essential services are stabilized.
+- Essential services are stabilised.
 - Recovery arrangements are operational.
 - Coordination requirements have reduced.
 
@@ -431,7 +431,7 @@ Responsible for:
 
 Responsible for:
 
-- Authorizing EOC activation and deactivation.
+- Authorising EOC activation and deactivation.
 - Providing executive leadership.
 
 ---
@@ -442,7 +442,7 @@ Responsible for:
 
 - Managing EOC operations.
 - Coordinating response activities.
-- Reporting organizational status.
+- Reporting organisational status.
 
 ---
 
@@ -486,7 +486,7 @@ This Framework shall be reviewed:
 - Every two years.
 - Following major emergency operations.
 - After EOC simulation exercises.
-- Following significant organizational or technological changes.
+- Following significant organisational or technological changes.
 
 ---
 
@@ -494,7 +494,7 @@ This Framework shall be reviewed:
 
 The Emergency Operations Centre is the operational heart of TJF's emergency management system.
 
-By providing centralized coordination, reliable information management and effective resource deployment, the EOC strengthens TJF's ability to protect lives, support affected communities and maintain organizational resilience during emergencies.
+By providing centralised coordination, reliable information management and effective resource deployment, the EOC strengthens TJF's ability to protect lives, support affected communities and maintain organisational resilience during emergencies.
 
 ---
 

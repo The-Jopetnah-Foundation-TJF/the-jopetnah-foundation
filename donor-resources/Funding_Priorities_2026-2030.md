@@ -4,7 +4,7 @@ document_number: "TJF-DR-006"
 version: "2.0"
 status: "Draft for Approval"
 classification: "Public"
-document_owner: "Partnerships & Resource Mobilization"
+document_owner: "Partnerships & Resource Mobilisation"
 approved_by: "Executive Director, pending Board ratification"
 effective_date: "TBD"
 review_cycle: "Annual"
@@ -28,9 +28,9 @@ related_documents:
 
 The Jopetnah Foundation (TJF) is committed to creating sustainable, inclusive and measurable social impact through integrated community development.
 
-TJF recognises that the families and communities it serves rarely experience challenges in isolation. Education, health, livelihoods and environmental conditions are interconnected. Accordingly, TJF seeks to mobilize and deploy resources through an integrated model that addresses priority needs while strengthening the systems, capabilities and resilience required for lasting impact.
+TJF recognises that the families and communities it serves rarely experience challenges in isolation. Education, health, livelihoods and environmental conditions are interconnected. Accordingly, TJF seeks to mobilise and deploy resources through an integrated model that addresses priority needs while strengthening the systems, capabilities and resilience required for lasting impact.
 
-This **Funding Priorities 2026–2030** document establishes the Foundation's strategic direction for resource mobilization during the period. It identifies the programme areas, institutional capabilities, populations, funding approaches and partnership categories that should receive priority consideration when TJF develops funding proposals, cultivates donors or evaluates prospective opportunities.
+This **Funding Priorities 2026–2030** document establishes the Foundation's strategic direction for resource mobilisation during the period. It identifies the programme areas, institutional capabilities, populations, funding approaches and partnership categories that should receive priority consideration when TJF develops funding proposals, cultivates donors or evaluates prospective opportunities.
 
 The document is intended to guide:
 
@@ -44,15 +44,15 @@ The document is intended to guide:
 * Annual fundraising planning
 * Strategic decisions on whether prospective opportunities align with TJF's mission and direction
 
-This document is **strategic rather than operational**. It defines where TJF seeks to mobilize resources and why. Specific funding opportunities, deadlines, eligibility requirements and application activities are managed through the Foundation's **`GRANTS_CALENDAR.md`** and **`FUNDING_PIPELINE.md`**.
+This document is **strategic rather than operational**. It defines where TJF seeks to mobilise resources and why. Specific funding opportunities, deadlines, eligibility requirements and application activities are managed through the Foundation's **`GRANTS_CALENDAR.md`** and **`FUNDING_PIPELINE.md`**.
 
 ---
 
-# 1. Strategic Resource Mobilization Goal
+# 1. Strategic Resource Mobilisation Goal
 
-TJF seeks to mobilize sustainable, diversified and mission-aligned financial, technical and partnership resources to expand its capacity to deliver high-quality programmes, strengthen communities and institutions, and generate measurable and lasting development outcomes.
+TJF seeks to mobilise sustainable, diversified and mission-aligned financial, technical and partnership resources to expand its capacity to deliver high-quality programmes, strengthen communities and institutions, and generate measurable and lasting development outcomes.
 
-Resource mobilization should therefore pursue not only the **volume of funding**, but also its:
+Resource mobilisation should therefore pursue not only the **volume of funding**, but also its:
 
 * Strategic alignment
 * Predictability
@@ -63,7 +63,7 @@ Resource mobilization should therefore pursue not only the **volume of funding**
 * Potential for measurable impact
 * Contribution to institutional resilience
 
-TJF will seek to build a funding portfolio that supports both **programme delivery and organizational sustainability**, while maintaining sound governance, independence, accountability and responsible stewardship of resources.
+TJF will seek to build a funding portfolio that supports both **programme delivery and organisational sustainability**, while maintaining sound governance, independence, accountability and responsible stewardship of resources.
 
 ---
 
@@ -77,7 +77,7 @@ It provides a common reference for determining whether a prospective funding opp
 
 It should be used to:
 
-1. Prioritize resource-mobilization efforts.
+1. Prioritise resource-mobilisation efforts.
 2. Guide development of programme concepts and funding proposals.
 3. Identify appropriate donor and partner categories.
 4. Strengthen funding diversification.
@@ -143,7 +143,7 @@ Complex development challenges are best addressed through collaboration among co
 
 ### 4.8 Safeguarding and Do-No-Harm
 
-TJF's resource mobilization and programme activities should uphold safeguarding, ethical conduct, dignity, inclusion and responsible engagement with communities.
+TJF's resource mobilisation and programme activities should uphold safeguarding, ethical conduct, dignity, inclusion and responsible engagement with communities.
 
 ### 4.9 Mission Alignment
 
@@ -286,7 +286,7 @@ Strengthen household and community resilience through skills development, employ
 
 Sustainable livelihoods can increase household resilience and improve the ability of families to access education, healthcare, food and other essential needs.
 
-TJF therefore prioritizes livelihood interventions that build capabilities and economic opportunity rather than creating unnecessary dependency.
+TJF therefore prioritises livelihood interventions that build capabilities and economic opportunity rather than creating unnecessary dependency.
 
 ### Desired Outcomes
 
@@ -341,7 +341,7 @@ Environmental conditions directly influence health, food security, livelihoods a
 
 ### Objective
 
-Build the organizational systems, capabilities and governance structures required for TJF to deliver programmes effectively, responsibly and sustainably.
+Build the organisational systems, capabilities and governance structures required for TJF to deliver programmes effectively, responsibly and sustainably.
 
 ### Indicative Investment Areas
 
@@ -359,12 +359,12 @@ Build the organizational systems, capabilities and governance structures require
 * Cybersecurity
 * Knowledge management
 * Human-resource systems
-* Organizational development
+* Organisational development
 * Communications and institutional visibility
 
 ### Strategic Rationale
 
-Strong programmes require strong institutions. TJF therefore considers institutional strengthening an important funding priority, particularly where investment directly improves programme quality, accountability, sustainability or organizational resilience.
+Strong programmes require strong institutions. TJF therefore considers institutional strengthening an important funding priority, particularly where investment directly improves programme quality, accountability, sustainability or organisational resilience.
 
 ### Desired Outcomes
 
@@ -373,7 +373,7 @@ Strong programmes require strong institutions. TJF therefore considers instituti
 * Improved programme management
 * Stronger financial and operational systems
 * Increased compliance capacity
-* Improved organizational resilience
+* Improved organisational resilience
 * Greater readiness to manage larger and more complex partnerships
 
 ---
@@ -442,7 +442,7 @@ The relevance and depth of each cross-cutting theme will depend on the programme
 
 # 13. Priority Populations
 
-TJF seeks to prioritize programmes that improve opportunities, resilience and wellbeing among populations experiencing vulnerability, exclusion or limited access to essential opportunities and services.
+TJF seeks to prioritise programmes that improve opportunities, resilience and wellbeing among populations experiencing vulnerability, exclusion or limited access to essential opportunities and services.
 
 Priority populations may include:
 
@@ -478,7 +478,7 @@ TJF may participate in regional or international initiatives where:
 * Participation creates meaningful strategic value.
 * Governance, compliance and implementation responsibilities are clearly defined.
 
-Geographic expansion should be evidence-informed and proportionate to TJF's organizational capacity.
+Geographic expansion should be evidence-informed and proportionate to TJF's organisational capacity.
 
 ---
 
@@ -488,13 +488,13 @@ TJF will seek a diversified funding portfolio comprising different forms of fina
 
 ## 15.1 Core and Institutional Funding
 
-Flexible funding that strengthens organizational systems, people, governance, infrastructure and operational resilience is a strategic priority.
+Flexible funding that strengthens organisational systems, people, governance, infrastructure and operational resilience is a strategic priority.
 
 Core support can enable TJF to maintain the systems necessary to implement restricted programmes effectively and responsibly.
 
 ## 15.2 Multi-Year Programme Funding
 
-TJF will prioritize multi-year funding where possible because longer funding horizons can improve programme continuity, planning, learning, sustainability and measurable impact.
+TJF will prioritise multi-year funding where possible because longer funding horizons can improve programme continuity, planning, learning, sustainability and measurable impact.
 
 ## 15.3 Restricted Programme Grants
 
@@ -510,7 +510,7 @@ Funding for research, monitoring, evaluation, learning and evidence generation s
 
 ## 15.6 Technical Assistance and Capacity Building
 
-TJF welcomes support that strengthens institutional systems, programme capabilities, leadership, technology, financial management, safeguarding, MEL and other organizational capacities.
+TJF welcomes support that strengthens institutional systems, programme capabilities, leadership, technology, financial management, safeguarding, MEL and other organisational capacities.
 
 ## 15.7 Corporate and In-Kind Partnerships
 
@@ -558,15 +558,15 @@ TJF will seek to avoid excessive dependence on any single:
 * Government programme
 * Short-term funding cycle
 
-Diversification is intended to strengthen institutional resilience and reduce the risk that changes in one funding relationship disproportionately affect programme continuity or organizational stability.
+Diversification is intended to strengthen institutional resilience and reduce the risk that changes in one funding relationship disproportionately affect programme continuity or organisational stability.
 
-Portfolio targets may be established through annual resource-mobilization plans and approved organizational budgets.
+Portfolio targets may be established through annual resource-mobilisation plans and approved organisational budgets.
 
 ---
 
 # 18. Strategic Funding Priority Framework
 
-For resource-mobilization purposes, funding opportunities should be considered according to their strategic contribution.
+For resource-mobilisation purposes, funding opportunities should be considered according to their strategic contribution.
 
 ### Tier A — Strategic Core Priorities
 
@@ -582,7 +582,7 @@ Highest strategic importance:
 
 ### Tier B — Strategic Growth Priorities
 
-Important opportunities that strengthen scale, innovation, evidence or specialized capability:
+Important opportunities that strengthen scale, innovation, evidence or specialised capability:
 
 * Research and implementation learning
 * Digital transformation
@@ -601,7 +601,7 @@ Opportunities may be pursued where there is a strong fit with TJF's mission and 
 * CSR initiatives
 * Scholarships and referral partnerships
 * Fellowships and accelerators
-* Specialized sponsorships
+* Specialised sponsorships
 * Time-bound thematic initiatives
 
 Tier classification is a **strategic planning classification**. It is not the same as the operational pipeline status or priority codes used in `FUNDING_PIPELINE.md`.
@@ -669,11 +669,11 @@ TJF should generally avoid opportunities that:
 * Create unsustainable programme obligations without an appropriate continuation strategy.
 * Depend on arrangements that are unclear, unverifiable or potentially fraudulent.
 
-A decline decision is not a failure. Protecting organizational integrity and strategic focus is itself a resource-mobilization discipline.
+A decline decision is not a failure. Protecting organisational integrity and strategic focus is itself a resource-mobilisation discipline.
 
 ---
 
-# 21. Resource Mobilization Capacity Priorities
+# 21. Resource Mobilisation Capacity Priorities
 
 To compete effectively for quality funding, TJF should progressively strengthen:
 
@@ -745,9 +745,9 @@ These horizons represent strategic direction rather than fixed commitments. Annu
 
 Progress against this framework should be monitored using a balanced set of financial, relationship, institutional and impact indicators.
 
-### Resource Mobilization
+### Resource Mobilisation
 
-* Total funds mobilized
+* Total funds mobilised
 * Value of multi-year funding
 * Value of unrestricted/core support
 * Value of programme funding
@@ -792,9 +792,9 @@ Funding volume should not be treated as the sole measure of success. **Quality, 
 
 ---
 
-# 24. Relationship with Other TJF Resource-Mobilization Documents
+# 24. Relationship with Other TJF Resource-Mobilisation Documents
 
-This document forms part of an integrated resource-mobilization system.
+This document forms part of an integrated resource-mobilisation system.
 
 ### `FUNDING_PRIORITIES.md`
 
@@ -814,7 +814,7 @@ Tracks prospective funding opportunities, programmes, eligibility, application r
 
 Tracks what TJF is actually doing about each opportunity, including ownership, stage, next action, relationship management, proposal development, submission, due diligence, award and reporting.
 
-The three documents should remain synchronized but should not duplicate one another.
+The three documents should remain synchronised but should not duplicate one another.
 
 ---
 
@@ -837,7 +837,7 @@ Review should consider:
 
 Material changes should be documented through appropriate version control.
 
-The Board of Trustees retains appropriate oversight of the Foundation's strategic direction, while management and the Partnerships & Resource Mobilization function are responsible for translating approved priorities into annual resource-mobilization plans and operational activities.
+The Board of Trustees retains appropriate oversight of the Foundation's strategic direction, while management and the Partnerships & Resource Mobilisation function are responsible for translating approved priorities into annual resource-mobilisation plans and operational activities.
 
 ---
 
@@ -885,7 +885,7 @@ https://github.com/JopetnahInternationalLimited/the-jopetnah-foundation
 | Version            | 2.0                                  |
 | Status             | Draft for Approval                   |
 | Classification     | Public                               |
-| Owner              | Partnerships & Resource Mobilization |
+| Owner              | Partnerships & Resource Mobilisation |
 | Strategic Period   | 2026–2030                            |
 | Review Cycle       | Annual                               |
 | Approval Authority | Board of Trustees                    |

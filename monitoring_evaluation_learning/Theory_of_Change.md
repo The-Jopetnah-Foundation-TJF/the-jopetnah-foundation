@@ -103,7 +103,7 @@ TJF believes sustainable change occurs when communities have:
 
 # 5. Inputs
 
-TJF mobilizes:
+TJF mobilises:
 
 ## Financial Resources
 
@@ -317,7 +317,7 @@ Stakeholders collaborate effectively.
 
 Assumption:
 
-Sufficient resources can be mobilized.
+Sufficient resources can be mobilised.
 
 ---
 
@@ -377,7 +377,7 @@ TJF measures progress through:
 
 Examples:
 
-- Resources mobilized.
+- Resources mobilised.
 - Partnerships created.
 
 ---

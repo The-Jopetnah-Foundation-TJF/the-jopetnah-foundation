@@ -24,7 +24,7 @@ Cybersecurity incidents can affect the confidentiality, integrity and availabili
 
 This Cybersecurity Incident Response Plan establishes a structured approach for identifying, containing, investigating, recovering from and learning from cybersecurity incidents.
 
-The Plan enables TJF to respond effectively while minimizing operational disruption, protecting stakeholders and maintaining trust.
+The Plan enables TJF to respond effectively while minimising operational disruption, protecting stakeholders and maintaining trust.
 
 ---
 
@@ -33,8 +33,8 @@ The Plan enables TJF to respond effectively while minimizing operational disrupt
 This Plan aims to:
 
 - Establish a consistent response process.
-- Minimize damage from cybersecurity incidents.
-- Protect organizational information assets.
+- Minimise damage from cybersecurity incidents.
+- Protect organisational information assets.
 - Define roles and responsibilities.
 - Support timely recovery.
 - Ensure appropriate communication.
@@ -72,7 +72,7 @@ A cybersecurity incident is any event that threatens the confidentiality, integr
 
 Examples include:
 
-- Unauthorized access.
+- Unauthorised access.
 - Data breach.
 - Malware infection.
 - Phishing attack.
@@ -166,7 +166,7 @@ Response:
 Examples:
 
 - Malware affecting a single device.
-- Unauthorized access attempt.
+- Unauthorised access attempt.
 - Limited operational impact.
 
 Response:
@@ -196,7 +196,7 @@ Examples:
 
 - Major cyberattack.
 - Large-scale data compromise.
-- Threat to organizational continuity.
+- Threat to organisational continuity.
 
 Response:
 
@@ -319,7 +319,7 @@ Communication during incidents must be:
 - Timely.
 - Approved.
 
-Only authorized personnel may communicate externally about incidents.
+Only authorised personnel may communicate externally about incidents.
 
 Potential stakeholders include:
 
@@ -426,4 +426,4 @@ Through effective prevention, rapid response and continuous improvement, The Jop
 
 ---
 
-> **A secure organization is built not only by preventing attacks, but by responding intelligently when challenges occur.**
+> **A secure organisation is built not only by preventing attacks, but by responding intelligently when challenges occur.**

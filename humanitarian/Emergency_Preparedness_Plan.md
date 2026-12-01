@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective emergency response begins with thorough preparedness.
+The Jopetnah Foundation (TJF) recognises that effective emergency response begins with thorough preparedness.
 
-This Emergency Preparedness Plan establishes the systems, procedures and responsibilities required to ensure TJF can respond rapidly, safely and effectively to emergencies while protecting staff, volunteers, beneficiaries, assets and organizational operations.
+This Emergency Preparedness Plan establishes the systems, procedures and responsibilities required to ensure TJF can respond rapidly, safely and effectively to emergencies while protecting staff, volunteers, beneficiaries, assets and organisational operations.
 
 The Plan promotes readiness through planning, training, coordination, resource management and continuous improvement.
 
@@ -32,10 +32,10 @@ The Plan promotes readiness through planning, training, coordination, resource m
 
 This Plan aims to:
 
-- Strengthen organizational readiness.
+- Strengthen organisational readiness.
 - Improve emergency response capacity.
 - Reduce disaster impacts.
-- Protect people and organizational assets.
+- Protect people and organisational assets.
 - Support business continuity.
 - Enhance coordination with emergency partners.
 
@@ -125,7 +125,7 @@ Potential hazards include:
 
 ---
 
-## Organizational Risks
+## Organisational Risks
 
 - IT failures.
 - Utility interruptions.
@@ -168,7 +168,7 @@ TJF shall monitor information from:
 - Community leaders.
 - Security advisories.
 
-Alerts shall be categorized as:
+Alerts shall be categorised as:
 
 | Alert Level | Meaning | Required Action |
 |-------------|----------|-----------------|
@@ -314,7 +314,7 @@ Preparedness activities shall be coordinated with:
 - Local governments.
 - Health authorities.
 - Emergency services.
-- Humanitarian organizations.
+- Humanitarian organisations.
 - Community leaders.
 - Development partners.
 
@@ -339,7 +339,7 @@ Preparedness shall be evaluated through:
 
 Responsible for:
 
-- Oversight of organizational preparedness.
+- Oversight of organisational preparedness.
 - Resource allocation oversight.
 
 ---
@@ -405,7 +405,7 @@ This Plan shall be reviewed:
 - Every two years.
 - Following major emergency exercises.
 - After actual emergency responses.
-- Following significant organizational or regulatory changes.
+- Following significant organisational or regulatory changes.
 
 ---
 

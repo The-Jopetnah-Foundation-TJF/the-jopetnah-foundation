@@ -37,7 +37,7 @@ The Framework aims to:
 - Generate evidence for decision-making.
 - Improve programme quality.
 - Demonstrate value for investment.
-- Strengthen organizational learning.
+- Strengthen organisational learning.
 
 ---
 
@@ -166,7 +166,7 @@ Examples:
 
 Examples:
 
-- Stronger community organizations.
+- Stronger community organisations.
 - Improved governance.
 - Better service delivery.
 
@@ -221,7 +221,7 @@ Evidence may be collected from:
 - Beneficiaries.
 - Community leaders.
 - Government agencies.
-- Partner organizations.
+- Partner organisations.
 - Project records.
 - National statistics.
 - Observation.
@@ -332,7 +332,7 @@ Assessment findings should inform:
 ## Board of Trustees
 
 - Reviews strategic findings.
-- Oversees organizational accountability.
+- Oversees organisational accountability.
 
 ---
 

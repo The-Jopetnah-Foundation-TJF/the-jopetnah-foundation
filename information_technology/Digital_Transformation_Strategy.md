@@ -21,11 +21,11 @@ related_documents:
 
 ## Executive Summary
 
-Digital transformation is a strategic priority for The Jopetnah Foundation (TJF). Technology provides opportunities to improve programme effectiveness, strengthen organizational efficiency, increase transparency and expand the Foundation's ability to serve communities.
+Digital transformation is a strategic priority for The Jopetnah Foundation (TJF). Technology provides opportunities to improve programme effectiveness, strengthen organisational efficiency, increase transparency and expand the Foundation's ability to serve communities.
 
 This Digital Transformation Strategy establishes TJF's roadmap for adopting digital solutions that enhance operations, decision-making, collaboration, innovation and stakeholder engagement.
 
-The Strategy recognizes that digital transformation is not only about technology adoption, but about transforming processes, organizational culture and service delivery through responsible use of digital capabilities.
+The Strategy recognises that digital transformation is not only about technology adoption, but about transforming processes, organisational culture and service delivery through responsible use of digital capabilities.
 
 ---
 
@@ -39,7 +39,7 @@ This Strategy aims to:
 - Strengthen digital programme delivery.
 - Promote innovation.
 - Enhance stakeholder engagement.
-- Build organizational digital capability.
+- Build organisational digital capability.
 
 ---
 
@@ -54,7 +54,7 @@ This Strategy aims to:
 TJF's digital transformation objectives are to:
 
 1. Build secure and reliable digital infrastructure.
-2. Improve organizational automation.
+2. Improve organisational automation.
 3. Strengthen data-driven decision-making.
 4. Enhance programme monitoring and reporting.
 5. Expand digital communication and engagement.
@@ -160,7 +160,7 @@ Initiatives:
 - Data dashboards.
 - Performance analytics.
 - Geographic information systems (GIS).
-- Data visualization.
+- Data visualisation.
 - Evidence-based planning.
 
 Expected outcomes:
@@ -219,7 +219,7 @@ Expected outcomes:
 
 Objective:
 
-Build organizational digital capacity.
+Build organisational digital capacity.
 
 Activities:
 
@@ -261,7 +261,7 @@ Activities:
 - Assess current digital maturity.
 - Strengthen ICT infrastructure.
 - Improve cybersecurity.
-- Standardize digital tools.
+- Standardise digital tools.
 
 ---
 
@@ -317,13 +317,13 @@ Digital projects should include:
 
 ---
 
-# 9. Data-Driven Organization
+# 9. Data-Driven Organisation
 
 TJF shall promote:
 
 - Quality data collection.
 - Evidence-based planning.
-- Data visualization.
+- Data visualisation.
 - Knowledge sharing.
 - Continuous learning.
 
@@ -374,7 +374,7 @@ Partnerships must align with TJF values and governance standards.
 |------|------------|
 | Cybersecurity threats | Strong security controls |
 | Digital skills gaps | Training programmes |
-| Technology costs | Prioritized investments |
+| Technology costs | Prioritised investments |
 | Resistance to change | Change management |
 | Data privacy concerns | Governance controls |
 
@@ -387,13 +387,13 @@ This Strategy shall be reviewed:
 - Every three years.
 - After major digital initiatives.
 - Following significant technology changes.
-- When organizational priorities evolve.
+- When organisational priorities evolve.
 
 ---
 
 # Conclusion
 
-Digital transformation enables TJF to become a more agile, efficient and impactful organization.
+Digital transformation enables TJF to become a more agile, efficient and impactful organisation.
 
 By combining technology, innovation, responsible data management and human capability development, The Jopetnah Foundation can expand its reach and create greater sustainable impact.
 

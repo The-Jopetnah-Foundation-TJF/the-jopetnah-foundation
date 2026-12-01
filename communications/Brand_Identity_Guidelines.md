@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) brand represents the organization's mission, values, credibility and commitment to sustainable development.
+The Jopetnah Foundation (TJF) brand represents the organisation's mission, values, credibility and commitment to sustainable development.
 
 These Brand Identity Guidelines establish standards for the consistent use of TJF's name, logo, colours, typography, imagery and messaging across all physical and digital communications.
 
@@ -68,7 +68,7 @@ These Guidelines aim to:
 
 ## Brand Promise
 
-The Jopetnah Foundation delivers community-centered, evidence-based and sustainable development solutions that create measurable and lasting impact.
+The Jopetnah Foundation delivers community-centred, evidence-based and sustainable development solutions that create measurable and lasting impact.
 
 ---
 
@@ -87,7 +87,7 @@ TJF communications should consistently reflect the following characteristics:
 
 ---
 
-# 4. Official Organization Name
+# 4. Official Organisation Name
 
 **Primary Name**
 
@@ -188,7 +188,7 @@ Recommended fonts:
 - Calibri
 - Arial
 
-Typography should prioritize readability across print and digital formats.
+Typography should prioritise readability across print and digital formats.
 
 ---
 
@@ -320,14 +320,14 @@ These Guidelines should be reviewed:
 
 - Every three years.
 - Following a rebranding initiative.
-- After significant organizational changes.
+- After significant organisational changes.
 - When new communication platforms are introduced.
 
 ---
 
 # Conclusion
 
-A strong and consistent brand enhances trust, visibility and organizational credibility.
+A strong and consistent brand enhances trust, visibility and organisational credibility.
 
 By applying these Brand Identity Guidelines, The Jopetnah Foundation presents a unified identity that reflects its professionalism, values and commitment to creating sustainable impact.
 

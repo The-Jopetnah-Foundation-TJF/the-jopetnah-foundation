@@ -52,7 +52,7 @@ This Policy applies to:
 - Board members.
 - Consultants.
 - Contractors.
-- Individuals authorized to post on behalf of TJF.
+- Individuals authorised to post on behalf of TJF.
 
 It also provides guidance for personal social media use where there is a clear connection to the Foundation.
 
@@ -71,7 +71,7 @@ TJF may maintain official accounts on platforms such as:
 - WhatsApp Channels (where appropriate)
 - Other platforms approved by the Communications Department
 
-Only authorized accounts may use TJF's name, logo or official branding.
+Only authorised accounts may use TJF's name, logo or official branding.
 
 ---
 
@@ -166,7 +166,7 @@ However, when referencing TJF they should:
 - Make it clear when expressing personal opinions.
 - Avoid implying official endorsement.
 - Respect confidentiality.
-- Avoid sharing unpublished organizational information.
+- Avoid sharing unpublished organisational information.
 - Conduct themselves in a manner consistent with TJF's values.
 
 ---
@@ -204,7 +204,7 @@ To protect official accounts:
 - Use strong, unique passwords.
 - Enable multi-factor authentication (MFA).
 - Limit administrative access.
-- Monitor for unauthorized activity.
+- Monitor for unauthorised activity.
 - Report suspected security incidents immediately.
 
 ---
@@ -247,7 +247,7 @@ Official posts, campaigns and significant interactions should be retained where 
 ## Executive Director
 
 - Approves strategic digital communications.
-- Authorizes responses to significant reputational issues.
+- Authorises responses to significant reputational issues.
 
 ---
 
@@ -279,7 +279,7 @@ Individuals should:
 - Follow this Policy.
 - Protect confidential information.
 - Use respectful language.
-- Avoid unauthorized statements on behalf of TJF.
+- Avoid unauthorised statements on behalf of TJF.
 
 ---
 

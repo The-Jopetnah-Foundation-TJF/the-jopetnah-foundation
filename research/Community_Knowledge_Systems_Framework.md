@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that communities are not only recipients of development interventions but also valuable sources of knowledge, experience, innovation and practical solutions.
+The Jopetnah Foundation (TJF) recognises that communities are not only recipients of development interventions but also valuable sources of knowledge, experience, innovation and practical solutions.
 
-Across generations, communities have developed unique approaches to agriculture, healthcare, environmental protection, conflict resolution, livelihoods and social organization. These knowledge systems provide important insights that can strengthen sustainable development.
+Across generations, communities have developed unique approaches to agriculture, healthcare, environmental protection, conflict resolution, livelihoods and social organisation. These knowledge systems provide important insights that can strengthen sustainable development.
 
 This Community Knowledge Systems Framework establishes TJF’s approach to identifying, documenting, protecting and integrating community knowledge into research, programmes and policy initiatives while respecting ownership, cultural identity and ethical considerations.
 
@@ -32,7 +32,7 @@ This Community Knowledge Systems Framework establishes TJF’s approach to ident
 
 This Framework aims to:
 
-- Recognize communities as knowledge partners.
+- Recognise communities as knowledge partners.
 - Preserve valuable local knowledge.
 - Promote participatory research approaches.
 - Integrate community insights into TJF programmes.
@@ -52,7 +52,7 @@ This Framework applies to community knowledge related to:
 - Livelihood strategies.
 - Cultural heritage.
 - Disaster resilience.
-- Social organization.
+- Social organisation.
 - Local innovations.
 
 It applies across:
@@ -83,7 +83,7 @@ Community knowledge initiatives shall follow:
 
 ## Respect
 
-Recognizing the value of community experiences, traditions and expertise.
+Recognising the value of community experiences, traditions and expertise.
 
 ---
 
@@ -339,7 +339,7 @@ TJF may collaborate with:
 
 - Universities.
 - Research institutions.
-- Community organizations.
+- Community organisations.
 - Cultural institutions.
 - Development partners.
 

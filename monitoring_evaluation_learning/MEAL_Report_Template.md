@@ -72,7 +72,7 @@ Include explanations for any significant variances.
 |----------|---------|-----------|--------------:|---------|
 | | | | | |
 
-Summarize implementation highlights and any changes to the work plan.
+Summarise implementation highlights and any changes to the work plan.
 
 ---
 
@@ -114,7 +114,7 @@ Explain significant budget variances and any approved reallocations.
 
 # 8. Monitoring Findings
 
-Summarize monitoring activities completed during the reporting period, including:
+Summarise monitoring activities completed during the reporting period, including:
 
 - Field visits.
 - Spot checks.
@@ -126,7 +126,7 @@ Summarize monitoring activities completed during the reporting period, including
 
 # 9. Evaluation Findings
 
-If an evaluation was conducted during the reporting period, summarize:
+If an evaluation was conducted during the reporting period, summarise:
 
 - Methodology.
 - Key findings.
@@ -147,7 +147,7 @@ If no evaluation occurred, indicate "Not Applicable."
 | Safeguarding Concerns | | |
 | Other | | |
 
-Summarize key themes and actions taken.
+Summarise key themes and actions taken.
 
 ---
 
@@ -262,9 +262,9 @@ Attach, where applicable:
 
 # Conclusion
 
-This template provides a standardized approach for documenting programme performance, measuring results and supporting evidence-based decision-making across The Jopetnah Foundation.
+This template provides a standardised approach for documenting programme performance, measuring results and supporting evidence-based decision-making across The Jopetnah Foundation.
 
-Consistent use of this template strengthens accountability, improves organizational learning and enhances the Foundation's ability to demonstrate measurable impact to communities, partners and donors.
+Consistent use of this template strengthens accountability, improves organisational learning and enhances the Foundation's ability to demonstrate measurable impact to communities, partners and donors.
 
 ---
 

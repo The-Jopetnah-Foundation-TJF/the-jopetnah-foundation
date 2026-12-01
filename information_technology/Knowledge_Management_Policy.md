@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-Knowledge is one of The Jopetnah Foundation's (TJF) most valuable organizational assets. The ability to capture, preserve, share and apply knowledge strengthens programme quality, innovation, accountability and long-term sustainability.
+Knowledge is one of The Jopetnah Foundation's (TJF) most valuable organisational assets. The ability to capture, preserve, share and apply knowledge strengthens programme quality, innovation, accountability and long-term sustainability.
 
 This Knowledge Management Policy establishes the principles, systems and responsibilities for managing institutional knowledge across TJF.
 
-The Policy promotes a culture where learning, evidence, experience and innovation are continuously transformed into improved organizational performance and greater social impact.
+The Policy promotes a culture where learning, evidence, experience and innovation are continuously transformed into improved organisational performance and greater social impact.
 
 ---
 
@@ -62,7 +62,7 @@ It covers:
 - Policies and procedures.
 - Reports and publications.
 - Digital resources.
-- Organizational experiences.
+- Organisational experiences.
 
 ---
 
@@ -72,7 +72,7 @@ Knowledge Management refers to the systematic process of:
 
 - Creating knowledge.
 - Capturing information.
-- Organizing resources.
+- Organising resources.
 - Sharing experiences.
 - Applying learning.
 - Preserving institutional memory.
@@ -91,7 +91,7 @@ Encouraging curiosity, reflection and continuous improvement.
 
 ## Accessibility
 
-Making relevant knowledge available to authorized users.
+Making relevant knowledge available to authorised users.
 
 ---
 
@@ -130,7 +130,7 @@ TJF knowledge assets include:
 Examples:
 
 - Strategic plans.
-- Organizational policies.
+- Organisational policies.
 - Governance documents.
 - Institutional priorities.
 
@@ -209,7 +209,7 @@ Knowledge should be documented through:
 
 ---
 
-## 3. Organization
+## 3. Organisation
 
 Knowledge should be stored using:
 
@@ -244,7 +244,7 @@ Knowledge should inform:
 
 # 7. Knowledge Repository
 
-TJF should maintain a centralized knowledge repository containing:
+TJF should maintain a centralised knowledge repository containing:
 
 - Policies.
 - Procedures.
@@ -309,7 +309,7 @@ TJF encourages:
 - Internal presentations.
 - Cross-functional teamwork.
 
-Knowledge sharing should be recognized as part of organizational performance.
+Knowledge sharing should be recognised as part of organisational performance.
 
 ---
 
@@ -344,7 +344,7 @@ Technology solutions must comply with security requirements.
 
 ## Board of Trustees
 
-- Provides oversight of organizational learning.
+- Provides oversight of organisational learning.
 
 ---
 
@@ -370,7 +370,7 @@ Responsible for:
 Responsible for:
 
 - Capturing lessons.
-- Supporting organizational learning.
+- Supporting organisational learning.
 - Promoting evidence use.
 
 ---
@@ -424,17 +424,17 @@ TJF shall protect knowledge assets through:
 This Policy shall be reviewed:
 
 - Every three years.
-- Following major organizational changes.
+- Following major organisational changes.
 - After implementation reviews of knowledge systems.
 
 ---
 
 # Conclusion
 
-Effective knowledge management transforms experience into organizational intelligence.
+Effective knowledge management transforms experience into organisational intelligence.
 
 By capturing lessons, sharing expertise and applying evidence, The Jopetnah Foundation strengthens innovation, accountability and sustainable impact.
 
 ---
 
-> **Organizations grow stronger when knowledge is not only created, but captured, shared and transformed into action.**
+> **Organisations grow stronger when knowledge is not only created, but captured, shared and transformed into action.**
