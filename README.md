@@ -20,7 +20,7 @@
 
 ## At a Glance
 
-**The Jopetnah Foundation (TJF)** is a **Uganda-based nonprofit organization at the founding stage**, building whole communities, one life at a time through an **integrated, family-centered approach to community development**.
+**The Jopetnah Foundation (TJF)** is a **Uganda-based nonprofit organisation at the founding stage**, building whole communities, one life at a time through an **integrated, family-centred approach to community development**.
 
 Rather than treating interconnected challenges in isolation, TJF brings together **education, health, livelihoods, and environmental resilience** to help families and communities move progressively from vulnerability toward **stability, then opportunity, resilience, and greater self-reliance**.
 
@@ -28,20 +28,20 @@ Rather than treating interconnected challenges in isolation, TJF brings together
 |---|---|
 | **Stage** | Founding stage — legal registration in its final stages |
 | **Country** | Uganda |
-| **Approach** | Integrated, family-centered community development |
+| **Approach** | Integrated, family-centred community development |
 | **Strategic Pillars** | Education & Youth Development · Health & Wellbeing · Livelihoods · Environment |
-| **Program Status** | Program portfolio and first-pilot frameworks in development |
+| **Programme Status** | Programme portfolio and first-pilot frameworks in development |
 | **Current Priorities** | Governance · Registration · Institutional systems · Partnership development · Pilot readiness |
 | **Partnership Focus** | Local, corporate, institutional, philanthropic and technical partnerships |
 | **Current Funding Status** | Building institutional readiness and relationships; online donations are not yet live |
 
 ### Seeking at This Stage
 
-**Founding Board Members · Strategic & Institutional Partners · Incorporation & Legal Support · Technical & Program Advisors · Early Corporate & Philanthropic Partners**
+**Founding Board Members · Strategic & Institutional Partners · Incorporation & Legal Support · Technical & Programme Advisors · Early Corporate & Philanthropic Partners**
 
 ## Elevator Pitch
 
-The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: **education and youth development, health and wellbeing, livelihoods, and environmental resilience**. Our integrated, family-centered approach is designed to help communities move from vulnerability toward stability, opportunity and lasting resilience. We are currently finalizing registration and building the partnerships, programs and systems needed to create practical, locally led and sustainable impact.
+The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: **education and youth development, health and wellbeing, livelihoods, and environmental resilience**. Our integrated, family-centred approach is designed to help communities move from vulnerability toward stability, opportunity and lasting resilience. We are currently finalizing registration and building the partnerships, programmes and systems needed to create practical, locally led and sustainable impact.
 
 **TJF is building the foundation for lasting community transformation — one life, one family and one community at a time.**
 
@@ -49,17 +49,17 @@ The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communi
 
 ---
 
-> This repository is the working home for The Jopetnah Foundation's mission, programs, and fundraising plans as we finalize registration with legal counsel. It serves both as an internal operating document and as a transparent briefing for potential founding partners, board members, and early supporters. Details will be updated as that process completes.
+> This repository is the working home for The Jopetnah Foundation's mission, programmes, and fundraising plans as we finalize registration with legal counsel. It serves both as an internal operating document and as a transparent briefing for potential founding partners, board members, and early supporters. Details will be updated as that process completes.
 
 ## 🎯 Mission
 
-To advance **education, health, economic opportunity, and environmental resilience** in underserved communities through integrated, locally-led programs.
+To advance **education, health, economic opportunity, and environmental resilience** in underserved communities through integrated, locally-led programmes.
 
 **Vision:** A generation of communities that are educated, healthy, economically self-reliant, and environmentally sustainable.
 
 **Values:** Integrity · Community ownership · Transparency · Sustainability · Inclusion · Learning
 
-**Why one foundation, four pillars?** Funders increasingly favor organizations that show how issues interconnect — a sick child can't stay in school; a family without income can't afford healthcare. Jopetnah's positioning as an *integrated development* foundation, rather than four disconnected charities, is itself a fundraising advantage: it lets us pitch a whole-family, whole-community model to donors who want higher-impact-per-dollar stories.
+**Why one foundation, four pillars?** Funders increasingly favor organisations that show how issues interconnect — a sick child can't stay in school; a family without income can't afford healthcare. Jopetnah's positioning as an *integrated development* foundation, rather than four disconnected charities, is itself a fundraising advantage: it lets us pitch a whole-family, whole-community model to donors who want higher-impact-per-dollar stories.
 
 ## 💡 The Problem We See Differently
 
@@ -76,8 +76,8 @@ Treating only one problem may offer temporary relief, yet leave the deeper condi
 
 **This is the problem The Jopetnah Foundation is designed to address.**
 
-We take an integrated, household-centered approach.  
-Rather than treating education, health, livelihoods, water, skills, and economic empowerment as isolated programmes, we recognize them as interconnected parts of a family’s capacity to achieve stability and build a better future.
+We take an integrated, household-centred approach.  
+Rather than treating education, health, livelihoods, water, skills, and economic empowerment as isolated programmes, we recognise them as interconnected parts of a family’s capacity to achieve stability and build a better future.
 
 Our work begins by understanding the household and identifying the specific barriers that prevent it from becoming resilient and self-reliant.
 
@@ -141,7 +141,7 @@ That is the Jopetnah difference.
 | ----------------------------------- | ---------------------------- | -----------------------------------------------------------------------------------|
 | **Board of Trustees**               | *To be appointed*            | 7–9 members: governance, fiduciary oversight, high-level fundraising relationships |
 | **Executive Director**              | Okello Carlos Torach         | Day-to-day leadership, funder relationships, strategy                              |
-| **Program Directors (x4)**          | *To be appointed*            | One per pillar: Education, Health, Livelihoods, Environment                        |
+| **Programme Directors (x4)**          | *To be appointed*            | One per pillar: Education, Health, Livelihoods, Environment                        |
 | **Fundraising & Partnerships Lead** | *To be appointed*            | Owns donor pipeline, grants, corporate CSR deals                                   |
 | **Communications/Marketing Lead**   | *To be appointed*            | Storytelling, digital presence, campaign execution                                 |
 | **Advisory Council**                | *To be appointed*            | Respected community, diaspora, and sector figures                                  |
@@ -159,11 +159,11 @@ That is the Jopetnah difference.
 **Year 1 Pilot Goal:** Sponsor a first cohort of vulnerable students, sized to what we can fund through each student's full school cycle, with costs paid directly to schools and monthly mentoring, and establish one Future-Ready digital literacy hub in a target underserved school, with student numbers matched to the hub's device capacity.
 
 ### 🩺 Health & Wellbeing
-Malaria remains one of the leading causes of death in sub-Saharan Africa: the WHO African Region accounted for 95% of the world's roughly 610,000 malaria deaths in 2024, three-quarters of them children under five — and Uganda is ranked among the ten highest-burden countries globally *(WHO, World Malaria Report 2025)*. This is a core reason the Health pillar exists and how its programs are designed.
+Malaria remains one of the leading causes of death in sub-Saharan Africa: the WHO African Region accounted for 95% of the world's roughly 610,000 malaria deaths in 2024, three-quarters of them children under five — and Uganda is ranked among the ten highest-burden countries globally *(WHO, World Malaria Report 2025)*. This is a core reason the Health pillar exists and how its programmes are designed.
 - **Community Health Champions** — trains local volunteers as first-line health educators
 - **Mobile Wellness Clinics** — periodic outreach to remote areas (maternal health, screenings, vaccinations)
 - **Malaria Prevention & Response** — insecticide-treated bed net distribution, rapid diagnostic testing referrals, and community education, delivered alongside Mobile Wellness Clinic visits
-- **Mind & Body Program** — mental health awareness, nutrition, and adolescent health education
+- **Mind & Body Programme** — mental health awareness, nutrition, and adolescent health education
 
 **Year 1 Pilot Goal:** Train 20 Community Health Champions, working with the District Health Office and Uganda's existing Village Health Team structure, to support net use, timely care-seeking, antenatal attendance and malaria-vaccine completion for pregnant women and children under 5 in our target district. National net distribution is supported where the district asks, without duplicating government supply.
 
@@ -193,7 +193,7 @@ A One Health thread across all four pillars: protecting families from rabies and
 - **Schools & Faith Communities** — bite-prevention and first-aid education
 - **Evidence & Partnerships** — baseline study, simple monitoring and a university partnership; clinical leadership through a veterinary partner
 
-Links to the pillars: vaccination and bite response → Health; school programs → Education; animal-health worker enterprise → Livelihoods; stray-animal and waste work → Environment.
+Links to the pillars: vaccination and bite response → Health; school programmes → Education; animal-health worker enterprise → Livelihoods; stray-animal and waste work → Environment.
 
 **Indicative pilot goals (subject to funding & partnerships):** at least 65% dog vaccination coverage in each pilot district (aiming for 70%), 30–45 Community Animal Health Workers trained and equipped, and at least 80% of reported bite cases completing post-exposure treatment. Targets to be confirmed by a baseline study. Culling is not part of the approach.
 
@@ -210,8 +210,8 @@ Three tracks running in parallel:
 4. **Sponsor-a-Student / Sponsor-a-Family** — recurring micro-donations tied to a specific beneficiary story
 
 ### Track B: Corporate Sponsors / CSR
-1. **Tiered Corporate Partnership Program** (Bronze/Silver/Gold/Platinum)
-2. **"Adopt-a-Program" Sponsorships** — a company sponsors one flagship program
+1. **Tiered Corporate Partnership Programme** (Bronze/Silver/Gold/Platinum)
+2. **"Adopt-a-Programme" Sponsorships** — a company sponsors one flagship programme
 3. **Employee Giving & Matching Campaigns**
 4. **Cause-Marketing Product Tie-ins**
 
@@ -236,18 +236,18 @@ Three tracks running in parallel:
 
 Real, current funding opportunities relevant to our pillars in Uganda/East Africa.
 
-| Funder / Program | Pillar(s) | Grant Type | Typical Range (USD) | Deadline / Cycle | Notes |
+| Funder / Programme | Pillar(s) | Grant Type | Typical Range (USD) | Deadline / Cycle | Notes |
 |---|---|---|---|---|---|
 | Mastercard Foundation EdTech Fellowship (via Hive Colab) | Education | Catalytic / equity-free funding | Up to $70,000 | Annual — 2026 cycle closed 5-Feb-2026; watch for 2027 call | Best fit if Jopetnah spins up a dedicated EdTech/digital-learning venture arm |
-| Mastercard Foundation Scholars Program – Makerere University | Education | Scholarship placement | Full tuition + stipend | Annual — 2026/27 deadline 5-Jun-2026 | Route candidates from Jopetnah Scholars here |
+| Mastercard Foundation Scholars Programme – Makerere University | Education | Scholarship placement | Full tuition + stipend | Annual — 2026/27 deadline 5-Jun-2026 | Route candidates from Jopetnah Scholars here |
 | Segal Family Foundation | Education / Health / Livelihoods / Environment | Unrestricted, multi-year grant | $5,000–$250,000 | Rolling, referral-based | Apply directly + seek a warm referral through an existing partner |
 | GEF Small Grants Programme (UNDP Uganda) | Environment / Livelihoods | Project grant | Up to $40,000–$50,000 | Rolling calls (recent call closed 2-Jul-2026) | Strong fit for Green Neighborhoods / Water & Sanitation |
 | MTN Uganda Foundation — Changemakers Initiative | Education / Health / Environment / Livelihoods | Community grant | Share of ~$130,000 pool / ~25 projects | Phased calls; Phase 3 launched Oct 2025 | Requires co-branding with MTN |
 | MTN Uganda Foundation — General Partnership Proposals | Education / Health / ICT / Youth | Sponsorship / CSI grant | Varies | Rolling, reviewed quarterly | Separate from Changemakers |
-| US Government global health opportunities (State Dept; CDC Uganda) — replaces the former USAID Uganda Mission row | Health | Institutional grant / subaward | Varies; State Department calls can start at $500,000 | Check grants.gov / SAM.gov | USAID was dissolved in 2025 and its remaining programs moved to the State Department. Best pursued as a subaward via an established prime partner |
+| US Government global health opportunities (State Dept; CDC Uganda) — replaces the former USAID Uganda Mission row | Health | Institutional grant / subaward | Varies; State Department calls can start at $500,000 | Check grants.gov / SAM.gov | USAID was dissolved in 2025 and its remaining programmes moved to the State Department. Best pursued as a subaward via an established prime partner |
 | Global Alliance for Rabies Control (GARC) — Communities Against Rabies / Rabies Centers of Excellence | Health / Animal health (One Health) | Network membership + small grants | Varies (small grants) | Check rabiesalliance.org; World Rabies Day (28 Sept) is a natural moment to engage | Free data tools for tracking vaccination; recognition as a Rabies Center of Excellence builds credibility |
 | WHO African Region / TDR Impact Grants for Implementation Research | Health / One Health | Small research grant | Up to $15,000 (12 months) | Last deadline 15-Sep-2026; watch for the next round | NGOs eligible; One Health and zoonotic diseases are priority areas |
-| Vaccine-industry in-kind donations (e.g. MSD Animal Health Afya program; Boehringer Ingelheim STOP Rabies via GARC) | Health / Animal health (One Health) | In-kind rabies vaccine | Doses, not cash | Rolling, usually via partner NGOs | Needs a registered organisation and veterinary oversight — hold until registration and a clinical partner are in place |
+| Vaccine-industry in-kind donations (e.g. MSD Animal Health Afya programme; Boehringer Ingelheim STOP Rabies via GARC) | Health / Animal health (One Health) | In-kind rabies vaccine | Doses, not cash | Rolling, usually via partner NGOs | Needs a registered organisation and veterinary oversight — hold until registration and a clinical partner are in place |
 | Pandemic Fund projects in Uganda (via FAO / WHO / UNICEF implementing entities) | Health / One Health | Subpartnership (not a direct grant) | Varies | Through implementing entities | Government-facing; approach the implementing agencies as a community-delivery partner |
 | Comic Relief — International Grants | Health / Education / Gender | Project grant | £30,000–£500,000+ | Check comicrelief.com | Usually needs a UK fiscal partner |
 | Stanbic Bank Uganda CSR | Education / Livelihoods | Sponsorship / CSR partnership | Varies | Check annually, typically Q1 | Aligns with Skills-to-Income Pipeline |
@@ -280,8 +280,8 @@ The primary vehicle for major-donor cultivation and corporate sponsorship renewa
 ### Trust Strip *(place near the donate button)*
 - ✅ Governed by an independent Board of Trustees
 - ✅ Annual audited financials published in full
-- ✅ Locally-led programs, decisions made by the communities we serve
-- ✅ [X]% of every dollar goes directly to programs *(insert real figure once available)*
+- ✅ Locally-led programmes, decisions made by the communities we serve
+- ✅ [X]% of every dollar goes directly to programmes *(insert real figure once available)*
 
 ### "Send Home Hope" Diaspora Giving Circle
 **Send Home Hope.** *A giving circle for the Jopetnah diaspora community — because home is never as far as it feels.*
@@ -295,12 +295,12 @@ You left, but your community didn't leave your heart. Send Home Hope turns that 
 | Grove | $100 | One family's monthly "whole-family" bundled support |
 | Elder | $250+ | Recognition in our diaspora newsletter + invite to virtual town halls |
 
-**Why recurring, not one-time?** A single $500 gift helps one family for one moment. A $40/month gift helps one family for a whole year — and lets Jopetnah plan programs with confidence instead of guessing what next quarter's funding will look like.
+**Why recurring, not one-time?** A single $500 gift helps one family for one moment. A $40/month gift helps one family for a whole year — and lets Jopetnah plan programmes with confidence instead of guessing what next quarter's funding will look like.
 
 ## 🏛️ Governance & Accountability
 
 - Independent **Board of Trustees** (7–9 members) for fiduciary oversight
-- **Executive Director** + Program Directors for each of the four pillars
+- **Executive Director** + Programme Directors for each of the four pillars
 - **Advisory Council** of community, diaspora, and sector leaders
 - Commitment to published annual impact reports and audited financials once operational
 
@@ -319,23 +319,23 @@ Because vulnerability rarely has one cause. A child leaves school because a hous
 We'll tell you specifically, not vaguely — see [Year 1 Pilot Goals](#-programs) under each pillar for concrete, named targets. We won't tell a donor "your gift will change lives"; we'll tell them what it's intended to accomplish and how we'll report back on whether it did.
 
 **How will we know it worked?**
-Every major program will track a clear chain: who we reached → what access they gained → what capability they built → what behavior changed → what outcome resulted. Numbers alone can mislead ("10,000 people trained" says nothing about what happened to them afterward) — so our reporting will combine data with real beneficiary outcomes, not activity counts alone.
+Every major programme will track a clear chain: who we reached → what access they gained → what capability they built → what behavior changed → what outcome resulted. Numbers alone can mislead ("10,000 people trained" says nothing about what happened to them afterward) — so our reporting will combine data with real beneficiary outcomes, not activity counts alone.
 
 **Is TJF currently able to receive donations?**
 Not yet online — see [Support Our Work](#-funding-strategy) for our current, honest status. We're finalizing our bank account and payment processing. In the meantime, we welcome in-kind gifts and early conversations with anyone ready to give once we're live.
 
 **What can a corporate or institutional partner contribute besides money?**
-Technology, equipment, professional expertise, employee volunteering, research capacity, logistics, market access, or mentorship — a partnership with TJF doesn't have to start with "here's a check." It can start with "here's what our organization is good at."
+Technology, equipment, professional expertise, employee volunteering, research capacity, logistics, market access, or mentorship — a partnership with TJF doesn't have to start with "here's a check." It can start with "here's what our organisation is good at."
 
 **What is the Animal Health Initiative, and is it operating?**
-It is a planned One Health program that runs through all four pillars, aiming to protect families from rabies by vaccinating community dogs and cats, training local animal-health workers and linking bite victims to treatment. It is in design: no vaccinations have been carried out and we are not yet taking donations for it. We will publish plans, pilot activity and documented results separately, and update the [initiative page](https://the-jopetnah-foundation-tjf.github.io/the-jopetnah-foundation/animal-health.html) as each stage is reached.
+It is a planned One Health programme that runs through all four pillars, aiming to protect families from rabies by vaccinating community dogs and cats, training local animal-health workers and linking bite victims to treatment. It is in design: no vaccinations have been carried out and we are not yet taking donations for it. We will publish plans, pilot activity and documented results separately, and update the [initiative page](https://the-jopetnah-foundation-tjf.github.io/the-jopetnah-foundation/animal-health.html) as each stage is reached.
 
 **What makes TJF different from other NGOs?**
-Not a claim to be the only organization doing this work — that would be hard to substantiate. Our differentiation is the integrated model itself: connecting interventions across pillars rather than treating each as an isolated project, backed by governance and evidence discipline from day one rather than added later.
+Not a claim to be the only organisation doing this work — that would be hard to substantiate. Our differentiation is the integrated model itself: connecting interventions across pillars rather than treating each as an isolated project, backed by governance and evidence discipline from day one rather than added later.
 
 ## 🗺️ Launch Roadmap
 
-- [ ] **Phase 1:** Legal registration & nonprofit status, board formation, brand + website launch, one pilot program per pillar
+- [ ] **Phase 1:** Legal registration & nonprofit status, board formation, brand + website launch, one pilot programme per pillar
 - [ ] **Phase 2:** First Jopetnah Day, 2–3 anchor corporate sponsors signed, first grant applications submitted
 - [ ] **Phase 3:** Scale successful pilots, first Gala, multi-year institutional grants, geographic expansion
 - [ ] **Animal Health Initiative (cross-cutting):** clinical and district partnerships agreed, baseline study, pilot funding secured, then a phased pilot
@@ -367,7 +367,7 @@ We're currently formalizing Jopetnah's legal structure and looking for:
 - An initial legal/incorporation partner
 - Early corporate and institutional co-founders
 
-**Current Donor Readiness & Fiscal Sponsorship:** TJF is in the final stages of its legal registration as a Company Limited by Guarantee and NGO in Uganda. For international donors and diaspora members who require tax-deductibility (such as US 501(c)(3) equivalence) before contributing, TJF is pursuing fiscal sponsorship. Our strategy is to onboard as a partner on **GlobalGiving.org**, a recognized platform that allows US and UK donors to make tax-deductible contributions to vetted grassroots organizations globally. Once our registration is complete and our pilot data is collected, we will launch a GlobalGiving campaign to unlock corporate matching funds and recurring diaspora giving. If you are a registered US/UK fiscal sponsor or an established NGO interested in a sub-grantee partnership, please reach out to us directly.
+**Current Donor Readiness & Fiscal Sponsorship:** TJF is in the final stages of its legal registration as a Company Limited by Guarantee and NGO in Uganda. For international donors and diaspora members who require tax-deductibility (such as US 501(c)(3) equivalence) before contributing, TJF is pursuing fiscal sponsorship. Our strategy is to onboard as a partner on **GlobalGiving.org**, a recognised platform that allows US and UK donors to make tax-deductible contributions to vetted grassroots organisations globally. Once our registration is complete and our pilot data is collected, we will launch a GlobalGiving campaign to unlock corporate matching funds and recurring diaspora giving. If you are a registered US/UK fiscal sponsor or an established NGO interested in a sub-grantee partnership, please reach out to us directly.
 
 **Interested?** Open an issue using the "Offer of Support" or "Grant Lead" template in this repo, or reach out at `thejopetnahfoundation@gmail.com` *(interim address — will move to a dedicated domain email once live)*.
 

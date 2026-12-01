@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective communication is essential to advancing its mission, strengthening stakeholder relationships and demonstrating accountability.
+The Jopetnah Foundation (TJF) recognises that effective communication is essential to advancing its mission, strengthening stakeholder relationships and demonstrating accountability.
 
 This Communications, Branding & Public Relations Framework provides a structured approach to managing TJF's identity, messaging, media engagement and public communications across all platforms.
 
@@ -161,7 +161,7 @@ To keep TJF's voice consistent everywhere it appears, staff should use the copy 
 
 **Elevator Pitch (full — for LinkedIn "About," grant applications, verbal introductions):**
 
-> The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: education and youth development, health and wellbeing, livelihoods, and environmental resilience. Our integrated, family-centered approach helps communities move from vulnerability toward stability, opportunity, and lasting resilience. We are currently finalizing registration and building the partnerships, programs, and systems needed to create practical, locally led, and sustainable impact.
+> The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communities, one life at a time. We address the interconnected challenges families face through four pillars: education and youth development, health and wellbeing, livelihoods, and environmental resilience. Our integrated, family-centred approach helps communities move from vulnerability toward stability, opportunity, and lasting resilience. We are currently finalizing registration and building the partnerships, programmes, and systems needed to create practical, locally led, and sustainable impact.
 >
 > **TJF is building the foundation for lasting community transformation — one life, one family, and one community at a time.**
 
@@ -177,7 +177,7 @@ To keep TJF's voice consistent everywhere it appears, staff should use the copy 
 |---|---|---|
 | X / Twitter (160 char limit) | Uganda-based nonprofit building whole communities, one life at a time — education, health, livelihoods & environment, together. Founding stage. | 143 |
 | Instagram (150 char limit) | Building whole communities, one life at a time 🇺🇬<br>Education · Health · Livelihoods · Environment<br>Founding stage — join us | 121 |
-| LinkedIn tagline/headline (120 char limit) | Building whole communities, one life at a time — Uganda's integrated, family-centered nonprofit. | 96 |
+| LinkedIn tagline/headline (120 char limit) | Building whole communities, one life at a time — Uganda's integrated, family-centred nonprofit. | 96 |
 | LinkedIn "About us" | Use the full Elevator Pitch above (well within the 2,600-character limit). | — |
 
 **Email signature line:**
@@ -237,7 +237,7 @@ Publications should follow the **Publications Style Guide**.
 
 ### Documents in this folder
 
-- **[`TJF_Program_Pathways_at_a_Glance.docx`](TJF_Program_Pathways_at_a_Glance.docx)** — a 1-page, numbered reference to all 13 program pathways across TJF's four pillars (plus the cross-cutting Animal Health Initiative), for stakeholders and funders.
+- **[`TJF_Program_Pathways_at_a_Glance.docx`](TJF_Program_Pathways_at_a_Glance.docx)** — a 1-page, numbered reference to all 13 programme pathways across TJF's four pillars (plus the cross-cutting Animal Health Initiative), for stakeholders and funders.
 
 ---
 
