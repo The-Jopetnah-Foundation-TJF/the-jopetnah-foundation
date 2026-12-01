@@ -35,7 +35,7 @@ When a project ends or your availability changes, we conduct a short closing con
 ## Important Notes
 
 - All volunteer roles are unpaid.
-- We prioritize roles that directly advance our mission and pilots.
+- We prioritise roles that directly advance our mission and pilots.
 - Safeguarding and confidentiality are non-negotiable — see our [Safeguarding Policy](governance/TJF_Governance_Bundle_FINAL.pdf) for details.
 - You may step back at any time — just let us know.
 

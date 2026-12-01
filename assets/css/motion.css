@@ -1,0 +1,33 @@
+/* TJF hero background motion.
+   Pure CSS: no video, no JavaScript, no extra requests. Slow drifting light in the four
+   pillar colours (terracotta, rust, gold, sage) over faint hills.
+   Disabled for visitors who prefer reduced motion. */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero>*{position:relative;z-index:1}
+.hero::before,.hero::after{content:"";position:absolute;pointer-events:none;z-index:0}
+.hero::before{
+  inset:-30%;
+  background:
+    radial-gradient(38% 38% at 22% 30%,rgba(196,98,60,.24),transparent 70%),
+    radial-gradient(34% 34% at 78% 24%,rgba(216,166,61,.18),transparent 70%),
+    radial-gradient(40% 40% at 70% 78%,rgba(124,148,115,.18),transparent 70%),
+    radial-gradient(36% 36% at 28% 80%,rgba(143,74,49,.22),transparent 70%);
+  animation:tjf-drift 36s ease-in-out infinite alternate;
+  will-change:transform;
+}
+.hero::after{
+  left:-4%;right:-4%;bottom:0;height:46%;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' preserveAspectRatio='none'%3E%3Cpath d='M0 120 C150 70 300 150 450 105 C600 60 750 140 900 100 C1030 70 1130 110 1200 90 V200 H0Z' fill='%237C9473' fill-opacity='.10'/%3E%3Cpath d='M0 155 C180 115 330 185 520 150 C700 118 860 180 1040 145 C1120 130 1170 140 1200 135 V200 H0Z' fill='%23C4623C' fill-opacity='.10'/%3E%3C/svg%3E") bottom/100% 100% no-repeat;
+  animation:tjf-sway 28s ease-in-out infinite alternate;
+}
+@keyframes tjf-drift{
+  0%{transform:translate3d(-3%,-2%,0) rotate(0deg) scale(1)}
+  50%{transform:translate3d(3%,2%,0) rotate(6deg) scale(1.08)}
+  100%{transform:translate3d(-2%,3%,0) rotate(-5deg) scale(1.04)}
+}
+@keyframes tjf-sway{
+  from{transform:translate3d(-1.5%,0,0)}
+  to{transform:translate3d(1.5%,1%,0)}
+}
+@media (max-width:640px){.hero::before{animation-duration:48s}}
+@media (prefers-reduced-motion:reduce){.hero::before,.hero::after{animation:none}}
