@@ -13,9 +13,9 @@
 - *"Where Hope Meets Action"*
 - *"Rooted in Community. Reaching Further."*
 
-**Mission:** To advance education, health, economic opportunity, and environmental resilience in underserved communities through integrated, locally-led programmes.
+**Mission:** To advance education, health, economic opportunity and environmental resilience in underserved communities through integrated, locally led programmes.
 
-**Vision:** A generation of communities that are educated, healthy, economically self-reliant, and environmentally sustainable.
+**Vision:** Communities that are educated, healthy, economically self-reliant and environmentally sustainable, generation after generation.
 
 **Core Values:** Integrity · Community ownership · Transparency · Sustainability · Inclusion
 

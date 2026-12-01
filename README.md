@@ -53,9 +53,9 @@ The Jopetnah Foundation (TJF) is a Uganda-based nonprofit building whole communi
 
 ## 🎯 Mission
 
-To advance **education, health, economic opportunity, and environmental resilience** in underserved communities through integrated, locally-led programmes.
+To advance **education, health, economic opportunity and environmental resilience** in underserved communities through integrated, locally led programmes.
 
-**Vision:** A generation of communities that are educated, healthy, economically self-reliant, and environmentally sustainable.
+**Vision:** Communities that are educated, healthy, economically self-reliant and environmentally sustainable, generation after generation.
 
 **Values:** Integrity · Community ownership · Transparency · Sustainability · Inclusion · Learning
 
