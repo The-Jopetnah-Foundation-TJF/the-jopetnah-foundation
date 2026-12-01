@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that meaningful stakeholder engagement is fundamental to achieving sustainable development outcomes. Effective engagement ensures that the voices, experiences and expectations of stakeholders inform organizational planning, programme implementation, monitoring and evaluation.
+The Jopetnah Foundation (TJF) recognises that meaningful stakeholder engagement is fundamental to achieving sustainable development outcomes. Effective engagement ensures that the voices, experiences and expectations of stakeholders inform organisational planning, programme implementation, monitoring and evaluation.
 
 This Policy establishes a structured approach to identifying, engaging and maintaining relationships with stakeholders in a transparent, inclusive and accountable manner.
 
@@ -35,7 +35,7 @@ This Policy aims to:
 - Improve programme relevance and effectiveness.
 - Support transparency and collaboration.
 - Foster long-term strategic relationships.
-- Ensure stakeholder perspectives inform organizational learning.
+- Ensure stakeholder perspectives inform organisational learning.
 
 ---
 
@@ -47,12 +47,12 @@ This Policy applies to engagement with:
 - Local communities.
 - Government institutions.
 - Development partners.
-- Donor organizations.
-- Civil society organizations.
-- Community-based organizations.
+- Donor organisations.
+- Civil society organisations.
+- Community-based organisations.
 - Corporate partners.
 - Academic institutions.
-- Media organizations.
+- Media organisations.
 - Suppliers and service providers.
 - Staff and volunteers.
 
@@ -98,8 +98,8 @@ Examples include:
 | Primary Stakeholders | Beneficiaries, communities |
 | Government | Ministries, departments, local governments |
 | Development Partners | Bilateral and multilateral agencies |
-| Donors | Foundations, philanthropic organizations, individual donors |
-| Civil Society | NGOs, CBOs, faith-based organizations |
+| Donors | Foundations, philanthropic organisations, individual donors |
+| Civil Society | NGOs, CBOs, faith-based organisations |
 | Private Sector | Corporate partners, suppliers |
 | Academia | Universities, research institutions |
 | Internal Stakeholders | Board, staff, volunteers |
@@ -228,7 +228,7 @@ Stakeholder engagement may be assessed using indicators such as:
 | Stakeholder satisfaction | Survey results |
 | Partnerships initiated | Number |
 
-Findings should inform programme improvement and organizational learning.
+Findings should inform programme improvement and organisational learning.
 
 ---
 
@@ -298,7 +298,7 @@ All personnel should:
 This Policy should be reviewed:
 
 - Every three years.
-- Following significant organizational changes.
+- Following significant organisational changes.
 - After major stakeholder consultations.
 - When legal or regulatory requirements change.
 
@@ -312,4 +312,4 @@ By following this Policy, The Jopetnah Foundation ensures that stakeholder persp
 
 ---
 
-> **Strong organizations are built not only through effective programmes, but through meaningful relationships with the people they serve and the partners who support them.**
+> **Strong organisations are built not only through effective programmes, but through meaningful relationships with the people they serve and the partners who support them.**

@@ -218,7 +218,7 @@ Assess:
 Evaluate the partnership's contribution to:
 
 - Programme outcomes.
-- Organizational capacity.
+- Organisational capacity.
 - Sustainability.
 - Community impact.
 - Institutional reputation.
@@ -299,7 +299,7 @@ Provide justification:
 
 # 10. Lessons Learned
 
-Summarize key lessons that may improve future partnerships.
+Summarise key lessons that may improve future partnerships.
 
 - ______________________________________
 - ______________________________________
@@ -311,7 +311,7 @@ Summarize key lessons that may improve future partnerships.
 
 | Field | Information |
 |--------|-------------|
-| Partner Organization | |
+| Partner Organisation | |
 | Partnership Reference | |
 | Assessment Period | |
 | Assessor | |
@@ -349,7 +349,7 @@ This Assessment Framework should be reviewed:
 
 Regular performance assessment enables TJF to build stronger, more effective and more accountable partnerships.
 
-By evaluating collaboration objectively and acting on lessons learned, The Jopetnah Foundation enhances programme quality, protects organizational reputation and ensures that partnerships continue to deliver meaningful and sustainable impact.
+By evaluating collaboration objectively and acting on lessons learned, The Jopetnah Foundation enhances programme quality, protects organisational reputation and ensures that partnerships continue to deliver meaningful and sustainable impact.
 
 ---
 

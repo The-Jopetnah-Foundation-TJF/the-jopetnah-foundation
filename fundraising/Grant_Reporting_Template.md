@@ -4,7 +4,7 @@ document_number: TJF-FUND-011
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Grants Management Department
+document_owner: Resource Mobilisation & Grants Management Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -24,7 +24,7 @@ The Jopetnah Foundation (TJF) uses this Grant Reporting Template to provide tran
 The template supports reporting on:
 
 - Programme implementation.
-- Financial utilization.
+- Financial utilisation.
 - Results achieved.
 - Challenges encountered.
 - Lessons learned.

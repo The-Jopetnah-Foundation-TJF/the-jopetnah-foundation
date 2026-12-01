@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that organizational knowledge is a valuable resource for achieving sustainable impact.
+The Jopetnah Foundation (TJF) recognises that organisational knowledge is a valuable resource for achieving sustainable impact.
 
 Learning enables TJF to understand what works, improve programme approaches, strengthen decision-making and share successful practices with partners and communities.
 
-This Learning and Knowledge Management Policy establishes TJF’s systems for capturing, organizing, sharing and applying knowledge generated through programmes, research, partnerships and organizational experience.
+This Learning and Knowledge Management Policy establishes TJF’s systems for capturing, organising, sharing and applying knowledge generated through programmes, research, partnerships and organisational experience.
 
 ---
 
@@ -36,7 +36,7 @@ This Policy aims to:
 - Capture institutional knowledge.
 - Promote evidence-based improvements.
 - Share lessons and best practices.
-- Support innovation and organizational growth.
+- Support innovation and organisational growth.
 
 ---
 
@@ -49,7 +49,7 @@ This Policy applies to:
 - Research activities.
 - Partnerships.
 - Operations.
-- Organizational processes.
+- Organisational processes.
 
 It applies to:
 
@@ -67,7 +67,7 @@ Knowledge Management refers to the systematic process of:
 
 - Creating knowledge.
 - Capturing information.
-- Organizing resources.
+- Organising resources.
 - Sharing learning.
 - Applying knowledge for improvement.
 
@@ -232,7 +232,7 @@ Documenting:
 
 # 8. Knowledge Repository
 
-TJF shall maintain organized knowledge resources including:
+TJF shall maintain organised knowledge resources including:
 
 - Policies.
 - Reports.
@@ -246,7 +246,7 @@ TJF shall maintain organized knowledge resources including:
 
 # 9. Institutional Memory
 
-TJF shall preserve organizational knowledge through:
+TJF shall preserve organisational knowledge through:
 
 - Document management systems.
 - Digital archives.
@@ -292,7 +292,7 @@ TJF may share learning with:
 - Donors.
 - Government institutions.
 - Development partners.
-- Research organizations.
+- Research organisations.
 
 Sharing should maintain:
 
@@ -369,7 +369,7 @@ Responsible for:
 
 Responsible for:
 
-- Linking learning with organizational direction.
+- Linking learning with organisational direction.
 
 ---
 
@@ -419,7 +419,7 @@ TJF shall strengthen learning capacity through:
 This Policy shall be reviewed:
 
 - Every three years.
-- Following organizational learning assessments.
+- Following organisational learning assessments.
 - Following strategic changes.
 
 ---
@@ -432,4 +432,4 @@ Through effective knowledge management, The Jopetnah Foundation strengthens inno
 
 ---
 
-> **Organizations grow stronger when they learn from every experience and use knowledge to create better futures.**
+> **Organisations grow stronger when they learn from every experience and use knowledge to create better futures.**

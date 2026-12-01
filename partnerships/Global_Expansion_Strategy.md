@@ -36,13 +36,13 @@ This Strategy aims to:
 - Establish principles for entering new regions.
 - Strengthen global partnerships.
 - Improve programme scalability.
-- Support sustainable organizational growth.
+- Support sustainable organisational growth.
 
 ---
 
 # 2. Vision for Global Expansion
 
-TJF’s vision is to become a globally recognized development organization that empowers communities through:
+TJF’s vision is to become a globally recognised development organisation that empowers communities through:
 
 - Sustainable solutions.
 - Strategic partnerships.
@@ -85,7 +85,7 @@ Expansion should consider:
 TJF will work through:
 
 - Local institutions.
-- Community organizations.
+- Community organisations.
 - Government stakeholders.
 
 ---
@@ -120,7 +120,7 @@ Working through:
 
 - NGOs.
 - Governments.
-- Community organizations.
+- Community organisations.
 - Development networks.
 
 Advantages:
@@ -238,7 +238,7 @@ Review:
 Assessment of:
 
 - Government relationships.
-- Local organizations.
+- Local organisations.
 - Funding opportunities.
 
 ---

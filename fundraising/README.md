@@ -1,10 +1,10 @@
 ---
-title: Fundraising & Resource Mobilization Framework
+title: Fundraising & Resource Mobilisation Framework
 document_number: TJF-FUND-001
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -15,13 +15,13 @@ related_documents:
   - Donor_Relations_Framework.md
 ---
 
-# Fundraising & Resource Mobilization Framework
+# Fundraising & Resource Mobilisation Framework
 
 ## Introduction
 
-The Jopetnah Foundation (TJF) recognizes that sustainable impact requires strong and diversified resource mobilization systems.
+The Jopetnah Foundation (TJF) recognises that sustainable impact requires strong and diversified resource mobilisation systems.
 
-This Fundraising & Resource Mobilization Framework establishes the Foundation's approach to generating financial and non-financial resources that support programmes, operations and long-term organizational sustainability.
+This Fundraising & Resource Mobilisation Framework establishes the Foundation's approach to generating financial and non-financial resources that support programmes, operations and long-term organisational sustainability.
 
 The framework guides TJF's engagement with:
 
@@ -38,7 +38,7 @@ The framework guides TJF's engagement with:
 
 # Purpose
 
-The Fundraising & Resource Mobilization Framework exists to:
+The Fundraising & Resource Mobilisation Framework exists to:
 
 - Strengthen TJF's financial sustainability.
 - Develop diverse funding streams.
@@ -49,9 +49,9 @@ The Fundraising & Resource Mobilization Framework exists to:
 
 ---
 
-# Resource Mobilization Philosophy
+# Resource Mobilisation Philosophy
 
-TJF believes resource mobilization is based on:
+TJF believes resource mobilisation is based on:
 
 ## Impact
 
@@ -73,19 +73,19 @@ All resources must be managed responsibly and transparently.
 
 ## Sustainability
 
-Funding approaches should support long-term organizational resilience.
+Funding approaches should support long-term organisational resilience.
 
 ---
 
 ## Innovation
 
-TJF encourages creative approaches to mobilizing resources.
+TJF encourages creative approaches to mobilising resources.
 
 ---
 
 # Funding Sources
 
-TJF may mobilize resources from:
+TJF may mobilise resources from:
 
 ## Institutional Donors
 
@@ -93,7 +93,7 @@ Examples:
 
 - International development agencies.
 - Foundations.
-- Multilateral organizations.
+- Multilateral organisations.
 
 ---
 
@@ -247,7 +247,7 @@ Responsible for:
 
 ---
 
-## Resource Mobilization Department
+## Resource Mobilisation Department
 
 Responsible for:
 
@@ -308,7 +308,7 @@ TJF commits to:
 
 Examples:
 
-- Total funds mobilized.
+- Total funds mobilised.
 - Number of active donors.
 - Proposal success rate.
 - Donor retention rate.

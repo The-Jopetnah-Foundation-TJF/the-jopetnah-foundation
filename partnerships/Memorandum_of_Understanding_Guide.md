@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-This Guide provides a standardized approach for preparing, reviewing, approving, implementing and managing Memoranda of Understanding (MoUs) entered into by The Jopetnah Foundation (TJF).
+This Guide provides a standardised approach for preparing, reviewing, approving, implementing and managing Memoranda of Understanding (MoUs) entered into by The Jopetnah Foundation (TJF).
 
 Its purpose is to ensure that all MoUs are consistent, transparent, legally appropriate and aligned with TJF's mission, governance standards and strategic objectives.
 
@@ -29,7 +29,7 @@ Its purpose is to ensure that all MoUs are consistent, transparent, legally appr
 
 This Guide aims to:
 
-- Standardize the preparation of MoUs.
+- Standardise the preparation of MoUs.
 - Clarify roles and responsibilities.
 - Promote accountability.
 - Reduce legal and operational risks.
@@ -47,9 +47,9 @@ This Guide applies to all non-commercial collaborative agreements between TJF an
 - Donors and foundations.
 - NGOs and CSOs.
 - Academic institutions.
-- Research organizations.
-- Corporate organizations.
-- Community-based organizations.
+- Research organisations.
+- Corporate organisations.
+- Community-based organisations.
 - International agencies.
 
 Where legally binding obligations are intended, a contract or other formal legal agreement may be more appropriate than an MoU.
@@ -116,7 +116,7 @@ Each MoU should normally include:
 
 ## Parties
 
-Clearly identify all participating organizations.
+Clearly identify all participating organisations.
 
 ---
 
@@ -233,7 +233,7 @@ Before signature, each MoU should undergo:
 3. Financial review (where applicable).
 4. Legal review (where appropriate).
 5. Executive approval.
-6. Signature by authorized representatives.
+6. Signature by authorised representatives.
 
 No MoU should be signed by personnel without delegated authority.
 
@@ -250,7 +250,7 @@ Generally:
 | Strategic MoU | Executive Director |
 | High-value institutional MoU | Executive Director with Board oversight where required |
 | Programme-specific MoU | Executive Director or delegated senior manager |
-| Technical collaboration | Authorized officer as delegated |
+| Technical collaboration | Authorised officer as delegated |
 
 ---
 
@@ -312,7 +312,7 @@ An MoU may be terminated:
 
 - By mutual agreement.
 - Following material breach.
-- Due to changes in law or organizational mandate.
+- Due to changes in law or organisational mandate.
 - When objectives have been achieved.
 - Where continuation presents unacceptable risk.
 
@@ -393,7 +393,7 @@ This Guide should be reviewed:
 - Every three years.
 - Following significant legal or regulatory changes.
 - After major partnership evaluations.
-- When organizational governance arrangements change.
+- When organisational governance arrangements change.
 
 ---
 
@@ -413,7 +413,7 @@ Before submission for approval, confirm that the MoU includes:
 - ☐ Duration and renewal terms.
 - ☐ Amendment process.
 - ☐ Termination clause.
-- ☐ Authorized signatures.
+- ☐ Authorised signatures.
 
 ---
 
@@ -421,7 +421,7 @@ Before submission for approval, confirm that the MoU includes:
 
 A well-prepared Memorandum of Understanding provides a strong foundation for successful collaboration.
 
-By applying this Guide, The Jopetnah Foundation ensures that all MoUs are consistent, transparent and aligned with organizational values, reducing risk while promoting productive and sustainable partnerships.
+By applying this Guide, The Jopetnah Foundation ensures that all MoUs are consistent, transparent and aligned with organisational values, reducing risk while promoting productive and sustainable partnerships.
 
 ---
 

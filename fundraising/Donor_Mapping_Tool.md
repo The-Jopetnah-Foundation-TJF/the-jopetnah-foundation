@@ -4,7 +4,7 @@ document_number: TJF-FUND-006
 version: 1.0
 status: Approved
 classification: Internal Use
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -19,9 +19,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective fundraising requires strategic understanding of potential funding partners.
+The Jopetnah Foundation (TJF) recognises that effective fundraising requires strategic understanding of potential funding partners.
 
-This Donor Mapping Tool provides a structured approach for identifying, researching, prioritizing and managing donor relationships.
+This Donor Mapping Tool provides a structured approach for identifying, researching, prioritising and managing donor relationships.
 
 The tool enables TJF to maintain a proactive funding pipeline rather than relying only on available opportunities.
 
@@ -33,7 +33,7 @@ The purpose of this tool is to:
 
 - Identify potential donors.
 - Assess donor alignment.
-- Prioritize engagement efforts.
+- Prioritise engagement efforts.
 - Track donor relationships.
 - Improve fundraising planning.
 
@@ -54,7 +54,7 @@ Donor engagement should be based on understanding:
 
 ## Strategic Alignment
 
-TJF should prioritize donors whose objectives align with:
+TJF should prioritise donors whose objectives align with:
 
 - TJF programmes.
 - Target communities.
@@ -351,7 +351,7 @@ Are donor requirements manageable?
 
 # 14. Donor Review Meetings
 
-The Resource Mobilization Team should regularly review:
+The Resource Mobilisation Team should regularly review:
 
 - New prospects.
 - Active relationships.

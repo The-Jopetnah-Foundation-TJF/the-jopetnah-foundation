@@ -4,7 +4,7 @@ document_number: TJF-PART-002
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships and Resource Mobilization Department
+document_owner: Partnerships and Resource Mobilisation Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Every Three Years
@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable donor relationships are essential for expanding programmes, strengthening communities and achieving measurable development impact.
+The Jopetnah Foundation (TJF) recognises that sustainable donor relationships are essential for expanding programmes, strengthening communities and achieving measurable development impact.
 
 Effective donor engagement requires trust, transparency, accountability, professional communication and demonstrated results.
 
@@ -35,7 +35,7 @@ This Framework aims to:
 - Establish TJF’s donor engagement standards.
 - Strengthen fundraising relationships.
 - Improve donor communication.
-- Increase resource mobilization opportunities.
+- Increase resource mobilisation opportunities.
 - Promote transparency and accountability.
 
 ---
@@ -46,7 +46,7 @@ This Framework applies to:
 
 - Institutional donors.
 - Foundations.
-- Philanthropic organizations.
+- Philanthropic organisations.
 - Government funding agencies.
 - Corporate donors.
 - Development partners.
@@ -281,7 +281,7 @@ Before accepting funding, TJF shall assess:
 - Compliance requirements.
 - Potential conflicts of interest.
 
-TJF reserves the right to decline funding inconsistent with organizational values.
+TJF reserves the right to decline funding inconsistent with organisational values.
 
 ---
 
@@ -289,7 +289,7 @@ TJF reserves the right to decline funding inconsistent with organizational value
 
 TJF shall ensure:
 
-- Proper utilization of funds.
+- Proper utilisation of funds.
 - Compliance with agreements.
 - Accurate financial reporting.
 - Programme monitoring.
@@ -423,7 +423,7 @@ Responsible for:
 | Donor relationships established | Number |
 | Funding proposals submitted | Number |
 | Grants secured | Number |
-| Funding mobilized | Value |
+| Funding mobilised | Value |
 | Donor retention rate | Percentage |
 | Reports submitted on time | Percentage |
 
@@ -453,7 +453,7 @@ This Framework shall be reviewed:
 
 # Conclusion
 
-Strong donor engagement enables TJF to mobilize resources, expand programmes and create lasting community impact.
+Strong donor engagement enables TJF to mobilise resources, expand programmes and create lasting community impact.
 
 Through professionalism, transparency and trusted relationships, The Jopetnah Foundation builds partnerships that transform resources into sustainable development outcomes.
 

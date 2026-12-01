@@ -21,7 +21,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the private sector as a key contributor to sustainable development through innovation, investment, technical expertise and responsible business practices.
+The Jopetnah Foundation (TJF) recognises the private sector as a key contributor to sustainable development through innovation, investment, technical expertise and responsible business practices.
 
 This Guide establishes the principles and procedures for developing, approving, implementing and evaluating corporate partnerships. It is intended to ensure that all collaborations are ethical, transparent, mutually beneficial and aligned with TJF's mission and strategic priorities.
 
@@ -34,7 +34,7 @@ This Guide aims to:
 - Promote responsible collaboration with the private sector.
 - Ensure mission alignment.
 - Strengthen accountability and transparency.
-- Support sustainable resource mobilization.
+- Support sustainable resource mobilisation.
 - Protect TJF's independence and reputation.
 - Encourage shared value and long-term impact.
 
@@ -74,7 +74,7 @@ Corporate partnerships shall be based on:
 
 Corporate partnerships may seek to:
 
-- Mobilize financial resources.
+- Mobilise financial resources.
 - Deliver joint programmes.
 - Promote innovation.
 - Build technical capacity.
@@ -247,7 +247,7 @@ Corporate partnerships should be reviewed against agreed indicators such as:
 
 | Indicator | Measurement |
 |-----------|-------------|
-| Financial resources mobilized | Value |
+| Financial resources mobilised | Value |
 | Joint initiatives completed | Number |
 | Employee volunteers engaged | Number |
 | Beneficiaries reached | Number |
@@ -325,13 +325,13 @@ This Guide should be reviewed:
 - Every three years.
 - Following major partnership evaluations.
 - When relevant legislation changes.
-- When organizational priorities evolve.
+- When organisational priorities evolve.
 
 ---
 
 # Conclusion
 
-Responsible corporate partnerships enable TJF to expand its reach, strengthen innovation and mobilize resources while maintaining its integrity and independence.
+Responsible corporate partnerships enable TJF to expand its reach, strengthen innovation and mobilise resources while maintaining its integrity and independence.
 
 Through this Guide, The Jopetnah Foundation establishes a consistent and accountable approach to engaging the private sector in ways that generate measurable and sustainable benefits for communities and all partners involved.
 

@@ -4,7 +4,7 @@ document_number: TJF-FUND-008
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the private sector as an important partner in advancing sustainable development.
+The Jopetnah Foundation (TJF) recognises the private sector as an important partner in advancing sustainable development.
 
 Corporate sponsorship provides opportunities for businesses to contribute financial, technical and strategic resources while creating meaningful social impact.
 

@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes research and innovation as essential drivers of sustainable development, evidence-based programming and transformational change.
+The Jopetnah Foundation (TJF) recognises research and innovation as essential drivers of sustainable development, evidence-based programming and transformational change.
 
 Through research, TJF generates knowledge about community challenges, evaluates solutions and contributes to improved development practices.
 
@@ -76,7 +76,7 @@ Solutions should be informed by reliable information and research findings.
 
 ---
 
-## Community-Centered Innovation
+## Community-Centred Innovation
 
 Communities should participate in identifying challenges and developing solutions.
 
@@ -100,7 +100,7 @@ TJF encourages partnerships with:
 - Universities.
 - Research institutions.
 - Governments.
-- Development organizations.
+- Development organisations.
 
 ---
 
@@ -322,7 +322,7 @@ TJF may collaborate with:
 - Universities.
 - Think tanks.
 - Government agencies.
-- International organizations.
+- International organisations.
 - Private sector partners.
 
 Partnerships should promote:
@@ -479,7 +479,7 @@ This Framework shall be reviewed:
 
 - Every three years.
 - Following major research initiatives.
-- Based on organizational learning.
+- Based on organisational learning.
 
 ---
 

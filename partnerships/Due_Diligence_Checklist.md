@@ -238,7 +238,7 @@ Completed due diligence records should be retained in accordance with TJF's Reco
 
 Robust due diligence is fundamental to responsible partnership management.
 
-By applying this Checklist consistently, The Jopetnah Foundation strengthens organizational integrity, protects its reputation and ensures that every partnership supports its mission, values and commitment to sustainable development.
+By applying this Checklist consistently, The Jopetnah Foundation strengthens organisational integrity, protects its reputation and ensures that every partnership supports its mission, values and commitment to sustainable development.
 
 ---
 

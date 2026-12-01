@@ -21,7 +21,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the value of partnerships with academic institutions in advancing research, innovation, evidence-based programming and capacity development.
+The Jopetnah Foundation (TJF) recognises the value of partnerships with academic institutions in advancing research, innovation, evidence-based programming and capacity development.
 
 This Framework establishes the principles, governance arrangements and operational procedures for collaboration with universities, colleges, research institutes and think tanks, ensuring that academic partnerships support TJF's mission while maintaining high standards of ethics, quality and accountability.
 
@@ -135,7 +135,7 @@ All research involving people, personal data or sensitive information should:
 - Respect human dignity.
 - Obtain informed consent where required.
 - Protect confidentiality.
-- Minimize risk to participants.
+- Minimise risk to participants.
 - Comply with applicable legal and ethical standards.
 
 Where required, research should receive approval from an appropriately constituted ethics review body before commencement.
@@ -173,7 +173,7 @@ Jointly developed materials should acknowledge the contributions of all parties 
 
 Publications arising from partnerships should:
 
-- Meet recognized academic and professional standards.
+- Meet recognised academic and professional standards.
 - Accurately acknowledge contributors and funding sources.
 - Respect confidentiality obligations.
 - Undergo appropriate quality assurance before release.
@@ -272,7 +272,7 @@ Responsible for:
 - Supporting research design.
 - Ensuring methodological quality.
 - Facilitating data analysis where appropriate.
-- Promoting organizational learning.
+- Promoting organisational learning.
 
 ---
 
@@ -293,7 +293,7 @@ This Framework should be reviewed:
 - Every three years.
 - Following major research collaborations.
 - When relevant legal or ethical standards change.
-- When organizational priorities evolve.
+- When organisational priorities evolve.
 
 ---
 

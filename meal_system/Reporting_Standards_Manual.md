@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes reporting as a critical accountability and management function.
+The Jopetnah Foundation (TJF) recognises reporting as a critical accountability and management function.
 
 Effective reporting enables TJF to communicate achievements, demonstrate impact, identify challenges, support decision-making and maintain trust with communities, partners, donors and stakeholders.
 
-This Reporting Standards Manual establishes TJF’s requirements for preparing, reviewing, approving and sharing programme and organizational reports.
+This Reporting Standards Manual establishes TJF’s requirements for preparing, reviewing, approving and sharing programme and organisational reports.
 
 ---
 
@@ -32,7 +32,7 @@ This Reporting Standards Manual establishes TJF’s requirements for preparing, 
 
 This Manual aims to:
 
-- Standardize TJF reporting practices.
+- Standardise TJF reporting practices.
 - Improve reporting quality.
 - Strengthen transparency and accountability.
 - Support evidence-based decision-making.
@@ -50,7 +50,7 @@ This Manual applies to:
 - Evaluation reports.
 - Donor reports.
 - Partnership reports.
-- Annual organizational reports.
+- Annual organisational reports.
 
 It applies to:
 
@@ -156,7 +156,7 @@ Contents:
 
 - Activities completed.
 - Indicator progress.
-- Resource utilization.
+- Resource utilisation.
 - Challenges.
 - Next steps.
 
@@ -186,7 +186,7 @@ To communicate TJF’s yearly achievements.
 
 Contents:
 
-- Organizational highlights.
+- Organisational highlights.
 - Programme results.
 - Impact stories.
 - Partnerships.
@@ -384,7 +384,7 @@ TJF may use:
 - Digital dashboards.
 - Management information systems.
 - Online reporting platforms.
-- Data visualization tools.
+- Data visualisation tools.
 
 Digital systems must ensure:
 

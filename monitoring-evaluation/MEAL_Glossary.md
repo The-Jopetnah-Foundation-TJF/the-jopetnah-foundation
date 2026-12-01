@@ -20,7 +20,7 @@ related_documents:
 
 ## Introduction
 
-This Glossary provides standardized definitions for key Monitoring, Evaluation, Accountability and Learning (MEAL) terminology used throughout The Jopetnah Foundation (TJF).
+This Glossary provides standardised definitions for key Monitoring, Evaluation, Accountability and Learning (MEAL) terminology used throughout The Jopetnah Foundation (TJF).
 
 Its purpose is to promote consistent understanding among staff, partners, consultants, donors and stakeholders.
 
@@ -30,7 +30,7 @@ Its purpose is to promote consistent understanding among staff, partners, consul
 
 ## Accountability
 
-The responsibility of an organization to explain, justify and take responsibility for its actions, decisions and results while remaining responsive to stakeholders.
+The responsibility of an organisation to explain, justify and take responsibility for its actions, decisions and results while remaining responsive to stakeholders.
 
 ---
 
@@ -64,7 +64,7 @@ A baseline provides a reference point for measuring change over time.
 
 An individual, household, community or group that receives or benefits from a programme, service or intervention.
 
-The Foundation recognizes beneficiaries as active partners in development.
+The Foundation recognises beneficiaries as active partners in development.
 
 ---
 
@@ -72,7 +72,7 @@ The Foundation recognizes beneficiaries as active partners in development.
 
 ## Contribution
 
-The role an organization, programme or partnership plays in creating observed changes, recognizing that multiple factors may influence outcomes.
+The role an organisation, programme or partnership plays in creating observed changes, recognising that multiple factors may influence outcomes.
 
 ---
 
@@ -182,7 +182,7 @@ The process of gaining knowledge from experience, evidence and reflection in ord
 
 ## Lessons Learned
 
-Knowledge gained from implementation experience that can improve future programmes or organizational practices.
+Knowledge gained from implementation experience that can improve future programmes or organisational practices.
 
 ---
 
@@ -267,7 +267,7 @@ Results may include:
 
 ## Results Framework
 
-A structured system linking organizational goals, outcomes, outputs, indicators and assumptions.
+A structured system linking organisational goals, outcomes, outputs, indicators and assumptions.
 
 ---
 
@@ -293,7 +293,7 @@ The likelihood that positive programme results continue after external support e
 
 ## Stakeholder
 
-Any individual, group, institution or organization that influences or is affected by the Foundation's activities.
+Any individual, group, institution or organisation that influences or is affected by the Foundation's activities.
 
 ---
 
@@ -333,7 +333,7 @@ A structured reflection process conducted after an activity to identify successe
 
 ## Assumption
 
-A condition believed necessary for programme success but outside the direct control of the organization.
+A condition believed necessary for programme success but outside the direct control of the organisation.
 
 ---
 
@@ -357,7 +357,7 @@ A measurable indicator used to assess progress toward strategic or operational o
 
 ## Management Response
 
-A documented response explaining how an organization will address recommendations from evaluations, audits or reviews.
+A documented response explaining how an organisation will address recommendations from evaluations, audits or reviews.
 
 ---
 
@@ -377,7 +377,7 @@ A structured discussion where teams analyse experiences, evidence and lessons to
 
 This Glossary should be updated periodically to reflect:
 
-- New organizational practices.
+- New organisational practices.
 - Donor requirements.
 - Emerging development terminology.
 - Changes in programme approaches.

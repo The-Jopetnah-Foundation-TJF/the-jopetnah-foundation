@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes donors as strategic partners in advancing sustainable development and creating measurable impact.
+The Jopetnah Foundation (TJF) recognises donors as strategic partners in advancing sustainable development and creating measurable impact.
 
 Effective donor relationships require transparency, responsible stewardship, timely communication and credible evidence of results.
 
@@ -48,7 +48,7 @@ This Framework applies to relationships with:
 - Government funding agencies.
 - Foundations.
 - Corporate sponsors.
-- Philanthropic organizations.
+- Philanthropic organisations.
 - Development partners.
 - Individual major donors.
 
@@ -61,7 +61,7 @@ This Framework applies to relationships with:
 TJF provides accurate information regarding:
 
 - Programme performance.
-- Financial utilization.
+- Financial utilisation.
 - Challenges.
 - Lessons learned.
 
@@ -399,7 +399,7 @@ TJF seeks to build diversified funding relationships through:
 
 # Review
 
-This Framework shall be reviewed every two years or when significant changes occur in funding strategies or organizational priorities.
+This Framework shall be reviewed every two years or when significant changes occur in funding strategies or organisational priorities.
 
 ---
 

@@ -36,7 +36,7 @@ This Framework aims to:
 - Strengthen evidence-based programme management.
 - Measure programme performance and impact.
 - Promote accountability to communities and partners.
-- Support organizational learning.
+- Support organisational learning.
 - Improve decision-making.
 
 ---
@@ -84,7 +84,7 @@ The responsibility to communicate, listen and respond to stakeholders, especiall
 
 ## Learning
 
-The process of using evidence and experience to improve programmes and organizational performance.
+The process of using evidence and experience to improve programmes and organisational performance.
 
 ---
 
@@ -221,7 +221,7 @@ Measuring progress against targets.
 
 ## Financial Monitoring
 
-Reviewing resource utilization.
+Reviewing resource utilisation.
 
 ---
 
@@ -418,7 +418,7 @@ TJF shall strengthen staff capacity through:
 This Framework shall be reviewed:
 
 - Every three years.
-- Following major organizational changes.
+- Following major organisational changes.
 - Based on lessons learned.
 
 ---

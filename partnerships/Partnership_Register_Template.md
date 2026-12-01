@@ -19,7 +19,7 @@ related_documents:
 
 ## Purpose
 
-This Partnership Register provides a centralized record of all partnerships entered into by The Jopetnah Foundation (TJF).
+This Partnership Register provides a centralised record of all partnerships entered into by The Jopetnah Foundation (TJF).
 
 The register supports:
 
@@ -48,7 +48,7 @@ The register should be maintained by the Partnerships & External Relations Depar
 
 # Master Partnership Register
 
-| Partnership ID | Partner Organization | Partnership Type | Country / Region | Agreement Type | Start Date | End Date | TJF Focal Person | Partner Focal Person | Status | Risk Rating | Last Review | Next Review | Renewal Due | Overall Performance |
+| Partnership ID | Partner Organisation | Partnership Type | Country / Region | Agreement Type | Start Date | End Date | TJF Focal Person | Partner Focal Person | Status | Risk Rating | Last Review | Next Review | Renewal Due | Overall Performance |
 |----------------|----------------------|------------------|------------------|----------------|------------|----------|------------------|----------------------|--------|-------------|-------------|-------------|-------------|--------------------|
 | | | Strategic / Programme / Donor / Government / Corporate / Academic | | MoU / Grant / Contract / Cooperation Agreement | | | | | Active / Pending / Closed | Low / Medium / High | | | | Excellent / Good / Satisfactory / Needs Improvement |
 
@@ -216,7 +216,7 @@ Attach or reference the following documents:
 
 # Quarterly Management Review
 
-Summarize:
+Summarise:
 
 - New partnerships established.
 - Partnerships renewed.
@@ -235,7 +235,7 @@ Assess:
 - Portfolio growth.
 - Geographic distribution.
 - Sector representation.
-- Resource mobilization outcomes.
+- Resource mobilisation outcomes.
 - Strategic value.
 - Partner satisfaction.
 - Lessons learned.

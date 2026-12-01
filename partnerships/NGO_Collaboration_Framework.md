@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that collaboration among civil society organizations is essential for addressing complex social, economic and environmental challenges.
+The Jopetnah Foundation (TJF) recognises that collaboration among civil society organisations is essential for addressing complex social, economic and environmental challenges.
 
-Partnerships with local NGOs, international NGOs, community-based organizations and humanitarian actors enable organizations to combine expertise, share resources, strengthen coordination and deliver greater impact.
+Partnerships with local NGOs, international NGOs, community-based organisations and humanitarian actors enable organisations to combine expertise, share resources, strengthen coordination and deliver greater impact.
 
-This NGO Collaboration Framework establishes TJF’s principles, processes and standards for developing, managing and sustaining effective partnerships with civil society organizations.
+This NGO Collaboration Framework establishes TJF’s principles, processes and standards for developing, managing and sustaining effective partnerships with civil society organisations.
 
 ---
 
@@ -32,7 +32,7 @@ This NGO Collaboration Framework establishes TJF’s principles, processes and s
 
 This Framework aims to:
 
-- Guide TJF collaboration with NGOs and civil society organizations.
+- Guide TJF collaboration with NGOs and civil society organisations.
 - Strengthen collective development impact.
 - Promote knowledge sharing.
 - Improve programme coordination.
@@ -46,9 +46,9 @@ This Framework applies to collaboration with:
 
 - Local NGOs.
 - International NGOs.
-- Community-based organizations.
-- Faith-based organizations.
-- Humanitarian organizations.
+- Community-based organisations.
+- Faith-based organisations.
+- Humanitarian organisations.
 - Civil society networks.
 
 It applies to:
@@ -86,13 +86,13 @@ All partners should be valued as contributors.
 
 ## Accountability
 
-Partners should fulfill agreed responsibilities.
+Partners should fulfil agreed responsibilities.
 
 ---
 
-## Community-Centered Action
+## Community-Centred Action
 
-Collaboration should prioritize community needs and participation.
+Collaboration should prioritise community needs and participation.
 
 ---
 
@@ -159,7 +159,7 @@ Collaboration involving:
 
 ## Consortium Partnerships
 
-Multiple organizations working together toward shared objectives.
+Multiple organisations working together toward shared objectives.
 
 ---
 
@@ -268,7 +268,7 @@ Potential partners should demonstrate:
 
 TJF shall assess:
 
-## Organizational Capacity
+## Organisational Capacity
 
 Including:
 
@@ -310,7 +310,7 @@ Including:
 
 # 10. Collaboration Agreements
 
-NGO partnerships may be formalized through:
+NGO partnerships may be formalised through:
 
 - Memoranda of Understanding.
 - Partnership agreements.
@@ -342,7 +342,7 @@ TJF shall promote:
 
 # 12. Programme Quality Standards
 
-Collaborating organizations should ensure:
+Collaborating organisations should ensure:
 
 - Quality service delivery.
 - Ethical implementation.
@@ -397,7 +397,7 @@ Mitigation:
 
 ## Reputation Risks
 
-Association with unsuitable organizations.
+Association with unsuitable organisations.
 
 Mitigation:
 
@@ -474,10 +474,10 @@ Reviews should assess:
 
 # Conclusion
 
-Collaboration among NGOs strengthens collective action and enables organizations to achieve greater development outcomes.
+Collaboration among NGOs strengthens collective action and enables organisations to achieve greater development outcomes.
 
 Through ethical, coordinated and strategic partnerships, The Jopetnah Foundation contributes to stronger civil society networks and sustainable community transformation.
 
 ---
 
-> **When organizations unite around shared purpose, collective impact becomes greater than individual action.**
+> **When organisations unite around shared purpose, collective impact becomes greater than individual action.**

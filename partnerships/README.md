@@ -19,11 +19,11 @@ related_documents:
 
 ## Introduction
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development requires collaboration, shared responsibility and collective action.
+The Jopetnah Foundation (TJF) recognises that sustainable development requires collaboration, shared responsibility and collective action.
 
-No single organization can address complex social, economic and environmental challenges alone.
+No single organisation can address complex social, economic and environmental challenges alone.
 
-Through strategic partnerships, TJF works with governments, communities, civil society organizations, private sector actors, academic institutions, donors and international development partners to expand impact and strengthen sustainability.
+Through strategic partnerships, TJF works with governments, communities, civil society organisations, private sector actors, academic institutions, donors and international development partners to expand impact and strengthen sustainability.
 
 This folder contains the Foundation's partnership management frameworks, procedures and tools.
 
@@ -56,7 +56,7 @@ Partners should have aligned objectives and complementary strengths.
 
 ## Mutual Value
 
-Successful partnerships create benefits for all participating organizations and communities.
+Successful partnerships create benefits for all participating organisations and communities.
 
 ---
 
@@ -99,13 +99,13 @@ Purpose:
 
 ---
 
-## Non-Governmental Organizations
+## Non-Governmental Organisations
 
 Examples:
 
 - Local NGOs.
 - International NGOs.
-- Community-based organizations.
+- Community-based organisations.
 
 Purpose:
 
@@ -157,7 +157,7 @@ Purpose:
 
 ---
 
-## Community Organizations
+## Community Organisations
 
 Purpose:
 
@@ -268,7 +268,7 @@ Responsible for:
 
 - Approving strategic partnerships.
 - Representing TJF at senior partnership levels.
-- Ensuring alignment with organizational strategy.
+- Ensuring alignment with organisational strategy.
 
 ---
 
@@ -317,7 +317,7 @@ Partnerships should be assessed based on:
 - Quality of collaboration.
 - Communication effectiveness.
 - Compliance with agreements.
-- Resource utilization.
+- Resource utilisation.
 - Sustainability potential.
 
 ---

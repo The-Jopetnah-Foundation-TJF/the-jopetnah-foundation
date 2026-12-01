@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes partnerships as a fundamental driver of sustainable development and institutional growth.
+The Jopetnah Foundation (TJF) recognises partnerships as a fundamental driver of sustainable development and institutional growth.
 
 This Partnership Strategy establishes the Foundation's approach to identifying, developing, managing and sustaining strategic relationships that advance TJF's mission of creating meaningful and lasting impact.
 
-The Strategy provides a framework for collaboration with governments, development partners, communities, private sector organizations, academic institutions and other stakeholders.
+The Strategy provides a framework for collaboration with governments, development partners, communities, private sector organisations, academic institutions and other stakeholders.
 
 ---
 
@@ -61,22 +61,22 @@ The Foundation's partnership objectives are to:
 
 ## 4.1 Expand Impact
 
-Work with complementary organizations to reach more communities and increase programme effectiveness.
+Work with complementary organisations to reach more communities and increase programme effectiveness.
 
 ---
 
 ## 4.2 Strengthen Technical Capacity
 
-Collaborate with organizations that provide:
+Collaborate with organisations that provide:
 
 - Technical expertise.
 - Research capacity.
 - Innovation.
-- Specialized knowledge.
+- Specialised knowledge.
 
 ---
 
-## 4.3 Mobilize Resources
+## 4.3 Mobilise Resources
 
 Develop relationships that support:
 
@@ -120,7 +120,7 @@ Partnerships should create value for:
 
 - Communities.
 - TJF.
-- Partner organizations.
+- Partner organisations.
 - Wider stakeholders.
 
 ---
@@ -156,7 +156,7 @@ Partnerships should aim to create lasting value beyond individual projects.
 
 # 6. Priority Partnership Areas
 
-TJF prioritizes partnerships aligned with its strategic sectors.
+TJF prioritises partnerships aligned with its strategic sectors.
 
 ## Education and Skills Development
 
@@ -165,7 +165,7 @@ Potential partners:
 - Schools.
 - Universities.
 - Training institutions.
-- Education-focused organizations.
+- Education-focused organisations.
 
 Objectives:
 
@@ -180,7 +180,7 @@ Objectives:
 Potential partners:
 
 - Healthcare institutions.
-- Public health organizations.
+- Public health organisations.
 - Research institutions.
 
 Objectives:
@@ -197,7 +197,7 @@ Potential partners:
 
 - Financial institutions.
 - Businesses.
-- Entrepreneurship organizations.
+- Entrepreneurship organisations.
 
 Objectives:
 
@@ -211,7 +211,7 @@ Objectives:
 
 Potential partners:
 
-- Conservation organizations.
+- Conservation organisations.
 - Environmental agencies.
 - Research institutions.
 
@@ -228,20 +228,20 @@ Objectives:
 Potential partners:
 
 - Governments.
-- Professional organizations.
+- Professional organisations.
 - Capacity-building institutions.
 
 Objectives:
 
 - Strengthen governance.
 - Improve systems.
-- Enhance organizational capacity.
+- Enhance organisational capacity.
 
 ---
 
 # 7. Partnership Categories
 
-TJF recognizes several partnership models.
+TJF recognises several partnership models.
 
 ## Strategic Partnerships
 
@@ -262,7 +262,7 @@ Collaboration focused on specific projects or interventions.
 
 ## Technical Partnerships
 
-Relationships providing specialized expertise.
+Relationships providing specialised expertise.
 
 ---
 
@@ -411,7 +411,7 @@ The Foundation will use partnership experiences to improve future collaboration 
 
 # 14. Review and Updating
 
-This Strategy shall be reviewed every three years or when significant organizational changes occur.
+This Strategy shall be reviewed every three years or when significant organisational changes occur.
 
 ---
 
@@ -419,8 +419,8 @@ This Strategy shall be reviewed every three years or when significant organizati
 
 Strategic partnerships are essential to The Jopetnah Foundation's ability to create sustainable impact.
 
-By building relationships based on trust, shared purpose, accountability and complementary strengths, TJF seeks to collaborate with organizations that share its commitment to improving lives and strengthening communities.
+By building relationships based on trust, shared purpose, accountability and complementary strengths, TJF seeks to collaborate with organisations that share its commitment to improving lives and strengthening communities.
 
 ---
 
-> **The greatest impact is achieved when organizations unite their strengths around a shared vision for positive change.**
+> **The greatest impact is achieved when organisations unite their strengths around a shared vision for positive change.**

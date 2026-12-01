@@ -4,7 +4,7 @@ document_number: TJF-FUND-009
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that individuals play a significant role in advancing sustainable community development.
+The Jopetnah Foundation (TJF) recognises that individuals play a significant role in advancing sustainable community development.
 
 The Individual Giving Strategy establishes TJF's approach for building a community of supporters who contribute financial resources, time, expertise and advocacy toward the Foundation's mission.
 
@@ -210,7 +210,7 @@ Benefits:
 
 Programme elements:
 
-- Easy enrollment.
+- Easy enrolment.
 - Automated contributions.
 - Regular impact updates.
 
@@ -311,7 +311,7 @@ Invite supporters to:
 
 ## Appreciation
 
-Recognize:
+Recognise:
 
 - Contributions.
 - Commitment.

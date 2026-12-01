@@ -18,11 +18,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that the quality of its partnerships directly influences programme effectiveness, organizational reputation and long-term sustainability.
+The Jopetnah Foundation (TJF) recognises that the quality of its partnerships directly influences programme effectiveness, organisational reputation and long-term sustainability.
 
-This Partner Selection Framework establishes a structured approach for identifying, assessing and approving organizations that seek to collaborate with TJF.
+This Partner Selection Framework establishes a structured approach for identifying, assessing and approving organisations that seek to collaborate with TJF.
 
-The Framework ensures that partnerships are formed with organizations that demonstrate alignment with TJF values, adequate capacity, ethical standards and the ability to contribute positively toward shared objectives.
+The Framework ensures that partnerships are formed with organisations that demonstrate alignment with TJF values, adequate capacity, ethical standards and the ability to contribute positively toward shared objectives.
 
 ---
 
@@ -48,7 +48,7 @@ This Framework applies to:
 - Technical partners.
 - Funding partners.
 - Research partners.
-- Community-based organizations.
+- Community-based organisations.
 - Service delivery partners.
 
 ---
@@ -118,12 +118,12 @@ A potential partner should normally demonstrate:
 Evidence of:
 
 - Registration or incorporation.
-- Valid operating authorization.
+- Valid operating authorisation.
 - Compliance with applicable laws.
 
 ---
 
-## Organizational Capacity
+## Organisational Capacity
 
 Assessment areas:
 
@@ -172,7 +172,7 @@ TJF may classify partners as:
 
 ## Strategic Partner
 
-Long-term relationship supporting major organizational objectives.
+Long-term relationship supporting major organisational objectives.
 
 ---
 
@@ -184,7 +184,7 @@ Responsible for delivering agreed programme activities.
 
 ## Technical Partner
 
-Provides specialized expertise or services.
+Provides specialised expertise or services.
 
 ---
 
@@ -266,7 +266,7 @@ Partners should normally achieve a minimum acceptable threshold before approval.
 
 # 9. Exclusion Criteria
 
-TJF should not enter partnerships with organizations that:
+TJF should not enter partnerships with organisations that:
 
 - Engage in illegal activities.
 - Have serious unresolved fraud allegations.
@@ -352,7 +352,7 @@ Partner selection decisions should be periodically reviewed to assess:
 
 Effective partnerships begin with careful selection.
 
-Through a transparent and evidence-based selection process, The Jopetnah Foundation ensures that collaborations are built with organizations capable of contributing to sustainable impact while maintaining high standards of integrity and accountability.
+Through a transparent and evidence-based selection process, The Jopetnah Foundation ensures that collaborations are built with organisations capable of contributing to sustainable impact while maintaining high standards of integrity and accountability.
 
 ---
 

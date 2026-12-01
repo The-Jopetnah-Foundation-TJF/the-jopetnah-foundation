@@ -23,7 +23,7 @@ The Jopetnah Foundation (TJF) is committed to establishing partnerships that are
 
 This Partner Due Diligence Process provides a structured approach for verifying potential partners before formal collaboration.
 
-Due diligence enables TJF to assess partner suitability, identify risks, confirm organizational capacity and establish appropriate safeguards before entering partnership agreements.
+Due diligence enables TJF to assess partner suitability, identify risks, confirm organisational capacity and establish appropriate safeguards before entering partnership agreements.
 
 ---
 
@@ -35,7 +35,7 @@ The purpose of this Process is to:
 - Protect TJF's reputation.
 - Reduce partnership risks.
 - Confirm legal compliance.
-- Assess organizational capacity.
+- Assess organisational capacity.
 - Strengthen accountability.
 - Support informed partnership decisions.
 
@@ -50,7 +50,7 @@ This Process applies to:
 - Funding partners.
 - Technical partners.
 - Research institutions.
-- Community organizations.
+- Community organisations.
 - Service providers.
 
 The level of due diligence should be proportionate to the size, nature and risk level of the partnership.
@@ -80,7 +80,7 @@ Assessments should be based on evidence rather than assumptions or personal rela
 
 ## Confidentiality
 
-Information collected during due diligence should be protected and used only for legitimate organizational purposes.
+Information collected during due diligence should be protected and used only for legitimate organisational purposes.
 
 ---
 
@@ -135,7 +135,7 @@ Including:
 
 - Registration certificate.
 - Operating licenses.
-- Organizational constitution or governing documents.
+- Organisational constitution or governing documents.
 - Tax compliance documentation where applicable.
 
 ---
@@ -146,7 +146,7 @@ Including:
 
 - Board or leadership structure.
 - Management arrangements.
-- Organizational policies.
+- Organisational policies.
 - Decision-making processes.
 
 ---
@@ -191,7 +191,7 @@ Including:
 
 Assessment questions:
 
-- Is the organization legally registered?
+- Is the organisation legally registered?
 - Does it have authority to operate?
 - Are required permits available?
 - Are there regulatory concerns?
@@ -202,7 +202,7 @@ Assessment questions:
 
 Assessment questions:
 
-- Does the organization have effective leadership?
+- Does the organisation have effective leadership?
 - Are roles and responsibilities clear?
 - Are governance systems functional?
 
@@ -233,7 +233,7 @@ Assessment questions:
 
 Assessment questions:
 
-- Does the organization have a positive reputation?
+- Does the organisation have a positive reputation?
 - Are there public concerns?
 - Has it previously managed partnerships successfully?
 
@@ -386,7 +386,7 @@ TJF should monitor:
 - Partner performance.
 - Compliance.
 - Emerging risks.
-- Significant organizational changes.
+- Significant organisational changes.
 
 Reassessment may be required when circumstances change.
 

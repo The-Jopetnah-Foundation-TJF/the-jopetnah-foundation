@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that communities are not merely recipients of support but active partners in creating sustainable development solutions.
+The Jopetnah Foundation (TJF) recognises that communities are not merely recipients of support but active partners in creating sustainable development solutions.
 
 Accountability to Communities means ensuring that people affected by TJF programmes have access to information, opportunities to participate, channels to provide feedback and mechanisms to raise concerns safely.
 
-This Framework establishes TJF’s commitment to transparent, inclusive and community-centered programme delivery.
+This Framework establishes TJF’s commitment to transparent, inclusive and community-centred programme delivery.
 
 ---
 
@@ -323,7 +323,7 @@ During emergency responses, TJF shall ensure:
 
 Responsible for:
 
-- Organizational accountability commitment.
+- Organisational accountability commitment.
 - Strategic oversight.
 
 ---

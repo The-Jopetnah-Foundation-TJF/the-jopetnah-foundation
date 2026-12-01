@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that communities and programme participants are essential partners in development.
+The Jopetnah Foundation (TJF) recognises that communities and programme participants are essential partners in development.
 
 This Beneficiary Feedback Framework establishes mechanisms through which individuals, communities and stakeholders can provide opinions, suggestions, concerns and recommendations regarding Foundation programmes and services.
 
-The Framework ensures that community voices contribute to programme improvement, accountability and organizational learning.
+The Framework ensures that community voices contribute to programme improvement, accountability and organisational learning.
 
 ---
 
@@ -77,7 +77,7 @@ Feedback mechanisms should be accessible to different groups, including:
 
 ## Confidentiality
 
-Feedback information should be handled responsibly and shared only with authorized personnel.
+Feedback information should be handled responsibly and shared only with authorised personnel.
 
 ---
 
@@ -238,7 +238,7 @@ Responsible for:
 
 Responsible for:
 
-- Ensuring feedback informs organizational decisions.
+- Ensuring feedback informs organisational decisions.
 - Supporting accountability culture.
 
 ---
@@ -339,7 +339,7 @@ Feedback should contribute to:
 - Better programme design.
 - Improved service delivery.
 - Stronger community relationships.
-- Organizational learning.
+- Organisational learning.
 
 Feedback is considered a valuable source of evidence for decision-making.
 
@@ -347,7 +347,7 @@ Feedback is considered a valuable source of evidence for decision-making.
 
 # Review
 
-This Framework shall be reviewed every two years or sooner if organizational needs, stakeholder expectations or regulatory requirements change.
+This Framework shall be reviewed every two years or sooner if organisational needs, stakeholder expectations or regulatory requirements change.
 
 ---
 

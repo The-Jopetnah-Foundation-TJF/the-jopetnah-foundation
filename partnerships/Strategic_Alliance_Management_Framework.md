@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that successful partnerships require more than establishing agreements; they require active relationship management, shared accountability, continuous communication and strategic alignment.
+The Jopetnah Foundation (TJF) recognises that successful partnerships require more than establishing agreements; they require active relationship management, shared accountability, continuous communication and strategic alignment.
 
 Strategic alliances allow TJF to combine expertise, resources, networks and innovation capabilities with trusted partners to create greater and more sustainable impact.
 

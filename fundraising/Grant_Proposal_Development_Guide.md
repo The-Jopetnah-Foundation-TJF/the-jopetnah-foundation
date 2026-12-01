@@ -4,7 +4,7 @@ document_number: TJF-FUND-004
 version: 1.0
 status: Approved
 classification: Internal Use
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) develops grant proposals to communicate programme needs, demonstrate organizational capability and secure resources from strategic funding partners.
+The Jopetnah Foundation (TJF) develops grant proposals to communicate programme needs, demonstrate organisational capability and secure resources from strategic funding partners.
 
 This Guide establishes the standard process for preparing high-quality, donor-aligned proposals that clearly demonstrate:
 
@@ -35,7 +35,7 @@ This Guide establishes the standard process for preparing high-quality, donor-al
 
 This Guide aims to:
 
-- Standardize TJF proposal development.
+- Standardise TJF proposal development.
 - Improve proposal quality.
 - Increase funding success rates.
 - Ensure donor alignment.
@@ -135,7 +135,7 @@ Submission
 Include:
 
 - Project title.
-- Organization name.
+- Organisation name.
 - Contact details.
 - Submission date.
 - Funding request.
@@ -154,7 +154,7 @@ A concise overview covering:
 
 ---
 
-# 5.3 Organizational Profile
+# 5.3 Organisational Profile
 
 Describe:
 

@@ -21,7 +21,7 @@ related_documents:
 
 The Jopetnah Foundation (TJF) uses indicators to measure progress, assess performance and demonstrate impact across its programmes.
 
-A standardized indicator system ensures consistency, reliability and comparability of information across different sectors, projects and geographical locations.
+A standardised indicator system ensures consistency, reliability and comparability of information across different sectors, projects and geographical locations.
 
 This Indicator Reference Guide provides TJF teams and partners with a common framework for defining, measuring and reporting programme indicators.
 
@@ -31,11 +31,11 @@ This Indicator Reference Guide provides TJF teams and partners with a common fra
 
 This Guide aims to:
 
-- Standardize programme indicators.
+- Standardise programme indicators.
 - Improve data quality.
 - Support evidence-based decision-making.
 - Strengthen reporting consistency.
-- Enable organizational learning.
+- Enable organisational learning.
 
 ---
 
@@ -378,7 +378,7 @@ Indicators should be reviewed when:
 
 A strong indicator system enables TJF to measure progress, demonstrate results and continuously improve programme effectiveness.
 
-Through standardized indicators, The Jopetnah Foundation strengthens transparency, accountability and evidence-based development.
+Through standardised indicators, The Jopetnah Foundation strengthens transparency, accountability and evidence-based development.
 
 ---
 

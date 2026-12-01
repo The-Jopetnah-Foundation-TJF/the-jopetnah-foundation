@@ -4,7 +4,7 @@ document_number: TJF-FUND-002
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Every 3 Years
@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) is committed to building a sustainable resource base that enables the organization to expand its programmes, strengthen communities and create measurable long-term impact.
+The Jopetnah Foundation (TJF) is committed to building a sustainable resource base that enables the organisation to expand its programmes, strengthen communities and create measurable long-term impact.
 
 This Fundraising Strategy provides a structured approach for identifying, securing, managing and diversifying financial and non-financial resources.
 
-The Strategy recognizes fundraising as a strategic organizational function requiring:
+The Strategy recognises fundraising as a strategic organisational function requiring:
 
 - Strong relationships.
 - Clear communication.
@@ -42,7 +42,7 @@ The purpose of this Strategy is to:
 - Strengthen donor engagement.
 - Diversify funding sources.
 - Improve fundraising effectiveness.
-- Support organizational sustainability.
+- Support organisational sustainability.
 
 ---
 
@@ -50,13 +50,13 @@ The purpose of this Strategy is to:
 
 ## Vision Statement
 
-To establish TJF as a trusted and sustainable development organization supported by a diverse network of strategic partners, donors and impact investors.
+To establish TJF as a trusted and sustainable development organisation supported by a diverse network of strategic partners, donors and impact investors.
 
 ---
 
 # 3. Fundraising Mission
 
-To mobilize ethical, sustainable and strategic resources that enable TJF to deliver programmes that improve lives and strengthen communities.
+To mobilise ethical, sustainable and strategic resources that enable TJF to deliver programmes that improve lives and strengthen communities.
 
 ---
 
@@ -158,7 +158,7 @@ Funding priorities:
 - Governance.
 - Research.
 - Innovation.
-- Organizational capacity.
+- Organisational capacity.
 
 ---
 
@@ -171,7 +171,7 @@ TJF will engage:
 Examples:
 
 - Development agencies.
-- Multilateral organizations.
+- Multilateral organisations.
 - International foundations.
 
 ---
@@ -212,7 +212,7 @@ Including:
 
 - Universities.
 - Think tanks.
-- Innovation organizations.
+- Innovation organisations.
 
 ---
 
@@ -312,7 +312,7 @@ Responsibilities:
 
 - Approve fundraising direction.
 - Support strategic relationships.
-- Promote organizational credibility.
+- Promote organisational credibility.
 
 ---
 
@@ -326,7 +326,7 @@ Responsibilities:
 
 ---
 
-## Resource Mobilization Department
+## Resource Mobilisation Department
 
 Responsibilities:
 
@@ -369,7 +369,7 @@ TJF fundraising shall:
 
 TJF shall not accept resources that:
 
-- Conflict with organizational values.
+- Conflict with organisational values.
 - Create unacceptable risks.
 - Compromise independence.
 
@@ -381,7 +381,7 @@ TJF will monitor:
 
 | Indicator | Measurement |
 |---|---|
-| Funds Mobilized | Annual value |
+| Funds Mobilised | Annual value |
 | Donor Growth | Number of new donors |
 | Donor Retention | Percentage retained |
 | Proposal Success Rate | Approved proposals |
@@ -420,7 +420,7 @@ Each year TJF should develop:
 
 This Strategy shall be reviewed every three years or when significant changes occur in:
 
-- Organizational priorities.
+- Organisational priorities.
 - Funding environment.
 - Strategic direction.
 
@@ -430,7 +430,7 @@ This Strategy shall be reviewed every three years or when significant changes oc
 
 Fundraising is not only about obtaining resources; it is about building partnerships that enable sustainable transformation.
 
-Through strategic resource mobilization, transparent stewardship and meaningful collaboration, The Jopetnah Foundation will strengthen its ability to create lasting impact.
+Through strategic resource mobilisation, transparent stewardship and meaningful collaboration, The Jopetnah Foundation will strengthen its ability to create lasting impact.
 
 ---
 

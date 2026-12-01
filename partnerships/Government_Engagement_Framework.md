@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that constructive engagement with government institutions is essential for achieving sustainable development outcomes. Government partnerships enable policy dialogue, coordinated programme implementation, regulatory compliance and the scaling of successful initiatives.
+The Jopetnah Foundation (TJF) recognises that constructive engagement with government institutions is essential for achieving sustainable development outcomes. Government partnerships enable policy dialogue, coordinated programme implementation, regulatory compliance and the scaling of successful initiatives.
 
 This Framework establishes principles and procedures for engaging with national and local government institutions in a transparent, accountable and non-partisan manner while preserving TJF's independence and integrity.
 
@@ -105,7 +105,7 @@ TJF is politically neutral and does not:
 
 - Endorse political parties or candidates.
 - Participate in partisan campaigning.
-- Use organizational resources for political purposes.
+- Use organisational resources for political purposes.
 
 Engagement with government institutions shall be based on policy, development outcomes and the public interest rather than political affiliation.
 
@@ -113,13 +113,13 @@ Engagement with government institutions shall be based on policy, development ou
 
 # 7. Representation
 
-Only authorized personnel may represent TJF in official government engagements.
+Only authorised personnel may represent TJF in official government engagements.
 
 Representatives should:
 
 - Be adequately briefed.
 - Act within delegated authority.
-- Communicate approved organizational positions.
+- Communicate approved organisational positions.
 - Maintain professional conduct.
 
 Significant engagements should be documented.
@@ -149,7 +149,7 @@ Information shared with government institutions should be:
 - Lawfully disclosed.
 - Consistent with confidentiality obligations.
 
-Sensitive or personal information shall only be disclosed where authorized and in accordance with applicable law and TJF's Data Protection and Privacy Policy.
+Sensitive or personal information shall only be disclosed where authorised and in accordance with applicable law and TJF's Data Protection and Privacy Policy.
 
 ---
 
@@ -292,7 +292,7 @@ This Framework should be reviewed:
 - Every three years.
 - Following significant legislative or regulatory changes.
 - After major government partnership evaluations.
-- When organizational governance arrangements change.
+- When organisational governance arrangements change.
 
 ---
 

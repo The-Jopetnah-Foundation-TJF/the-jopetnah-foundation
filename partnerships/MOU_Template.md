@@ -22,7 +22,7 @@ related_documents:
 
 and
 
-**[Partner Organization Name]**
+**[Partner Organisation Name]**
 
 ---
 
@@ -30,11 +30,11 @@ and
 
 This Memorandum of Understanding (“MOU”) establishes a framework for collaboration between:
 
-**The Jopetnah Foundation (TJF)**, a development-focused organization committed to creating sustainable social and economic impact through community empowerment, partnerships and innovative solutions;
+**The Jopetnah Foundation (TJF)**, a development-focused organisation committed to creating sustainable social and economic impact through community empowerment, partnerships and innovative solutions;
 
 and
 
-**[Partner Organization Name]**, an organization engaged in **[describe organization mandate and activities]**.
+**[Partner Organisation Name]**, an organisation engaged in **[describe organisation mandate and activities]**.
 
 Together referred to as “the Parties.”
 
@@ -82,7 +82,7 @@ Including:
 
 ---
 
-## 3.4 Resource Mobilization
+## 3.4 Resource Mobilisation
 
 Where appropriate:
 
@@ -110,13 +110,13 @@ TJF shall:
 
 - Provide agreed technical support.
 - Coordinate assigned activities.
-- Mobilize relevant expertise.
+- Mobilise relevant expertise.
 - Monitor programme performance.
 - Provide agreed reports.
 
 ---
 
-## 4.2 Responsibilities of Partner Organization
+## 4.2 Responsibilities of Partner Organisation
 
 The Partner shall:
 
@@ -143,10 +143,10 @@ Responsibilities:
 
 Members:
 
-| Organization | Representative |
+| Organisation | Representative |
 |---|---|
 | TJF | [Name/Position] |
-| Partner Organization | [Name/Position] |
+| Partner Organisation | [Name/Position] |
 
 ---
 
@@ -237,7 +237,7 @@ The Parties shall comply with:
 
 - Applicable laws.
 - Regulatory requirements.
-- Organizational policies.
+- Organisational policies.
 - Ethical standards.
 
 ---
@@ -258,7 +258,7 @@ Any disagreement shall be addressed through:
 
 1. Good-faith discussion.
 2. Joint review.
-3. Negotiation between authorized representatives.
+3. Negotiation between authorised representatives.
 
 If unresolved, Parties may agree on appropriate mediation mechanisms.
 
@@ -283,7 +283,7 @@ unless extended or terminated according to this agreement.
 This MOU may be amended through:
 
 - Written agreement.
-- Approval by authorized representatives.
+- Approval by authorised representatives.
 
 ---
 
@@ -299,7 +299,7 @@ Termination shall not affect obligations already committed unless otherwise agre
 
 # 18. Non-Exclusivity
 
-This MOU does not prevent either Party from entering into similar agreements with other organizations.
+This MOU does not prevent either Party from entering into similar agreements with other organisations.
 
 ---
 
@@ -336,7 +336,7 @@ _________________________
 
 ---
 
-## [PARTNER ORGANIZATION NAME]
+## [PARTNER ORGANISATION NAME]
 
 Name:
 

@@ -18,11 +18,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that meaningful engagement with stakeholders is essential for achieving sustainable impact.
+The Jopetnah Foundation (TJF) recognises that meaningful engagement with stakeholders is essential for achieving sustainable impact.
 
 Stakeholders influence, contribute to, or are affected by TJF's programmes and operations. Effective engagement ensures that decisions are informed by diverse perspectives, strengthens accountability and builds trust.
 
-This Framework establishes TJF's approach to identifying, communicating with and involving stakeholders throughout the organization and its programmes.
+This Framework establishes TJF's approach to identifying, communicating with and involving stakeholders throughout the organisation and its programmes.
 
 ---
 
@@ -50,7 +50,7 @@ This Framework applies to engagement with:
 - Donors.
 - Development partners.
 - NGOs.
-- Private sector organizations.
+- Private sector organisations.
 - Academic institutions.
 - Employees.
 - Volunteers.
@@ -75,7 +75,7 @@ Stakeholders should receive accurate and timely information.
 
 ## Respect
 
-Engagement should recognize different cultures, perspectives and experiences.
+Engagement should recognise different cultures, perspectives and experiences.
 
 ---
 
@@ -118,7 +118,7 @@ Examples:
 
 ## Strategic Stakeholders
 
-Organizations influencing TJF's ability to achieve objectives.
+Organisations influencing TJF's ability to achieve objectives.
 
 Examples:
 
@@ -137,7 +137,7 @@ Examples:
 - Suppliers.
 - Contractors.
 - Volunteers.
-- Local organizations.
+- Local organisations.
 
 ---
 
@@ -305,7 +305,7 @@ Responsible for:
 
 # 12. Community Participation
 
-TJF recognizes communities as partners in development.
+TJF recognises communities as partners in development.
 
 Community participation may include:
 
@@ -370,7 +370,7 @@ TJF will strengthen stakeholder engagement through:
 
 # Review
 
-This Framework shall be reviewed every two years or earlier where organizational priorities or stakeholder needs change.
+This Framework shall be reviewed every two years or earlier where organisational priorities or stakeholder needs change.
 
 ---
 

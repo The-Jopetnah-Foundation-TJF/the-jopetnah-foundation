@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that reliable data is essential for effective programme planning, implementation, monitoring, evaluation and decision-making.
+The Jopetnah Foundation (TJF) recognises that reliable data is essential for effective programme planning, implementation, monitoring, evaluation and decision-making.
 
 Responsible data management ensures that information collected from communities, beneficiaries, partners and operations is accurate, secure, ethical and used appropriately.
 
-This Data Collection and Management Policy establishes TJF’s standards for collecting, processing, storing, protecting and utilizing data across all organizational activities.
+This Data Collection and Management Policy establishes TJF’s standards for collecting, processing, storing, protecting and utilising data across all organisational activities.
 
 ---
 
@@ -94,7 +94,7 @@ Personal information must be protected.
 
 ## Security
 
-Data must be protected from unauthorized access, loss or misuse.
+Data must be protected from unauthorised access, loss or misuse.
 
 ---
 
@@ -249,7 +249,7 @@ Ensuring information reflects reality.
 
 ## Consistency
 
-Applying standardized approaches.
+Applying standardised approaches.
 
 ---
 
@@ -265,12 +265,12 @@ Checking information through reviews and validation.
 
 ---
 
-# 9. Data Storage and Organization
+# 9. Data Storage and Organisation
 
 Data shall be stored through approved systems including:
 
 - Secure databases.
-- Authorized digital platforms.
+- Authorised digital platforms.
 - Protected physical records.
 
 Records should include:
@@ -300,9 +300,9 @@ Access shall be based on:
 
 - Job responsibilities.
 - Programme requirements.
-- Authorization levels.
+- Authorisation levels.
 
-Unauthorized access, sharing or modification is prohibited.
+Unauthorised access, sharing or modification is prohibited.
 
 ---
 
@@ -310,7 +310,7 @@ Unauthorized access, sharing or modification is prohibited.
 
 TJF shall protect individuals by:
 
-- Minimizing unnecessary data collection.
+- Minimising unnecessary data collection.
 - Limiting access.
 - Protecting identities.
 - Safeguarding sensitive information.
@@ -346,7 +346,7 @@ Data may be shared with:
 
 Sharing must ensure:
 
-- Appropriate authorization.
+- Appropriate authorisation.
 - Privacy protection.
 - Responsible use.
 
@@ -358,7 +358,7 @@ TJF shall maintain records according to:
 
 - Legal requirements.
 - Donor obligations.
-- Organizational needs.
+- Organisational needs.
 
 When data is no longer required, disposal should be secure.
 

@@ -4,7 +4,7 @@ document_number: TJF-PART-005
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships and Resource Mobilization Department
+document_owner: Partnerships and Resource Mobilisation Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Every Three Years
@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the private sector as a powerful driver of innovation, economic growth and sustainable development.
+The Jopetnah Foundation (TJF) recognises the private sector as a powerful driver of innovation, economic growth and sustainable development.
 
 Corporate partnerships enable TJF to combine social impact expertise with business resources, technology, networks and innovation capabilities to address community challenges and create measurable transformation.
 
@@ -36,7 +36,7 @@ This Strategy aims to:
 - Develop sustainable private-sector relationships.
 - Promote Corporate Social Responsibility (CSR) collaboration.
 - Encourage Environmental, Social and Governance (ESG) partnerships.
-- Mobilize resources for community impact.
+- Mobilise resources for community impact.
 
 ---
 
@@ -104,7 +104,7 @@ Collaboration should contribute to measurable development outcomes.
 
 TJF seeks to:
 
-- Mobilize corporate resources.
+- Mobilise corporate resources.
 - Support community development.
 - Encourage innovation.
 - Develop sustainable solutions.
@@ -489,7 +489,7 @@ Responsible for:
 |---|---|
 | Corporate partnerships established | Number |
 | CSR collaborations implemented | Number |
-| Corporate funding mobilized | Value |
+| Corporate funding mobilised | Value |
 | Employee engagement activities | Number |
 | Communities benefiting | Number |
 | Partnership satisfaction | Assessment |

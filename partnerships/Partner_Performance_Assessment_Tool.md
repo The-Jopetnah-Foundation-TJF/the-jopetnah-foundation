@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective partnerships require continuous assessment, learning and improvement.
+The Jopetnah Foundation (TJF) recognises that effective partnerships require continuous assessment, learning and improvement.
 
 This Partner Performance Assessment Tool provides a structured approach for reviewing partner performance, identifying improvement opportunities and strengthening long-term collaboration.
 

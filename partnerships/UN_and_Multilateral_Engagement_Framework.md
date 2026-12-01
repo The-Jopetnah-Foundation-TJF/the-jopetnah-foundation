@@ -20,11 +20,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes the importance of multilateral cooperation in addressing complex global challenges and advancing sustainable development.
+The Jopetnah Foundation (TJF) recognises the importance of multilateral cooperation in addressing complex global challenges and advancing sustainable development.
 
-Engagement with United Nations agencies, international financial institutions, regional organizations and global development platforms provides opportunities for knowledge exchange, technical cooperation, programme collaboration and increased impact.
+Engagement with United Nations agencies, international financial institutions, regional organisations and global development platforms provides opportunities for knowledge exchange, technical cooperation, programme collaboration and increased impact.
 
-This UN and Multilateral Engagement Framework establishes TJF’s approach to building professional relationships with multilateral institutions while maintaining organizational integrity, independence and accountability.
+This UN and Multilateral Engagement Framework establishes TJF’s approach to building professional relationships with multilateral institutions while maintaining organisational integrity, independence and accountability.
 
 ---
 
@@ -46,7 +46,7 @@ This Framework applies to engagement with:
 
 - United Nations agencies.
 - Multilateral development institutions.
-- Regional organizations.
+- Regional organisations.
 - International cooperation platforms.
 - Global development networks.
 
@@ -68,7 +68,7 @@ TJF’s multilateral engagement shall be guided by:
 
 ## Alignment with Global Development Goals
 
-TJF programmes should contribute toward internationally recognized development priorities.
+TJF programmes should contribute toward internationally recognised development priorities.
 
 ---
 
@@ -117,7 +117,7 @@ TJF seeks to:
 - Develop international partnerships.
 - Contribute research and evidence.
 - Expand programme opportunities.
-- Strengthen organizational capacity.
+- Strengthen organisational capacity.
 
 ---
 
@@ -140,7 +140,7 @@ Including agencies working in:
 
 ## International Financial Institutions
 
-Including organizations supporting:
+Including organisations supporting:
 
 - Development financing.
 - Infrastructure.
@@ -149,7 +149,7 @@ Including organizations supporting:
 
 ---
 
-## Regional Organizations
+## Regional Organisations
 
 Including:
 
@@ -269,7 +269,7 @@ Before engagement, TJF should demonstrate:
 
 # 10. Partnership Documentation
 
-Multilateral partnerships may be formalized through:
+Multilateral partnerships may be formalised through:
 
 - Memoranda of Understanding.
 - Cooperation agreements.
@@ -326,7 +326,7 @@ TJF may contribute through:
 TJF representatives participating in international forums shall:
 
 - Represent TJF professionally.
-- Follow organizational values.
+- Follow organisational values.
 - Communicate approved positions.
 - Maintain accurate information.
 

@@ -91,7 +91,7 @@ Impact claims must be supported by reliable evidence.
 
 ---
 
-## Community-Centered Measurement
+## Community-Centred Measurement
 
 Communities contribute to defining meaningful change.
 
@@ -203,7 +203,7 @@ Including:
 Including:
 
 - Stronger community systems.
-- Improved organizational capacity.
+- Improved organisational capacity.
 - Better partnerships.
 
 ---
@@ -347,7 +347,7 @@ TJF may use:
 
 # 11. Attribution and Contribution
 
-TJF recognizes that development change often results from multiple factors.
+TJF recognises that development change often results from multiple factors.
 
 Impact assessments should consider:
 

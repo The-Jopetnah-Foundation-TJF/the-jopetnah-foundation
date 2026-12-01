@@ -23,7 +23,7 @@ The Results Framework translates The Jopetnah Foundation's Theory of Change into
 
 It provides a logical hierarchy linking strategic goals, outcomes, outputs, indicators and assumptions, enabling the Foundation to measure progress, demonstrate accountability and support evidence-based decision-making.
 
-This Framework serves as the institutional reference for programme design, annual planning, donor reporting, monitoring, evaluation and organizational learning.
+This Framework serves as the institutional reference for programme design, annual planning, donor reporting, monitoring, evaluation and organisational learning.
 
 ---
 
@@ -33,7 +33,7 @@ The Results Framework is intended to:
 
 - Align programmes with the Foundation's Strategic Plan.
 - Establish measurable performance expectations.
-- Standardize organizational indicators.
+- Standardise organisational indicators.
 - Support monitoring and evaluation.
 - Improve donor reporting.
 - Guide programme design.
@@ -172,7 +172,7 @@ Communities adopt sustainable environmental practices that improve resilience to
 
 ### Outcome Statement
 
-The Foundation and its partners strengthen governance, systems and organizational effectiveness.
+The Foundation and its partners strengthen governance, systems and organisational effectiveness.
 
 ### Illustrative Outputs
 
@@ -252,7 +252,7 @@ Performance should be reviewed through:
 - Monthly operational reviews.
 - Quarterly programme reviews.
 - Mid-year performance assessments.
-- Annual organizational performance reviews.
+- Annual organisational performance reviews.
 - Board reporting.
 - Donor reporting.
 - Independent evaluations where applicable.
@@ -287,7 +287,7 @@ Performance information should be used to:
 - Enhance accountability.
 - Share lessons across programmes.
 
-Results should support organizational learning rather than compliance alone.
+Results should support organisational learning rather than compliance alone.
 
 ---
 

@@ -37,7 +37,7 @@ The Framework aims to:
 - Strengthen evidence-based decision-making.
 - Improve programme effectiveness.
 - Demonstrate accountability to stakeholders.
-- Support organizational learning.
+- Support organisational learning.
 - Enhance donor confidence.
 - Inform strategic planning.
 
@@ -111,7 +111,7 @@ Intermediate Outcomes
 Long-Term Impact
 ```
 
-The Foundation recognizes that impact is often influenced by external factors and contributions from other actors.
+The Foundation recognises that impact is often influenced by external factors and contributions from other actors.
 
 ---
 
@@ -192,7 +192,7 @@ Sample indicators:
 Illustrative impact areas:
 
 - Improved governance.
-- Enhanced organizational performance.
+- Enhanced organisational performance.
 - Stronger partnerships.
 - Better service delivery.
 
@@ -201,13 +201,13 @@ Sample indicators:
 - Governance compliance scores.
 - Timeliness of reporting.
 - Partner satisfaction.
-- Organizational capacity assessment results.
+- Organisational capacity assessment results.
 
 ---
 
 # Measuring Contribution
 
-The Foundation acknowledges that development outcomes are rarely attributable to a single organization.
+The Foundation acknowledges that development outcomes are rarely attributable to a single organisation.
 
 Impact assessments should therefore consider:
 
@@ -279,7 +279,7 @@ Impact measurement shall:
 - Respect participant dignity.
 - Protect confidential information.
 - Obtain informed consent where required.
-- Minimize burden on participants.
+- Minimise burden on participants.
 - Ensure inclusion of marginalized groups.
 - Avoid overstating or misrepresenting findings.
 
@@ -317,7 +317,7 @@ The Foundation will strengthen its impact measurement system by:
 
 # Review
 
-This Framework shall be reviewed every two years or earlier if organizational priorities, programme models or donor expectations change.
+This Framework shall be reviewed every two years or earlier if organisational priorities, programme models or donor expectations change.
 
 ---
 

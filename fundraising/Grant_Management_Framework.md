@@ -4,7 +4,7 @@ document_number: TJF-FUND-005
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Grants Management Department
+document_owner: Resource Mobilisation & Grants Management Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -19,7 +19,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective grant management is essential for maintaining donor confidence, achieving programme objectives and ensuring sustainable impact.
+The Jopetnah Foundation (TJF) recognises that effective grant management is essential for maintaining donor confidence, achieving programme objectives and ensuring sustainable impact.
 
 This Grant Management Framework establishes the processes and controls required to manage grants throughout their lifecycle, from award acceptance to final closure.
 
@@ -37,7 +37,7 @@ The Framework promotes:
 
 The purpose of this Framework is to:
 
-- Establish standardized grant management procedures.
+- Establish standardised grant management procedures.
 - Ensure compliance with donor requirements.
 - Strengthen financial accountability.
 - Improve programme delivery.
@@ -94,7 +94,7 @@ TJF maintains accurate records of:
 
 ## Value for Money
 
-Resources should be used efficiently to maximize impact.
+Resources should be used efficiently to maximise impact.
 
 ---
 
@@ -144,7 +144,7 @@ Before accepting funding, TJF shall review:
 Confirm:
 
 - Programme relevance.
-- Organizational priorities.
+- Organisational priorities.
 - Long-term value.
 
 ---
@@ -321,7 +321,7 @@ Including:
 
 Including:
 
-- Budget utilization.
+- Budget utilisation.
 - Variances.
 - Forecasts.
 
@@ -480,7 +480,7 @@ TJF should monitor:
 |---|---|
 | Grant compliance rate | Percentage |
 | Reporting timeliness | Days/months |
-| Budget utilization | Percentage |
+| Budget utilisation | Percentage |
 | Project completion rate | Percentage |
 | Donor satisfaction | Feedback |
 

@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes evaluation as a critical process for understanding programme performance, measuring impact and improving future interventions.
+The Jopetnah Foundation (TJF) recognises evaluation as a critical process for understanding programme performance, measuring impact and improving future interventions.
 
 Evaluation enables TJF to determine whether programmes are relevant, effective, efficient, sustainable and responsive to community needs.
 
@@ -37,7 +37,7 @@ This Policy aims to:
 - Promote evidence-based decision-making.
 - Strengthen accountability to stakeholders.
 - Capture lessons for improvement.
-- Support organizational learning.
+- Support organisational learning.
 
 ---
 
@@ -112,7 +112,7 @@ Evaluations should improve future programmes.
 
 # 5. Evaluation Criteria
 
-TJF applies internationally recognized evaluation criteria:
+TJF applies internationally recognised evaluation criteria:
 
 ---
 
@@ -144,7 +144,7 @@ Assessment of whether resources were used effectively.
 Considerations include:
 
 - Budget management.
-- Time utilization.
+- Time utilisation.
 - Operational performance.
 
 ---

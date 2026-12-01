@@ -30,7 +30,7 @@ Between:
 
 and
 
-## Partner Organization
+## Partner Organisation
 
 ("The Partner")
 
@@ -40,7 +40,7 @@ and
 
 This Agreement establishes a collaborative partnership between TJF and the Partner to support shared objectives and contribute toward sustainable development outcomes.
 
-Both parties recognize the importance of cooperation, transparency, accountability and effective resource management.
+Both parties recognise the importance of cooperation, transparency, accountability and effective resource management.
 
 ---
 
@@ -77,7 +77,7 @@ The partnership activities may include:
 - Knowledge sharing.
 - Capacity building.
 - Research collaboration.
-- Resource mobilization.
+- Resource mobilisation.
 - Community engagement.
 
 Specific activities shall be detailed in an agreed work plan.
@@ -206,7 +206,7 @@ Examples:
 The Partner shall provide reports including:
 
 - Activity progress.
-- Financial utilization where applicable.
+- Financial utilisation where applicable.
 - Challenges and risks.
 - Lessons learned.
 - Success stories.
@@ -243,7 +243,7 @@ Both parties agree to:
 
 - Protect confidential information.
 - Use information only for agreed purposes.
-- Prevent unauthorized disclosure.
+- Prevent unauthorised disclosure.
 - Respect applicable data protection requirements.
 
 ---
@@ -320,7 +320,7 @@ Any amendment must be:
 
 - Made in writing.
 - Agreed by both parties.
-- Signed by authorized representatives.
+- Signed by authorised representatives.
 
 ---
 
@@ -374,7 +374,7 @@ Date:
 
 ---
 
-## For Partner Organization
+## For Partner Organisation
 
 Name:
 

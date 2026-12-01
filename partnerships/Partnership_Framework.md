@@ -31,12 +31,12 @@ It promotes consistency, accountability, mutual benefit and effective stewardshi
 
 This Framework aims to:
 
-- Establish a standardized partnership lifecycle.
+- Establish a standardised partnership lifecycle.
 - Promote transparent and ethical collaboration.
 - Support sustainable programme delivery.
 - Strengthen accountability between partners.
-- Minimize partnership-related risks.
-- Maximize shared impact and learning.
+- Minimise partnership-related risks.
+- Maximise shared impact and learning.
 
 ---
 
@@ -46,15 +46,15 @@ This Framework applies to all formal partnerships entered into by TJF, including
 
 - Government ministries and agencies.
 - Local governments.
-- International development organizations.
+- International development organisations.
 - Donor agencies and philanthropic foundations.
-- Corporate organizations.
-- Civil society organizations (CSOs).
-- Non-governmental organizations (NGOs).
-- Community-based organizations (CBOs).
+- Corporate organisations.
+- Civil society organisations (CSOs).
+- Non-governmental organisations (NGOs).
+- Community-based organisations (CBOs).
 - Academic and research institutions.
 - Professional associations.
-- Faith-based organizations.
+- Faith-based organisations.
 - United Nations agencies and multilateral institutions.
 
 ---
@@ -131,7 +131,7 @@ Prospective partners should be evaluated based on:
 
 - Mission alignment.
 - Technical expertise.
-- Organizational capacity.
+- Organisational capacity.
 - Financial sustainability.
 - Governance practices.
 - Ethical standards.
@@ -221,7 +221,7 @@ Performance should be monitored against agreed indicators such as:
 |-----------|-------------|
 | Activities completed | % completed |
 | Deliverables achieved | Number |
-| Budget utilization | % |
+| Budget utilisation | % |
 | Stakeholder satisfaction | Survey results |
 | Joint outputs | Number |
 | Development outcomes | Qualitative / Quantitative |
@@ -375,7 +375,7 @@ Responsible for:
 This Framework should be reviewed:
 
 - Every three years.
-- Following significant organizational changes.
+- Following significant organisational changes.
 - After major partnership evaluations.
 - When legal or regulatory requirements change.
 
@@ -389,4 +389,4 @@ By applying this Framework, The Jopetnah Foundation ensures that every partnersh
 
 ---
 
-> **The strongest partnerships are those where shared values, mutual accountability and collective action create lasting impact beyond what any organization could achieve alone.**
+> **The strongest partnerships are those where shared values, mutual accountability and collective action create lasting impact beyond what any organisation could achieve alone.**

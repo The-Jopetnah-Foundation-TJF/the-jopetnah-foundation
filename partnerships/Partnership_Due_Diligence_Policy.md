@@ -51,7 +51,7 @@ This Policy applies to:
 - Foundations.
 - Universities.
 - Research institutions.
-- International organizations.
+- International organisations.
 - Strategic alliances.
 
 It applies before:
@@ -125,12 +125,12 @@ ONGOING MONITORING
 
 The first assessment shall review:
 
-- Organization name.
+- Organisation name.
 - Legal status.
 - Country of operation.
 - Purpose and activities.
 - Proposed collaboration.
-- Organizational reputation.
+- Organisational reputation.
 
 ---
 
@@ -144,7 +144,7 @@ Including:
 
 - Registration certificates.
 - Licenses.
-- Operating authorization.
+- Operating authorisation.
 
 ---
 
@@ -256,7 +256,7 @@ Where relevant, TJF shall assess:
 
 # 12. Risk Classification
 
-Partners shall be categorized as:
+Partners shall be categorised as:
 
 ## Low Risk
 
@@ -325,7 +325,7 @@ Agreement Signing
 Partner files should contain:
 
 - Registration documents.
-- Organizational profile.
+- Organisational profile.
 - Financial information.
 - Assessment results.
 - Risk evaluation.

@@ -4,7 +4,7 @@ document_number: TJF-FUND-010
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Compliance Department
+document_owner: Resource Mobilisation & Compliance Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -28,7 +28,7 @@ The Guide protects:
 - TJF's reputation.
 - Donor confidence.
 - Beneficiary dignity.
-- Organizational integrity.
+- Organisational integrity.
 
 ---
 
@@ -183,7 +183,7 @@ TJF prohibits:
 
 - False reporting.
 - Misuse of funds.
-- Unauthorized expenditure.
+- Unauthorised expenditure.
 - Financial manipulation.
 
 Staff must report suspected fraud through approved reporting channels.
@@ -256,7 +256,7 @@ Verifies:
 
 ## Executive Director
 
-Provides final authorization.
+Provides final authorisation.
 
 ---
 
@@ -278,7 +278,7 @@ Donor information must be:
 
 - Collected responsibly.
 - Stored securely.
-- Accessed only by authorized persons.
+- Accessed only by authorised persons.
 
 TJF shall respect:
 
@@ -292,11 +292,11 @@ TJF shall respect:
 
 External fundraisers or representatives must:
 
-- Receive authorization.
+- Receive authorisation.
 - Follow TJF standards.
 - Represent TJF accurately.
 
-Unauthorized fundraising activities are prohibited.
+Unauthorised fundraising activities are prohibited.
 
 ---
 

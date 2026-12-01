@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that sustainable development requires continuous learning, innovation and adaptation.
+The Jopetnah Foundation (TJF) recognises that sustainable development requires continuous learning, innovation and adaptation.
 
-This Framework establishes how the Foundation captures knowledge, reflects on experience, applies evidence and improves programmes, policies and organizational systems.
+This Framework establishes how the Foundation captures knowledge, reflects on experience, applies evidence and improves programmes, policies and organisational systems.
 
 Learning is regarded as a continuous process that strengthens programme effectiveness, accountability and long-term impact.
 
@@ -38,7 +38,7 @@ This Framework aims to:
 - Encourage innovation.
 - Support adaptive management.
 - Capture institutional knowledge.
-- Improve organizational performance.
+- Improve organisational performance.
 - Enhance accountability to stakeholders.
 
 ---
@@ -49,7 +49,7 @@ This Framework applies to:
 
 - All programmes and projects.
 - Strategic initiatives.
-- Organizational systems.
+- Organisational systems.
 - Partnerships.
 - Research activities.
 - Evaluations.
@@ -76,7 +76,7 @@ Learning should occur throughout the programme lifecycle rather than only at pro
 
 ## Inclusive
 
-Staff, partners, beneficiaries and other stakeholders should contribute to organizational learning where appropriate.
+Staff, partners, beneficiaries and other stakeholders should contribute to organisational learning where appropriate.
 
 ---
 
@@ -129,7 +129,7 @@ This cycle supports adaptive management and continuous improvement.
 
 # Sources of Learning
 
-Organizational learning may arise from:
+Organisational learning may arise from:
 
 - Routine monitoring.
 - Programme evaluations.
@@ -211,7 +211,7 @@ Adaptation decisions should be documented to support institutional memory.
 
 ## Executive Director
 
-- Champions organizational learning.
+- Champions organisational learning.
 - Ensures evidence informs strategic decisions.
 - Allocates resources for learning activities.
 
@@ -266,7 +266,7 @@ The agenda should align with the Strategic Plan and programme priorities.
 
 ---
 
-# Measuring Organizational Learning
+# Measuring Organisational Learning
 
 Illustrative indicators include:
 
@@ -312,7 +312,7 @@ The Foundation will strengthen its learning systems by:
 
 # Review
 
-This Framework shall be reviewed every two years or sooner where organizational priorities or external requirements change.
+This Framework shall be reviewed every two years or sooner where organisational priorities or external requirements change.
 
 ---
 

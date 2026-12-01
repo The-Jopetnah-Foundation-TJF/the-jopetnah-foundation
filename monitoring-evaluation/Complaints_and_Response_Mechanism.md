@@ -24,7 +24,7 @@ The Jopetnah Foundation (TJF) is committed to maintaining a culture of accountab
 
 This Complaints and Response Mechanism establishes a structured process for receiving, assessing, investigating and responding to complaints from beneficiaries, staff, partners, donors and other stakeholders.
 
-The mechanism ensures that concerns are handled fairly, confidentially and in a timely manner while supporting continuous organizational improvement.
+The mechanism ensures that concerns are handled fairly, confidentially and in a timely manner while supporting continuous organisational improvement.
 
 ---
 
@@ -37,7 +37,7 @@ The purpose of this Mechanism is to:
 - Protect stakeholders from harm.
 - Support timely resolution of complaints.
 - Identify systemic issues.
-- Strengthen organizational learning.
+- Strengthen organisational learning.
 - Maintain trust with communities and partners.
 
 ---
@@ -55,7 +55,7 @@ This Mechanism applies to complaints relating to:
 - Fraud or corruption concerns.
 - Safeguarding issues.
 - Discrimination or harassment.
-- Breaches of organizational policies.
+- Breaches of organisational policies.
 
 ---
 
@@ -69,7 +69,7 @@ All stakeholders should have reasonable access to complaint channels.
 
 ## Confidentiality
 
-Information relating to complaints should be protected and shared only with authorized persons.
+Information relating to complaints should be protected and shared only with authorised persons.
 
 ---
 
@@ -140,7 +140,7 @@ Examples:
 
 - Fraud concerns.
 - Corruption allegations.
-- Misuse of organizational resources.
+- Misuse of organisational resources.
 
 ---
 
@@ -289,7 +289,7 @@ Complaints should be escalated when they involve:
 Responsible for:
 
 - Oversight of serious complaints.
-- Ensuring organizational accountability.
+- Ensuring organisational accountability.
 
 ---
 
@@ -358,7 +358,7 @@ Complaint analysis should identify:
 - Training needs.
 - Policy improvements.
 
-Complaints should be viewed as opportunities for strengthening organizational performance.
+Complaints should be viewed as opportunities for strengthening organisational performance.
 
 ---
 
@@ -380,7 +380,7 @@ Any retaliation may result in disciplinary action.
 Complaint information shall:
 
 - Be securely stored.
-- Be accessible only to authorized personnel.
+- Be accessible only to authorised personnel.
 - Protect personal identities where required.
 - Follow applicable data protection requirements.
 
@@ -401,8 +401,8 @@ The Foundation may track:
 
 # Review
 
-This Mechanism shall be reviewed every two years or sooner where lessons learned, organizational changes or regulatory requirements require updates.
+This Mechanism shall be reviewed every two years or sooner where lessons learned, organisational changes or regulatory requirements require updates.
 
 ---
 
-> **A trusted organization is one that listens, responds and improves. The Jopetnah Foundation views complaints not as threats, but as opportunities to strengthen accountability, protect stakeholders and improve impact.**
+> **A trusted organisation is one that listens, responds and improves. The Jopetnah Foundation views complaints not as threats, but as opportunities to strengthen accountability, protect stakeholders and improve impact.**

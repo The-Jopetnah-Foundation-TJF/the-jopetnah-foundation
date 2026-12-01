@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Data Quality Assurance (DQA) Framework establishes the standards, processes and responsibilities that The Jopetnah Foundation (TJF) applies to ensure that programme and organizational data are accurate, complete, timely, reliable and secure.
+The Data Quality Assurance (DQA) Framework establishes the standards, processes and responsibilities that The Jopetnah Foundation (TJF) applies to ensure that programme and organisational data are accurate, complete, timely, reliable and secure.
 
-Reliable data is fundamental to sound decision-making, accountability, donor confidence and continuous organizational learning.
+Reliable data is fundamental to sound decision-making, accountability, donor confidence and continuous organisational learning.
 
-This Framework applies to all programme, operational, financial and organizational data used for planning, monitoring, evaluation and reporting.
+This Framework applies to all programme, operational, financial and organisational data used for planning, monitoring, evaluation and reporting.
 
 ---
 
@@ -35,9 +35,9 @@ This Framework aims to:
 - Strengthen evidence-based decision-making.
 - Improve donor confidence.
 - Support monitoring and evaluation.
-- Standardize data management practices.
+- Standardise data management practices.
 - Reduce reporting errors.
-- Promote organizational accountability.
+- Promote organisational accountability.
 
 ---
 
@@ -66,7 +66,7 @@ The Foundation adopts six core dimensions of data quality.
 | Consistency | Data is reported uniformly across systems and periods. |
 | Timeliness | Data is available when needed. |
 | Reliability | Results can be reproduced using the same methods. |
-| Integrity | Data is protected against unauthorized alteration or loss. |
+| Integrity | Data is protected against unauthorised alteration or loss. |
 
 ---
 
@@ -111,8 +111,8 @@ Each stage should include appropriate quality control measures.
 Data collection tools should:
 
 - Be aligned with approved indicators.
-- Use standardized definitions.
-- Minimize duplication.
+- Use standardised definitions.
+- Minimise duplication.
 - Be practical and user-friendly.
 - Include clear instructions.
 - Respect ethical and safeguarding requirements.
@@ -144,7 +144,7 @@ The Foundation should conduct periodic DQAs to assess:
 - Source documentation.
 - Data storage.
 - Reporting accuracy.
-- Compliance with organizational standards.
+- Compliance with organisational standards.
 
 Findings should be documented together with corrective actions.
 
@@ -154,7 +154,7 @@ Findings should be documented together with corrective actions.
 
 ## Board of Trustees
 
-- Provides oversight of organizational accountability.
+- Provides oversight of organisational accountability.
 - Reviews significant findings from evaluations and audits.
 
 ---
@@ -206,10 +206,10 @@ Programme data should be:
 
 - Stored securely.
 - Backed up regularly.
-- Protected from unauthorized access.
+- Protected from unauthorised access.
 - Retained in accordance with the Foundation's records management requirements.
 
-Sensitive information should only be accessible to authorized personnel.
+Sensitive information should only be accessible to authorised personnel.
 
 ---
 
@@ -220,7 +220,7 @@ The Foundation shall:
 - Protect personal information.
 - Limit access to confidential data.
 - Obtain informed consent where required.
-- Comply with applicable data protection laws and organizational policies.
+- Comply with applicable data protection laws and organisational policies.
 
 Beneficiary dignity and privacy should be respected throughout the data lifecycle.
 
@@ -247,7 +247,7 @@ Data quality should be reviewed through:
 
 - Monthly programme reviews.
 - Quarterly performance meetings.
-- Annual organizational reviews.
+- Annual organisational reviews.
 - Internal audits.
 - External evaluations where appropriate.
 
@@ -265,7 +265,7 @@ The Foundation may monitor indicators such as:
 - Percentage of staff trained in data quality.
 - Percentage of indicators with complete supporting documentation.
 
-These indicators should be reviewed periodically to strengthen organizational performance.
+These indicators should be reviewed periodically to strengthen organisational performance.
 
 ---
 
@@ -283,7 +283,7 @@ The Foundation is committed to continuously strengthening its data quality syste
 
 # Review
 
-This Framework shall be reviewed every two years or earlier where organizational needs, technology or regulatory requirements change.
+This Framework shall be reviewed every two years or earlier where organisational needs, technology or regulatory requirements change.
 
 ---
 

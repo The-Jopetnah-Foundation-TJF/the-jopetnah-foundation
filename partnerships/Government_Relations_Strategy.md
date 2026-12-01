@@ -20,7 +20,7 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes governments as important partners in advancing sustainable development, strengthening communities and improving access to essential services.
+The Jopetnah Foundation (TJF) recognises governments as important partners in advancing sustainable development, strengthening communities and improving access to essential services.
 
 Effective government engagement enables TJF to align programmes with national priorities, contribute technical expertise, strengthen coordination and improve the sustainability of development interventions.
 
@@ -70,13 +70,13 @@ TJF government relations shall be guided by:
 
 ## Respect for Sovereignty
 
-TJF recognizes the authority and responsibilities of governments.
+TJF recognises the authority and responsibilities of governments.
 
 ---
 
 ## Independence
 
-TJF maintains its organizational independence while collaborating constructively.
+TJF maintains its organisational independence while collaborating constructively.
 
 ---
 
@@ -287,7 +287,7 @@ TJF shall ensure:
 
 - Legal registration compliance.
 - Regulatory compliance.
-- Proper authorization.
+- Proper authorisation.
 - Required reporting obligations.
 
 ---

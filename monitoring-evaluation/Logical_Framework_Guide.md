@@ -31,7 +31,7 @@ This guide establishes a consistent methodology for preparing logframes across a
 
 The Guide aims to:
 
-- Standardize project design.
+- Standardise project design.
 - Improve proposal quality.
 - Strengthen monitoring.
 - Improve donor reporting.
@@ -137,7 +137,7 @@ Examples include:
 - Recruit participants
 - Procure equipment
 - Develop learning materials
-- Carry out community mobilization
+- Carry out community mobilisation
 - Conduct supervision visits
 
 ---
@@ -146,7 +146,7 @@ Examples include:
 
 | Results Level | Performance Indicators | Means of Verification | Assumptions |
 |----------------|-----------------------|-----------------------|-------------|
-| Goal | Long-term indicators | National surveys, evaluations | External conditions remain favorable |
+| Goal | Long-term indicators | National surveys, evaluations | External conditions remain favourable |
 | Purpose | Outcome indicators | Project surveys, assessments | Beneficiaries apply knowledge |
 | Outputs | Output indicators | Activity reports, registers | Activities completed on schedule |
 | Activities | Implementation milestones | Work plans, reports | Resources available |
@@ -325,7 +325,7 @@ Following project completion, logframes should be reviewed to determine:
 
 # Review
 
-This Guide shall be reviewed every two years or whenever significant changes occur in organizational practice or donor requirements.
+This Guide shall be reviewed every two years or whenever significant changes occur in organisational practice or donor requirements.
 
 ---
 

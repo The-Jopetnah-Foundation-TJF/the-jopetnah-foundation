@@ -4,7 +4,7 @@ document_number: TJF-PART-001
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Partnerships and Resource Mobilization Department
+document_owner: Partnerships and Resource Mobilisation Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Every Three Years
@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes strategic partnerships as essential for achieving sustainable development impact.
+The Jopetnah Foundation (TJF) recognises strategic partnerships as essential for achieving sustainable development impact.
 
-Through collaboration with international organizations, governments, institutions, corporations, foundations and civil society actors, TJF seeks to combine resources, expertise, innovation and networks to address complex global challenges.
+Through collaboration with international organisations, governments, institutions, corporations, foundations and civil society actors, TJF seeks to combine resources, expertise, innovation and networks to address complex global challenges.
 
 This International Partnership Policy establishes TJF’s principles, standards and procedures for developing, managing and sustaining partnerships that advance the Foundation’s mission and strategic objectives.
 
@@ -57,13 +57,13 @@ It applies to:
 - Executive Management.
 - Staff.
 - Consultants.
-- Partner organizations.
+- Partner organisations.
 
 ---
 
 # 3. Definition of Partnership
 
-A partnership is a structured relationship between TJF and another organization where parties collaborate toward shared objectives through:
+A partnership is a structured relationship between TJF and another organisation where parties collaborate toward shared objectives through:
 
 - Shared resources.
 - Complementary expertise.
@@ -86,7 +86,7 @@ Partners should have aligned objectives and values.
 
 ## Mutual Respect
 
-All partners should recognize each other's contributions.
+All partners should recognise each other's contributions.
 
 ---
 
@@ -98,7 +98,7 @@ Partnership decisions and responsibilities should be clear.
 
 ## Accountability
 
-Partners must fulfill agreed commitments.
+Partners must fulfil agreed commitments.
 
 ---
 
@@ -122,7 +122,7 @@ TJF may establish:
 
 ## Strategic Partnerships
 
-Long-term collaborations supporting organizational priorities.
+Long-term collaborations supporting organisational priorities.
 
 Examples:
 
@@ -270,7 +270,7 @@ Potential partners should demonstrate:
 
 Before engagement, TJF shall assess:
 
-## Organizational Background
+## Organisational Background
 
 Including:
 
@@ -419,7 +419,7 @@ Responsible for:
 | Active strategic partnerships | Number |
 | Partnership agreements signed | Number |
 | Joint programmes implemented | Number |
-| Partnership funding mobilized | Value |
+| Partnership funding mobilised | Value |
 | Partner satisfaction | Assessment |
 
 ---

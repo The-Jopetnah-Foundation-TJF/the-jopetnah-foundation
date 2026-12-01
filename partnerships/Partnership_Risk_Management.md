@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that partnerships create opportunities for greater impact but may also introduce risks that require proactive management.
+The Jopetnah Foundation (TJF) recognises that partnerships create opportunities for greater impact but may also introduce risks that require proactive management.
 
 This Partnership Risk Management Framework establishes the approach TJF uses to identify, assess, monitor and mitigate risks associated with external collaborations.
 
-The Framework supports responsible partnership decisions, protects organizational reputation and strengthens accountability to stakeholders.
+The Framework supports responsible partnership decisions, protects organisational reputation and strengthens accountability to stakeholders.
 
 ---
 
@@ -176,7 +176,7 @@ Risk arising from failure to follow:
 - Laws.
 - Regulations.
 - Donor requirements.
-- Organizational policies.
+- Organisational policies.
 
 Mitigation:
 
@@ -228,7 +228,7 @@ Risk involving misuse or loss of information.
 
 Examples:
 
-- Unauthorized access.
+- Unauthorised access.
 - Poor data handling.
 
 Mitigation:

@@ -1,10 +1,10 @@
 ---
-title: Resource Mobilization Framework
+title: Resource Mobilisation Framework
 document_number: TJF-FUND-003
 version: 1.0
 status: Approved
 classification: Public
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Biennial
@@ -14,15 +14,15 @@ related_documents:
   - Grant_Management_Framework.md
 ---
 
-# Resource Mobilization Framework
+# Resource Mobilisation Framework
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes that effective resource mobilization requires a coordinated institutional approach that goes beyond fundraising alone.
+The Jopetnah Foundation (TJF) recognises that effective resource mobilisation requires a coordinated institutional approach that goes beyond fundraising alone.
 
-Resource mobilization includes the identification, acquisition, management and sustainability of financial, technical, knowledge and strategic resources required to achieve TJF's mission.
+Resource mobilisation includes the identification, acquisition, management and sustainability of financial, technical, knowledge and strategic resources required to achieve TJF's mission.
 
-This Framework provides the operational structure for mobilizing resources through ethical, strategic and sustainable approaches.
+This Framework provides the operational structure for mobilising resources through ethical, strategic and sustainable approaches.
 
 ---
 
@@ -30,18 +30,18 @@ This Framework provides the operational structure for mobilizing resources throu
 
 The purpose of this Framework is to:
 
-- Establish a structured resource mobilization system.
+- Establish a structured resource mobilisation system.
 - Coordinate fundraising activities.
 - Improve funding sustainability.
 - Strengthen donor engagement.
 - Guide resource planning.
-- Support organizational growth.
+- Support organisational growth.
 
 ---
 
-# 2. Definition of Resource Mobilization
+# 2. Definition of Resource Mobilisation
 
-Resource mobilization refers to the process of identifying, attracting, securing and managing resources required to support TJF programmes and operations.
+Resource mobilisation refers to the process of identifying, attracting, securing and managing resources required to support TJF programmes and operations.
 
 Resources may include:
 
@@ -55,7 +55,7 @@ Resources may include:
 
 ---
 
-# 3. Resource Mobilization Principles
+# 3. Resource Mobilisation Principles
 
 ## Strategic Alignment
 
@@ -70,7 +70,7 @@ Resources must support TJF's:
 
 ## Sustainability
 
-Mobilization efforts should create long-term organizational resilience.
+Mobilisation efforts should create long-term organisational resilience.
 
 ---
 
@@ -90,7 +90,7 @@ Resources must be managed responsibly and reported accurately.
 
 TJF will pursue resources consistent with:
 
-- Organizational values.
+- Organisational values.
 - Legal requirements.
 - Ethical standards.
 
@@ -153,9 +153,9 @@ Includes:
 
 ---
 
-# 5. Resource Mobilization Channels
+# 5. Resource Mobilisation Channels
 
-TJF may mobilize resources through:
+TJF may mobilise resources through:
 
 ## Institutional Grants
 
@@ -163,7 +163,7 @@ Sources:
 
 - Foundations.
 - Development agencies.
-- International organizations.
+- International organisations.
 
 Approach:
 
@@ -226,7 +226,7 @@ Sources:
 
 - Universities.
 - NGOs.
-- Research organizations.
+- Research organisations.
 
 Approach:
 
@@ -235,7 +235,7 @@ Approach:
 
 ---
 
-# 6. Resource Mobilization Cycle
+# 6. Resource Mobilisation Cycle
 
 ```
 Strategic Planning
@@ -283,7 +283,7 @@ Resource needs should be linked to strategic plans.
 
 # 8. Funding Pipeline Management
 
-TJF shall maintain a resource mobilization pipeline containing:
+TJF shall maintain a resource mobilisation pipeline containing:
 
 | Stage | Description |
 |---|---|
@@ -298,7 +298,7 @@ TJF shall maintain a resource mobilization pipeline containing:
 
 ---
 
-# 9. Resource Mobilization Planning
+# 9. Resource Mobilisation Planning
 
 Annual plans should include:
 
@@ -374,7 +374,7 @@ Provides:
 
 ---
 
-# 11. Resource Mobilization Governance
+# 11. Resource Mobilisation Governance
 
 ## Board of Trustees
 
@@ -395,7 +395,7 @@ Provides:
 
 ---
 
-## Resource Mobilization Department
+## Resource Mobilisation Department
 
 Responsible for:
 
@@ -436,7 +436,7 @@ TJF should monitor:
 
 # 13. Risk Management
 
-Resource mobilization risks include:
+Resource mobilisation risks include:
 
 ## Funding Dependency
 
@@ -472,7 +472,7 @@ Mitigation:
 
 # 14. Learning and Improvement
 
-TJF will improve resource mobilization through:
+TJF will improve resource mobilisation through:
 
 - Proposal reviews.
 - Donor feedback.
@@ -483,13 +483,13 @@ TJF will improve resource mobilization through:
 
 # 15. Review
 
-This Framework shall be reviewed every two years or when significant organizational changes occur.
+This Framework shall be reviewed every two years or when significant organisational changes occur.
 
 ---
 
 # Conclusion
 
-Effective resource mobilization transforms organizational vision into practical action.
+Effective resource mobilisation transforms organisational vision into practical action.
 
 Through strategic planning, ethical fundraising and strong partnerships, The Jopetnah Foundation will build the resources required to expand impact and create sustainable development outcomes.
 

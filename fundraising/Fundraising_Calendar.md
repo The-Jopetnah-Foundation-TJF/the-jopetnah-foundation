@@ -4,7 +4,7 @@ document_number: TJF-FUND-007
 version: 1.0
 status: Approved
 classification: Internal Use
-document_owner: Resource Mobilization & Partnerships Department
+document_owner: Resource Mobilisation & Partnerships Department
 approved_by: Executive Director
 effective_date: TBD
 review_cycle: Annual
@@ -19,14 +19,14 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) uses an annual Fundraising Calendar to coordinate fundraising activities, donor engagement and resource mobilization efforts.
+The Jopetnah Foundation (TJF) uses an annual Fundraising Calendar to coordinate fundraising activities, donor engagement and resource mobilisation efforts.
 
 The calendar ensures that fundraising activities are:
 
 - Planned.
 - Coordinated.
 - Measurable.
-- Aligned with organizational priorities.
+- Aligned with organisational priorities.
 
 ---
 
@@ -34,7 +34,7 @@ The calendar ensures that fundraising activities are:
 
 The Fundraising Calendar aims to:
 
-- Organize annual fundraising activities.
+- Organise annual fundraising activities.
 - Track funding opportunities.
 - Improve proposal readiness.
 - Coordinate donor engagement.
@@ -115,7 +115,7 @@ Activities:
 - Develop concept notes.
 - Prepare grant proposals.
 - Conduct internal reviews.
-- Finalize budgets.
+- Finalise budgets.
 
 Outputs:
 
@@ -128,7 +128,7 @@ Outputs:
 Activities:
 
 - Conduct donor meetings.
-- Share organizational updates.
+- Share organisational updates.
 - Present programme opportunities.
 
 Outputs:
@@ -156,7 +156,7 @@ Outputs:
 Activities:
 
 - Review fundraising performance.
-- Analyze funding pipeline.
+- Analyse funding pipeline.
 - Adjust strategy.
 
 Outputs:
@@ -185,7 +185,7 @@ Activities:
 
 - Prepare awareness campaigns.
 - Develop fundraising materials.
-- Mobilize supporters.
+- Mobilise supporters.
 
 Outputs:
 
@@ -212,7 +212,7 @@ Outputs:
 Activities:
 
 - Share impact updates.
-- Recognize supporters.
+- Recognise supporters.
 - Conduct donor appreciation activities.
 
 Outputs:
@@ -315,7 +315,7 @@ _________________________
 | Donor Reports | As Required | Grants Team |
 | Financial Reports | Quarterly/Annual | Finance |
 | Impact Reports | Periodic | MEAL Team |
-| Fundraising Reports | Quarterly | Resource Mobilization Team |
+| Fundraising Reports | Quarterly | Resource Mobilisation Team |
 
 ---
 
@@ -349,7 +349,7 @@ Annual review should measure:
 
 # 10. Calendar Management Responsibility
 
-## Resource Mobilization Department
+## Resource Mobilisation Department
 
 Responsible for:
 
@@ -388,7 +388,7 @@ Responsible for:
 
 # Conclusion
 
-A structured fundraising calendar enables TJF to approach resource mobilization proactively rather than reactively.
+A structured fundraising calendar enables TJF to approach resource mobilisation proactively rather than reactively.
 
 Through disciplined planning, relationship management and coordinated execution, The Jopetnah Foundation strengthens its ability to secure sustainable resources for long-term impact.
 

@@ -19,11 +19,11 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) is committed to evaluating its programmes, projects and organizational initiatives to improve effectiveness, strengthen accountability and generate evidence for learning.
+The Jopetnah Foundation (TJF) is committed to evaluating its programmes, projects and organisational initiatives to improve effectiveness, strengthen accountability and generate evidence for learning.
 
 This Policy establishes the principles, standards and governance arrangements for planning, conducting, managing and using evaluations across the Foundation.
 
-Evaluation is viewed not only as an accountability mechanism, but also as a strategic tool for organizational improvement, innovation and evidence-informed decision-making.
+Evaluation is viewed not only as an accountability mechanism, but also as a strategic tool for organisational improvement, innovation and evidence-informed decision-making.
 
 ---
 
@@ -33,7 +33,7 @@ This Policy aims to:
 
 - Promote high-quality evaluations.
 - Improve programme effectiveness.
-- Strengthen organizational accountability.
+- Strengthen organisational accountability.
 - Support strategic decision-making.
 - Enhance learning and adaptation.
 - Meet donor and regulatory requirements.
@@ -51,7 +51,7 @@ This Policy applies to:
 - Pilot interventions.
 - Strategic partnerships.
 - Institutional capacity-building initiatives.
-- Major organizational reforms where appropriate.
+- Major organisational reforms where appropriate.
 
 ---
 
@@ -143,7 +143,7 @@ Examines long-term changes to which the Foundation has contributed, using method
 
 # Evaluation Criteria
 
-The Foundation aligns its evaluations with widely recognized international evaluation criteria.
+The Foundation aligns its evaluations with widely recognised international evaluation criteria.
 
 Evaluations may assess:
 
@@ -181,7 +181,7 @@ An evaluation plan should normally define:
 
 Responsible for:
 
-- Oversight of organizational evaluation.
+- Oversight of organisational evaluation.
 - Reviewing significant evaluation findings.
 - Monitoring implementation of strategic recommendations.
 
@@ -192,7 +192,7 @@ Responsible for:
 Responsible for:
 
 - Approving major evaluations.
-- Ensuring organizational commitment to evaluation.
+- Ensuring organisational commitment to evaluation.
 - Allocating resources.
 - Monitoring implementation of management responses.
 
@@ -294,7 +294,7 @@ Following each major evaluation:
 - Agreed actions should identify responsible officers and timelines.
 - Progress should be monitored and documented.
 
-This process ensures that evaluations contribute to organizational improvement rather than remaining as standalone reports.
+This process ensures that evaluations contribute to organisational improvement rather than remaining as standalone reports.
 
 ---
 
@@ -309,7 +309,7 @@ Evaluation findings should be shared appropriately with:
 - Communities, where appropriate.
 - Other stakeholders.
 
-Knowledge products such as summaries, presentations or learning briefs may be developed to support wider organizational learning.
+Knowledge products such as summaries, presentations or learning briefs may be developed to support wider organisational learning.
 
 ---
 
@@ -357,7 +357,7 @@ The Foundation will periodically review its evaluation practices by:
 
 # Policy Review
 
-This Policy shall be reviewed every three years or sooner if significant organizational, regulatory or donor requirements change.
+This Policy shall be reviewed every three years or sooner if significant organisational, regulatory or donor requirements change.
 
 ---
 

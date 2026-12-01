@@ -20,9 +20,9 @@ related_documents:
 
 ## Executive Summary
 
-The Jopetnah Foundation (TJF) recognizes monitoring as a critical management function that enables the organization to track progress, measure performance, identify challenges and improve programme effectiveness.
+The Jopetnah Foundation (TJF) recognises monitoring as a critical management function that enables the organisation to track progress, measure performance, identify challenges and improve programme effectiveness.
 
-This Monitoring Policy establishes TJF’s standards for systematic data collection, analysis, reporting and utilization of information to support evidence-based decision-making and accountability.
+This Monitoring Policy establishes TJF’s standards for systematic data collection, analysis, reporting and utilisation of information to support evidence-based decision-making and accountability.
 
 ---
 
@@ -66,7 +66,7 @@ Monitoring is the continuous and systematic collection, analysis and use of info
 Monitoring focuses on:
 
 - Activities completed.
-- Resources utilized.
+- Resources utilised.
 - Outputs achieved.
 - Outcomes emerging.
 - Risks and challenges.

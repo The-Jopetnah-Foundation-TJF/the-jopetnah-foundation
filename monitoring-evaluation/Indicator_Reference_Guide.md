@@ -19,9 +19,9 @@ related_documents:
 
 ## Executive Summary
 
-The Indicator Reference Guide establishes standardized definitions, methodologies and reporting requirements for institutional performance indicators used by The Jopetnah Foundation (TJF).
+The Indicator Reference Guide establishes standardised definitions, methodologies and reporting requirements for institutional performance indicators used by The Jopetnah Foundation (TJF).
 
-Its purpose is to ensure that programme performance is measured consistently across all projects, departments and partnerships, enabling reliable reporting, informed decision-making and continuous organizational learning.
+Its purpose is to ensure that programme performance is measured consistently across all projects, departments and partnerships, enabling reliable reporting, informed decision-making and continuous organisational learning.
 
 This Guide serves as the Foundation's institutional indicator registry and should be used when designing projects, developing proposals, monitoring implementation and reporting results.
 
@@ -31,13 +31,13 @@ This Guide serves as the Foundation's institutional indicator registry and shoul
 
 This Guide aims to:
 
-- Standardize indicator definitions.
+- Standardise indicator definitions.
 - Promote consistency across programmes.
 - Improve data quality.
 - Strengthen donor reporting.
 - Support evidence-based decision-making.
 - Reduce ambiguity in measurement.
-- Facilitate organizational learning.
+- Facilitate organisational learning.
 
 ---
 
@@ -349,7 +349,7 @@ Changes to indicator definitions, formulas or reporting requirements should be d
 
 # Review
 
-This Guide shall be reviewed annually and updated whenever strategic priorities, donor requirements or organizational practices change.
+This Guide shall be reviewed annually and updated whenever strategic priorities, donor requirements or organisational practices change.
 
 ---
 

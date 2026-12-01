@@ -23,7 +23,7 @@ related_documents:
 
 The Monitoring, Evaluation, Accountability and Learning (MEAL) Framework establishes the institutional approach used by The Jopetnah Foundation (TJF) to plan, monitor, evaluate, report on and continuously improve its programmes.
 
-The Framework provides a consistent methodology for measuring performance, demonstrating accountability, generating evidence and strengthening organizational learning.
+The Framework provides a consistent methodology for measuring performance, demonstrating accountability, generating evidence and strengthening organisational learning.
 
 ---
 
@@ -37,7 +37,7 @@ This Framework applies to:
 - Pilot initiatives
 - Research activities
 - Community engagement initiatives
-- Internal organizational performance where appropriate
+- Internal organisational performance where appropriate
 
 It is applicable across all departments and programme areas.
 
@@ -80,7 +80,7 @@ Programme decisions should be informed by reliable, timely and relevant data.
 
 ## Learning
 
-Monitoring and evaluation are not only compliance activities but opportunities for organizational learning and innovation.
+Monitoring and evaluation are not only compliance activities but opportunities for organisational learning and innovation.
 
 ---
 
@@ -326,7 +326,7 @@ Typical reports include:
 - Evaluation reports
 - Lessons learned reports
 
-Reporting schedules should align with donor agreements and organizational requirements.
+Reporting schedules should align with donor agreements and organisational requirements.
 
 ---
 
@@ -346,7 +346,7 @@ The type of evaluation should reflect the scale, complexity and objectives of th
 
 ---
 
-# 12. Organizational Learning
+# 12. Organisational Learning
 
 Learning is embedded throughout the programme cycle.
 
@@ -367,7 +367,7 @@ Documented lessons should inform future programme design, resource allocation an
 
 ## Board of Trustees
 
-- Provides oversight of organizational performance.
+- Provides oversight of organisational performance.
 - Reviews strategic results and evaluation findings.
 
 ---
@@ -389,7 +389,7 @@ Responsible for:
 - Quality assurance
 - Reporting
 - Evaluation coordination
-- Organizational learning
+- Organisational learning
 
 ---
 
@@ -448,8 +448,8 @@ Recommendations should be incorporated into future planning and implementation.
 
 # 16. Framework Review
 
-This Framework shall be reviewed every two years, or earlier where significant organizational, strategic or regulatory changes occur.
+This Framework shall be reviewed every two years, or earlier where significant organisational, strategic or regulatory changes occur.
 
 ---
 
-> **The Jopetnah Foundation believes that sustainable development is achieved when decisions are informed by evidence, communities are heard, accountability is embraced and learning becomes part of organizational culture.**
+> **The Jopetnah Foundation believes that sustainable development is achieved when decisions are informed by evidence, communities are heard, accountability is embraced and learning becomes part of organisational culture.**

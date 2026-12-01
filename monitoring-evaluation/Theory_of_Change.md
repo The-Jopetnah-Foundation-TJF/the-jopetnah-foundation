@@ -22,7 +22,7 @@ The Theory of Change (ToC) describes how The Jopetnah Foundation (TJF) believes 
 
 It explains the logical pathway through which investments, partnerships, programmes and community participation contribute to measurable improvements in people's lives.
 
-The Theory of Change provides the conceptual foundation for programme design, implementation, monitoring, evaluation and organizational learning.
+The Theory of Change provides the conceptual foundation for programme design, implementation, monitoring, evaluation and organisational learning.
 
 Every programme implemented by the Foundation should align with this Theory of Change.
 
@@ -114,7 +114,7 @@ Improved Quality of Life
 
 # Strategic Pillars of Change
 
-The Foundation organizes its work around five interconnected pillars.
+The Foundation organises its work around five interconnected pillars.
 
 ## 1. Education and Skills Development
 
@@ -172,7 +172,7 @@ Expected contribution:
 
 ## 5. Institutional Strengthening
 
-Strong organizations create stronger communities.
+Strong organisations create stronger communities.
 
 Investment in governance, leadership, technology and accountability improves programme quality and long-term sustainability.
 
@@ -181,7 +181,7 @@ Expected contribution:
 - Better governance
 - Stronger partnerships
 - Improved service delivery
-- Organizational resilience
+- Organisational resilience
 
 ---
 
@@ -205,7 +205,7 @@ These themes influence programme planning, implementation and evaluation.
 
 # Key Assumptions
 
-The Foundation recognizes that successful development depends on several assumptions, including:
+The Foundation recognises that successful development depends on several assumptions, including:
 
 - Communities remain engaged.
 - Partners continue collaborating.
@@ -267,7 +267,7 @@ This Theory of Change aligns with:
 
 # Review
 
-The Theory of Change will be reviewed every three years, or sooner if significant organizational, strategic or contextual changes occur.
+The Theory of Change will be reviewed every three years, or sooner if significant organisational, strategic or contextual changes occur.
 
 ---
 
