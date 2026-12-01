@@ -9,7 +9,7 @@ assignees: ''
 **What are you offering?** (e.g. design, legal, finance, grant-writing, translation, volunteering, a partnership)
 
 
-**A bit about you / your organization**
+**A bit about you / your organisation**
 
 
 **How much time or capacity can you realistically offer right now?**

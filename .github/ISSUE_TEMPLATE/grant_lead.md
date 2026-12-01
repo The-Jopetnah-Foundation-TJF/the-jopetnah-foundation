@@ -1,7 +1,7 @@
 [grant_lead.md](https://github.com/user-attachments/files/30627713/grant_lead.md)
 ---
 name: "💰 Grant / Funding Lead"
-about: Suggest a grant, CSR program, or institutional funder for the Grants Calendar
+about: Suggest a grant, CSR programme, or institutional funder for the Grants Calendar
 title: "[Grant Lead] "
 labels: grant-lead
 assignees: ''

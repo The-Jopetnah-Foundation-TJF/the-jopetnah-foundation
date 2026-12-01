@@ -5,7 +5,7 @@ title: "[PARTNERSHIP]"
 labels: partnership
 ---
 
-# Organization Name
+# Organisation Name
 
 ---
 

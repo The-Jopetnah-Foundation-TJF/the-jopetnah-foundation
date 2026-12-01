@@ -13,7 +13,7 @@ Please describe your proposed changes.
 - [ ] Documentation
 - [ ] Policy Update
 - [ ] Governance
-- [ ] Program Information
+- [ ] Programme Information
 - [ ] Website
 - [ ] Bug Fix
 - [ ] New Feature

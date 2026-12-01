@@ -5,7 +5,7 @@ title: "[FUNDING]"
 labels: fundraising
 ---
 
-# Funding Organization
+# Funding Organisation
 
 ---
 
