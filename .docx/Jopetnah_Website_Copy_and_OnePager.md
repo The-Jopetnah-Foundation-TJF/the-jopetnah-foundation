@@ -30,8 +30,8 @@ Clean water, sanitation, and climate-smart farming that protect the ground famil
 *(Place directly below the fold or near the donate button — trust signals meaningfully increase donation conversion)*
 - ✅ Governed by an independent Board of Trustees
 - ✅ Annual audited financials published in full
-- ✅ Locally-led programs, decisions made by the communities we serve
-- ✅ [X]% of every dollar goes directly to programs *(insert real figure once available)*
+- ✅ Locally-led programmes, decisions made by the communities we serve
+- ✅ [X]% of every dollar goes directly to programmes *(insert real figure once available)*
 
 ### Donate Page — Giving Tiers Copy
 **$25/month — Friend**
@@ -58,12 +58,12 @@ Jopetnah isn't named for a place on a map. It's named for the belief that hope, 
 *A giving circle for the Jopetnah diaspora community — because home is never as far as it feels.*
 
 ### The Pitch
-You left, but your community didn't leave your heart. The Send Home Hope Giving Circle lets you turn that pull you feel — the one that shows up every time you hear news from home — into something concrete: a child staying in school, a mother getting a check-up, a neighbor starting a small business.
+You left, but your community didn't leave your heart. The Send Home Hope Giving Circle lets you turn that pull you feel — the one that shows up every time you hear news from home — into something concrete: a child staying in school, a mother getting a check-up, a neighbour starting a small business.
 
 ### How It Works
 1. **Join** — Sign up for a recurring monthly gift, starting at just $15/month
 2. **Connect** — Join our private diaspora WhatsApp/Facebook community for real-time updates, direct from the field
-3. **See it land** — Receive a quarterly "Where Your Gift Went" update with photos and stories from the specific program your tier supports
+3. **See it land** — Receive a quarterly "Where Your Gift Went" update with photos and stories from the specific programme your tier supports
 4. **Grow it** — Invite five friends to join your circle; circles that reach 10+ members get a shoutout and a dedicated update call with our Executive Director
 
 ### Membership Tiers
@@ -75,7 +75,7 @@ You left, but your community didn't leave your heart. The Send Home Hope Giving 
 | Elder | $250+ | Recognition in our diaspora newsletter + invite to virtual town halls |
 
 ### Why Recurring Giving (not one-time)?
-A single $500 gift helps one family for one moment. A $40/month gift helps one family for a whole year — and lets Jopetnah plan programs with confidence instead of guessing what next quarter's funding will look like.
+A single $500 gift helps one family for one moment. A $40/month gift helps one family for a whole year — and lets Jopetnah plan programmes with confidence instead of guessing what next quarter's funding will look like.
 
 ### Trust & Transparency
 Every Send Home Hope member receives a direct quarterly report — not just a thank-you email, but real numbers: how many people were reached, what changed, and where every dollar went. You're not sending money into a void. You're watching it land.
@@ -85,19 +85,19 @@ Every Send Home Hope member receives a direct quarterly report — not just a th
 
 ---
 
-## PART C — Individual Program Page Copy
+## PART C — Individual Programme Page Copy
 
-*Full-length copy for dedicated program subpages (e.g., `/programs/education`) — distinct from the short homepage teaser blurbs in Part A, which link through to these.*
+*Full-length copy for dedicated programme subpages (e.g., `/programs/education`) — distinct from the short homepage teaser blurbs in Part A, which link through to these.*
 
 ### Page: Education & Youth Development
 **Headline:** Keeping Dreams in the Classroom.
 
-Education is the most powerful tool to break the cycle of poverty, but many Ugandan children are kept out of school by fees, lack of materials, or poor health. Through the **Jopetnah Scholars** program, we provide need-based scholarships and mentorship. Through **Future-Ready Labs**, we bridge the digital divide by bringing offline-first technology and vocational skills to underserved schools. And through **Read to Lead**, we build community libraries to foster a love for learning in early childhood. We don't just pay school fees; we build future leaders.
+Education is the most powerful tool to break the cycle of poverty, but many Ugandan children are kept out of school by fees, lack of materials, or poor health. Through the **Jopetnah Scholars** programme, we provide need-based scholarships and mentorship. Through **Future-Ready Labs**, we bridge the digital divide by bringing offline-first technology and vocational skills to underserved schools. And through **Read to Lead**, we build community libraries to foster a love for learning in early childhood. We don't just pay school fees; we build future leaders.
 
 ### Page: Health & Wellbeing
 **Headline:** Health is the Foundation of Everything Else.
 
-A child cannot learn if they are sick. A parent cannot work if they are caring for a sick family member. Malaria alone remains a leading cause of death in sub-Saharan Africa, with Uganda carrying one of the highest burdens *(WHO, World Malaria Report 2025)*. TJF tackles health at the community level. We train **Community Health Champions** to serve as first-line educators, deploy **Mobile Wellness Clinics** to remote areas, and distribute insecticide-treated bed nets through our **Malaria Prevention & Response** program. We are building communities where health is a right, not a privilege.
+A child cannot learn if they are sick. A parent cannot work if they are caring for a sick family member. Malaria alone remains a leading cause of death in sub-Saharan Africa, with Uganda carrying one of the highest burdens *(WHO, World Malaria Report 2025)*. TJF tackles health at the community level. We train **Community Health Champions** to serve as first-line educators, deploy **Mobile Wellness Clinics** to remote areas, and distribute insecticide-treated bed nets through our **Malaria Prevention & Response** programme. We are building communities where health is a right, not a privilege.
 
 ### Page: Poverty Alleviation & Livelihoods
 **Headline:** From Surviving to Thriving.
@@ -107,7 +107,7 @@ Charity creates dependency; economic empowerment creates freedom. At TJF, we mov
 ### Page: Environment & Community Development
 **Headline:** Protecting Today, Preserving Tomorrow.
 
-True development cannot come at the cost of the environment. Climate change disproportionately affects the poorest communities, degrading land and drying up water sources. Our **Green Neighborhoods** initiative plants indigenous and fruit trees, linking environmental restoration to future food security. Our **Water & Sanitation Access** program rehabilitates boreholes, bringing clean water to underserved households. And through **Climate-Smart Livelihoods**, we teach farmers eco-friendly agribusiness practices so they can earn an income while restoring the soil.
+True development cannot come at the cost of the environment. Climate change disproportionately affects the poorest communities, degrading land and drying up water sources. Our **Green Neighbourhoods** initiative plants indigenous and fruit trees, linking environmental restoration to future food security. Our **Water & Sanitation Access** programme rehabilitates boreholes, bringing clean water to underserved households. And through **Climate-Smart Livelihoods**, we teach farmers eco-friendly agribusiness practices so they can earn an income while restoring the soil.
 
 ---
 
